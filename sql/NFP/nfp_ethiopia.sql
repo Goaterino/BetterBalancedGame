@@ -106,3 +106,12 @@ INSERT OR IGNORE INTO UnitAbilityModifiers VALUES
     ('ABILITY_ETHIOPIAN_OROMO_CAVALRY', 'BBG_OROMO_MOVEMENT_ON_HILL');
 
 DELETE FROM Modifiers WHERE ModifierId='ETHIOPIAN_OROMO_CAVALRY_IGNORE_HILLS_MOVEMENT_PENALTY';
+-- 10/12/26 Rock-Hewn Church rework : no more adjacency from hills/mountains
+-- +1 food and +3 faith base, +1 faith with Feudalism, +1 faith with Reformed Church
+DELETE FROM Improvement_Adjacencies WHERE ImprovementType='IMPROVEMENT_ROCK_HEWN_CHURCH';
+UPDATE Improvement_YieldChanges SET YieldChange=3 WHERE ImprovementType='IMPROVEMENT_ROCK_HEWN_CHURCH' AND YieldType='YIELD_FAITH';
+INSERT OR REPLACE INTO Improvement_YieldChanges (ImprovementType, YieldType, YieldChange) VALUES
+    ('IMPROVEMENT_ROCK_HEWN_CHURCH', 'YIELD_FOOD', 1);
+INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqCivic) VALUES
+    (26106, 'IMPROVEMENT_ROCK_HEWN_CHURCH', 'YIELD_FAITH', 1, 'CIVIC_FEUDALISM'),
+    (26107, 'IMPROVEMENT_ROCK_HEWN_CHURCH', 'YIELD_FAITH', 1, 'CIVIC_REFORMED_CHURCH');

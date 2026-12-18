@@ -233,3 +233,10 @@ UPDATE Units SET PrereqCivic='CIVIC_SPACE_RACE' WHERE UnitType='UNIT_ROCK_BAND';
 
 -- 22/07/26 : Rockbands lose movements and can be killed
 UPDATE Units SET BaseMoves=2, CanCapture=0, CanRetreatWhenCaptured=0 WHERE UnitType='UNIT_ROCK_BAND';
+-- 10/12/26 the siege ranged defense ability no longer uses the Tortoise text (Tortoise is now +7)
+UPDATE UnitAbilities SET Name='LOC_ABILITY_SIEGE_RANGED_DEFENSE_NAME', Description='LOC_SIEGE_RANGED_DEFENSE_DESCRIPTION' WHERE UnitAbilityType='ABILITY_SIEGE_RANGED_DEFENSE';
+
+-- 10/12/26 Teutonic Knight (Barbarossa UU) : same iron maintenance as the Man-At-Arms
+-- 14/12/26 iron cost 10 (5 at online speed)
+INSERT INTO Units_XP2 (UnitType, ResourceCost, ResourceMaintenanceType, ResourceMaintenanceAmount)
+    SELECT 'UNIT_TEUTONIC_KNIGHT', 10, ResourceMaintenanceType, ResourceMaintenanceAmount FROM Units_XP2 WHERE UnitType='UNIT_MAN_AT_ARMS';

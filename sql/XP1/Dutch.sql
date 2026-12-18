@@ -85,3 +85,6 @@ INSERT INTO TraitModifiers (TraitType , ModifierId) VALUES
     ('TRAIT_RADIO_ORANJE' , 'BBG_WILHEL_ADMIRAL_POINT_WITH_CAMPUS');
 
 UPDATE Improvements SET MovementChange=0 WHERE ImprovementType='IMPROVEMENT_POLDER';
+
+-- 10/12/26 foreign trade routes to the Netherlands grant them +2 culture (from +1)
+UPDATE ModifierArguments SET Value='2' WHERE ModifierId='BBG_CULTURE_TO_INTERNATIONAL_TRADE_ROUTES' AND Name='Amount';

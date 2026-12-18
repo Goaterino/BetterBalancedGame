@@ -121,6 +121,30 @@ INSERT INTO DistrictModifiers (DistrictType, ModifierId) VALUES
 -- INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 --  ('TRAIT_LEADER_SATYAGRAHA', 'BBG_TRAIT_FAITH_PER_CITY_FOLLOWING_RELIGION');
 
+-- 10/12/26 +2 faith in the City Center per religion present in the city
+-- the number of religions is stored on the City Center plot by bbg_script.lua (BBG_GANDHI_CITY_RELIGIONS)
+CREATE TABLE BBG_GandhiNumbers(Number INT NOT NULL);
+INSERT INTO BBG_GandhiNumbers VALUES (1),(2),(3),(4),(5),(6),(7),(8),(9),(10),(11),(12);
+INSERT INTO Requirements (RequirementId, RequirementType)
+    SELECT 'BBG_PLOT_HAS_' || Number || '_GANDHI_RELIGIONS', 'REQUIREMENT_PLOT_PROPERTY_MATCHES' FROM BBG_GandhiNumbers;
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_PLOT_HAS_' || Number || '_GANDHI_RELIGIONS', 'PropertyName', 'BBG_GANDHI_CITY_RELIGIONS' FROM BBG_GandhiNumbers;
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_PLOT_HAS_' || Number || '_GANDHI_RELIGIONS', 'PropertyMinimum', Number FROM BBG_GandhiNumbers;
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT 'BBG_PLOT_HAS_' || Number || '_GANDHI_RELIGIONS_REQSET', 'REQUIREMENTSET_TEST_ALL' FROM BBG_GandhiNumbers;
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT 'BBG_PLOT_HAS_' || Number || '_GANDHI_RELIGIONS_REQSET', 'BBG_PLOT_HAS_' || Number || '_GANDHI_RELIGIONS' FROM BBG_GandhiNumbers;
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+    SELECT 'BBG_GANDHI_FAITH_PER_RELIGION_' || Number, 'MODIFIER_PLAYER_CITIES_ADJUST_CITY_YIELD_CHANGE', 'BBG_PLOT_HAS_' || Number || '_GANDHI_RELIGIONS_REQSET' FROM BBG_GandhiNumbers;
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_GANDHI_FAITH_PER_RELIGION_' || Number, 'YieldType', 'YIELD_FAITH' FROM BBG_GandhiNumbers;
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_GANDHI_FAITH_PER_RELIGION_' || Number, 'Amount', '2' FROM BBG_GandhiNumbers;
+INSERT INTO TraitModifiers (TraitType, ModifierId)
+    SELECT 'TRAIT_LEADER_SATYAGRAHA', 'BBG_GANDHI_FAITH_PER_RELIGION_' || Number FROM BBG_GandhiNumbers;
+DROP TABLE BBG_GandhiNumbers;
+
 -- 10/03/2024 nerf gandhi war weariness to 50%
 UPDATE ModifierArguments SET Value=50 WHERE ModifierId='TRAIT_INCREASE_ENEMY_WAR_WEARINESS' AND Name='Amount'; 
 

@@ -45,3 +45,6 @@ INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
 -- 13/04/25 powered building bonus moved from England bonus to Steam
 -- 07/08/26 revert
 -- UPDATE TraitModifiers SET TraitType='TRAIT_LEADER_VICTORIA_ALT' WHERE ModifierId LIKE 'TRAIT_POWERED_BUILDINGS_MORE_%';
+
+-- 10/12/26 +1 production on improved strategics delayed to Early Empire
+UPDATE Modifiers SET OwnerRequirementSetId='BBG_UTILS_PLAYER_HAS_CIVIC_EARLY_EMPIRE_REQSET' WHERE ModifierId='VICTORIA_STRATEGIC_RESOURCE';

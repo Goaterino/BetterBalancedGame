@@ -52,3 +52,13 @@ INSERT INTO TraitModifiers(TraitType, ModifierId)
 	SELECT 'TRAIT_LEADER_LINCOLN', 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType
 	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
+-- 13/12/26 each free unit from Industrial Zones and their buildings gives +1 gold per turn to the empire (offsets 1 gold of its maintenance)
+-- MODIFIER_PLAYER_ADJUST_UNIT_MAINTENANCE_DISCOUNT can't be used : the discount is stored on the player, so each free unit lowered the maintenance of every unit
+-- player yield (not a city yield) so city gold multipliers don't boost it
+INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
+    ('BBG_LINCOLN_FREE_UNITS_GOLD', 'MODIFIER_PLAYER_ADJUST_YIELD_CHANGE');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_LINCOLN_FREE_UNITS_GOLD', 'YieldType', 'YIELD_GOLD'),
+    ('BBG_LINCOLN_FREE_UNITS_GOLD', 'Amount', '1');
+INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId) VALUES
+    ('ABILITY_LINCOLN_MELEE_UNITS', 'BBG_LINCOLN_FREE_UNITS_GOLD');

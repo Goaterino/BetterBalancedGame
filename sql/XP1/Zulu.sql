@@ -63,8 +63,10 @@ INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId , Requirement
 UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_CIVIC_MOBILIZATION_REQSET' WHERE ModifierId='TRAIT_LAND_CORPS_COMBAT_STRENGTH';
 UPDATE Modifiers SET SubjectRequirementSetId='BBG_UTILS_PLAYER_HAS_CIVIC_MOBILIZATION_REQSET' WHERE ModifierId='TRAIT_LAND_ARMIES_COMBAT_STRENGTH';
 
-UPDATE ModifierArguments SET Value=2 WHERE ModifierId='TRAIT_LAND_CORPS_COMBAT_STRENGTH' AND Name='Amount';
-UPDATE ModifierArguments SET Value=2 WHERE ModifierId='TRAIT_LAND_ARMIES_COMBAT_STRENGTH' AND Name='Amount';
+-- 10/12/26 back to +5 at Mobilization
+UPDATE ModifierArguments SET Value=5 WHERE ModifierId='TRAIT_LAND_CORPS_COMBAT_STRENGTH' AND Name='Amount';
+-- 10/12/26 back to +5 at Mobilization
+UPDATE ModifierArguments SET Value=5 WHERE ModifierId='TRAIT_LAND_ARMIES_COMBAT_STRENGTH' AND Name='Amount';
 
 -- INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
 --     ('TRAIT_LEADER_AMABUTHO', 'BBG_LAND_CORPS_COMBAT_STRENGTH_NATIONALISM'),

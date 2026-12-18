@@ -78,3 +78,9 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_LAST_BEST_WEST', 'BBG_TUNDRA_HILLS_PASTURES_FOOD_CANADA'),
     ('TRAIT_LEADER_LAST_BEST_WEST', 'BBG_TUNDRA_PASTURES_FOOD_CANADA');
 
+
+-- 10/12/26 Hockey Rink +2 culture if adjacent to an Entertainment Complex after Urbanization
+INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict, PrereqCivic) VALUES
+    ('BBG_HOCKEY_RINK_ENTERTAINMENT_COMPLEX_CULTURE', 'Placeholder', 'YIELD_CULTURE', 2, 1, 'DISTRICT_ENTERTAINMENT_COMPLEX', 'CIVIC_URBANIZATION');
+INSERT INTO Improvement_Adjacencies (ImprovementType, YieldChangeId) VALUES
+    ('IMPROVEMENT_ICE_HOCKEY_RINK', 'BBG_HOCKEY_RINK_ENTERTAINMENT_COMPLEX_CULTURE');

@@ -94,3 +94,16 @@ INSERT INTO District_Adjacencies (DistrictType , YieldChangeId) VALUES
 -- 30/11/24 Ancient unit gets -5 agaisnt city center, see Base/Units.sql
 INSERT INTO TypeTags (Type, Tag) VALUES
     ('UNIT_MAYAN_HULCHE', 'CLASS_MALUS_CITY_CENTER');
+-- 10/12/26 Observatory gets +1 science adjacency from each adjacent mountain (like the Campus)
+INSERT OR IGNORE INTO District_Adjacencies (DistrictType, YieldChangeId)
+    SELECT 'DISTRICT_OBSERVATORY', ID FROM Adjacency_YieldChanges WHERE ID LIKE 'Mountains_Science_';
+
+-- 10/12/26 Observatory can be placed on jungle (the jungle is kept, so Bronze Working is not needed) as well as on any other valid tile
+-- same mechanism as Egypt districts on floodplains
+INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
+    ('BBG_MAYA_OBSERVATORY_VALID_ON_JUNGLE', 'MODIFIER_PLAYER_CITIES_ADJUST_VALID_FEATURES_DISTRICTS');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_MAYA_OBSERVATORY_VALID_ON_JUNGLE', 'DistrictType', 'DISTRICT_OBSERVATORY'),
+    ('BBG_MAYA_OBSERVATORY_VALID_ON_JUNGLE', 'FeatureType', 'FEATURE_JUNGLE');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+    ('TRAIT_CIVILIZATION_MAYAB', 'BBG_MAYA_OBSERVATORY_VALID_ON_JUNGLE');

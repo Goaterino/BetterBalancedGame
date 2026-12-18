@@ -106,3 +106,6 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 INSERT INTO TraitModifiers VALUES
     ('FIRST_EMPEROR_TRAIT', 'BBG_QINSHI_WALL_GOLD_ADJACENT'),
     ('FIRST_EMPEROR_TRAIT', 'BBG_QINSHI_WALL_FAITH_ADJACENT');
+-- 10/12/26 Qin (Mandate of Heaven) : Great Wall next to another Great Wall +1 faith +1 gold -> +3 faith
+UPDATE ModifierArguments SET Value=3 WHERE ModifierId='BBG_QINSHI_WALL_FAITH_ADJACENT' AND Name='Amount';
+DELETE FROM TraitModifiers WHERE TraitType='FIRST_EMPEROR_TRAIT' AND ModifierId='BBG_QINSHI_WALL_GOLD_ADJACENT';

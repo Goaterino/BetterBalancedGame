@@ -50,3 +50,7 @@ UPDATE ModifierArguments SET VALUE='YIELD_CULTURE' WHERE ModifierId='SUNDIATA_KE
 
 -- 30% Gold discount on Great People patronage
 UPDATE ModifierArguments SET VALUE=30 WHERE ModifierId='SUNDIATA_KEITA_PURCHASE_GREAT_PEOPLE' AND Name='Amount';
+-- 10/12/26 Great Works of Writing +4 gold +2 culture -> +3 gold +1 culture, Market writing slots 2 -> 1
+UPDATE ModifierArguments SET Value=3 WHERE ModifierId='SUNDIATA_KEITA_GREAT_WORK_GOLD_WRITING' AND Name='YieldChange';
+UPDATE ModifierArguments SET Value=1 WHERE ModifierId='SUNDIATA_KEITA_GREAT_WORK_PRODUCTION_WRITING' AND Name='YieldChange';
+UPDATE ModifierArguments SET Value=1 WHERE ModifierId='SUNDIATA_KEITA_MARKET_GREAT_WRITING_SLOTS' AND Name='Amount';

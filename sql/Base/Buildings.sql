@@ -12,8 +12,9 @@ UPDATE Building_GreatPersonPoints SET PointsPerTurn=3 WHERE BuildingType='BUILDI
 -- Watermil available with aqueduct, bath, dam
 -- UPDATE Buildings SET RequiresAdjacentRiver = '0' WHERE BuildingType ='BUILDING_WATER_MILL';
 
-UPDATE Buildings SET OuterDefenseHitPoints=75, Cost=100 WHERE BuildingType='BUILDING_WALLS';
-UPDATE Buildings SET OuterDefenseHitPoints=75, Cost=200 WHERE BuildingType='BUILDING_CASTLE';
+-- 10/12/26 Ancient walls 75 -> 50 HP, Medieval walls 75 -> 100 HP
+UPDATE Buildings SET OuterDefenseHitPoints=50, Cost=100 WHERE BuildingType='BUILDING_WALLS';
+UPDATE Buildings SET OuterDefenseHitPoints=100, Cost=200 WHERE BuildingType='BUILDING_CASTLE';
 UPDATE Buildings SET OuterDefenseHitPoints=75 WHERE BuildingType='BUILDING_STAR_FORT';
 UPDATE ModifierArguments SET Value='300' WHERE ModifierId='STEEL_UNLOCK_URBAN_DEFENSES';
  

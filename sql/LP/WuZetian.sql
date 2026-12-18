@@ -117,3 +117,6 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_WU_WALL_SCIENCE', 'Amount', 1);
 INSERT INTO TraitModifiers VALUES
     ('TRAIT_LEADER_WU_ZETIAN', 'BBG_WU_WALL_SCIENCE_ADJACENT');
+-- 10/12/26 free spy (and capacity) moved from Civil Service to Divine Right (Monarchy)
+UPDATE RequirementSetRequirements SET RequirementId='BBG_UTILS_PLAYER_HAS_CIVIC_DIVINE_RIGHT_REQUIREMENT'
+    WHERE RequirementSetId='BBG_PLAYER_HAS_CIVIL_AND_CAPITAL' AND RequirementId='BBG_UTILS_PLAYER_HAS_CIVIC_CIVIL_SERVICE_REQUIREMENT';

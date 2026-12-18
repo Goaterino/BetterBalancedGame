@@ -78,3 +78,5 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 
 INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_JFD_CABEIRI_MYSTERIES', 'BBG_SCIENCE_POP_OLYMPIA');
+-- 10/12/26 science per population 0.5 -> 1
+UPDATE ModifierArguments SET Value='1' WHERE ModifierId='BBG_SCIENCE_POP_OLYMPIA' AND Name='Amount';

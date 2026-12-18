@@ -98,6 +98,11 @@ INSERT OR IGNORE INTO Improvement_ValidTerrains (ImprovementType, TerrainType)
     VALUES
     ('IMPROVEMENT_PYRAMID' , 'TERRAIN_PLAINS'),
     ('IMPROVEMENT_PYRAMID' , 'TERRAIN_GRASS');
+-- 10/12/26 Nubian Pyramid can be built on hills
+INSERT OR IGNORE INTO Improvement_ValidTerrains (ImprovementType, TerrainType) VALUES
+    ('IMPROVEMENT_PYRAMID' , 'TERRAIN_GRASS_HILLS'),
+    ('IMPROVEMENT_PYRAMID' , 'TERRAIN_PLAINS_HILLS'),
+    ('IMPROVEMENT_PYRAMID' , 'TERRAIN_DESERT_HILLS');
 -- 05/09/2021 Pyramid moved to craftsmanship
 UPDATE Improvements SET PrereqTech=NULL, PrereqCivic='CIVIC_CRAFTSMANSHIP' WHERE ImprovementType='IMPROVEMENT_PYRAMID';
 

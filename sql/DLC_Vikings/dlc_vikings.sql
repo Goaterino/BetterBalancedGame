@@ -89,7 +89,8 @@ UPDATE Modifiers SET SubjectRequirementSetId='BBG_PLOT_IS_IMPROVED_IN_SHALLOW_WA
 -- 09/03/2024 Monastery +1 food, +1faith per adjacent district at reformed church (instead of 2)
 INSERT INTO Improvement_YieldChanges (ImprovementType, YieldType, YieldChange) VALUES
     ('IMPROVEMENT_MONASTERY', 'YIELD_FOOD', 1);
-UPDATE Improvement_YieldChanges SET YieldChange=3 WHERE ImprovementType='IMPROVEMENT_MONASTERY' AND YieldType='YIELD_FAITH';
+-- 10/12/26 base faith 3 -> 2
+UPDATE Improvement_YieldChanges SET YieldChange=2 WHERE ImprovementType='IMPROVEMENT_MONASTERY' AND YieldType='YIELD_FAITH';
 UPDATE Adjacency_YieldChanges SET ObsoleteCivic='CIVIC_REFORMED_CHURCH' WHERE ID='Monastery_DistrictAdjacency';
 INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, OtherDistrictAdjacent, PrereqCivic) VALUES
     ('Monastery_DistrictAdjacency_ReformedChurch', 'Placeholder', 'YIELD_FAITH', 1, 1, 1, 'CIVIC_REFORMED_CHURCH');

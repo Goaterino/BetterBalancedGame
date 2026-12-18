@@ -504,3 +504,40 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 --09/03/2024 moai buildable next rainforest and forest
 DELETE FROM Improvement_InvalidAdjacentFeatures WHERE ImprovementType = 'IMPROVEMENT_MOAI';
 
+
+--=======================================================================
+--******                    TECH / CIVIC TREE                      ******
+--=======================================================================
+-- 10/12/26 Late game techs and civics are no longer hidden (their order is not random anyway)
+UPDATE Technologies_XP2 SET HiddenUntilPrereqComplete=0;
+UPDATE Civics_XP2 SET HiddenUntilPrereqComplete=0;
+
+--=======================================================================
+--******                 SCIENCE VICTORY PROJECTS                  ******
+--=======================================================================
+-- 10/12/26 each space project gives a reward useful for every victory type
+-- 1st (Earth Satellite) : culture burst (moved from Moon Landing) + reveal the map
+UPDATE ProjectCompletionModifiers SET ProjectType='PROJECT_LAUNCH_EARTH_SATELLITE' WHERE ProjectType='PROJECT_LAUNCH_MOON_LANDING' AND ModifierId='PROJECT_COMPLETION_GRANT_CULTURE_BASED_ON_SCIENCE_RATE';
+-- 2nd (Moon Landing) : 400 diplomatic favor and 5 envoys
+-- 3rd (Mars Base) : +1 level of diplomatic visibility
+-- 4th (Exoplanet Expedition) : 3000 gold
+INSERT INTO DiplomaticVisibilitySources (VisibilitySourceType, Description, ActionDescription, GossipString) VALUES
+    ('SOURCE_BBG_MARS_BASE', 'LOC_VIZSOURCE_BBG_MARS_BASE', 'LOC_VIZSOURCE_ACTION_BBG_MARS_BASE', 'LOC_GOSSIP_SOURCE_TECH');
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent) VALUES
+    ('BBG_PROJECT_COMPLETION_MOON_LANDING_FAVOR', 'MODIFIER_PLAYER_ADD_FAVOR', 1, 1),
+    ('BBG_PROJECT_COMPLETION_MOON_LANDING_ENVOYS', 'MODIFIER_PLAYER_GRANT_INFLUENCE_TOKEN', 1, 1),
+    ('BBG_PROJECT_COMPLETION_MARS_BASE_VISIBILITY', 'MODIFIER_PLAYER_ADD_DIPLO_VISIBILITY', 1, 1),
+    ('BBG_PROJECT_COMPLETION_EXOPLANET_GOLD', 'MODIFIER_PLAYER_GRANT_YIELD', 1, 1);
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_PROJECT_COMPLETION_MOON_LANDING_FAVOR', 'Amount', 400),
+    ('BBG_PROJECT_COMPLETION_MOON_LANDING_ENVOYS', 'Amount', 5),
+    ('BBG_PROJECT_COMPLETION_MARS_BASE_VISIBILITY', 'Amount', 1),
+    ('BBG_PROJECT_COMPLETION_MARS_BASE_VISIBILITY', 'Source', 'SOURCE_BBG_MARS_BASE'),
+    ('BBG_PROJECT_COMPLETION_MARS_BASE_VISIBILITY', 'SourceType', 'DIPLO_SOURCE_ALL_NAMES'),
+    ('BBG_PROJECT_COMPLETION_EXOPLANET_GOLD', 'YieldType', 'YIELD_GOLD'),
+    ('BBG_PROJECT_COMPLETION_EXOPLANET_GOLD', 'Amount', 3000);
+INSERT INTO ProjectCompletionModifiers (ProjectType, ModifierId) VALUES
+    ('PROJECT_LAUNCH_MOON_LANDING', 'BBG_PROJECT_COMPLETION_MOON_LANDING_FAVOR'),
+    ('PROJECT_LAUNCH_MOON_LANDING', 'BBG_PROJECT_COMPLETION_MOON_LANDING_ENVOYS'),
+    ('PROJECT_LAUNCH_MARS_BASE', 'BBG_PROJECT_COMPLETION_MARS_BASE_VISIBILITY'),
+    ('PROJECT_LAUNCH_EXOPLANET_EXPEDITION', 'BBG_PROJECT_COMPLETION_EXOPLANET_GOLD');

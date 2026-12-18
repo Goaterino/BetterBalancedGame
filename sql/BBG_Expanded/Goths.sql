@@ -119,3 +119,37 @@ INSERT INTO NamedVolcanoCivilizations(NamedVolcanoType, CivilizationType) VALUES
 INSERT INTO NamedSeaCivilizations(NamedSeaType, CivilizationType) VALUES
     ('NAMED_SEA_TYRRHENIAN_SEA', 'CIVILIZATION_MER_GOTHS'),
     ('NAMED_SEA_ADRIATIC_SEA', 'CIVILIZATION_MER_GOTHS');
+
+-- 10/12/26 Theodoric : +1 movement for settlers within 6 tiles of a Temple (or unique Temple)
+INSERT INTO Requirements (RequirementId, RequirementType)
+    SELECT 'BBG_PLOT_WITHIN_6_OF_' || BuildingType, 'REQUIREMENT_PLOT_ADJACENT_BUILDING_TYPE_MATCHES' FROM Buildings
+    WHERE BuildingType='BUILDING_TEMPLE' OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType='BUILDING_TEMPLE');
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_PLOT_WITHIN_6_OF_' || BuildingType, 'BuildingType', BuildingType FROM Buildings
+    WHERE BuildingType='BUILDING_TEMPLE' OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType='BUILDING_TEMPLE');
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_PLOT_WITHIN_6_OF_' || BuildingType, 'MinRange', 0 FROM Buildings
+    WHERE BuildingType='BUILDING_TEMPLE' OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType='BUILDING_TEMPLE');
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_PLOT_WITHIN_6_OF_' || BuildingType, 'MaxRange', 6 FROM Buildings
+    WHERE BuildingType='BUILDING_TEMPLE' OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType='BUILDING_TEMPLE');
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_PLOT_WITHIN_6_OF_TEMPLE_REQSET', 'REQUIREMENTSET_TEST_ANY'),
+    ('BBG_THEODORIC_SETTLER_NEAR_TEMPLE_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT 'BBG_PLOT_WITHIN_6_OF_TEMPLE_REQSET', 'BBG_PLOT_WITHIN_6_OF_' || BuildingType FROM Buildings
+    WHERE BuildingType='BUILDING_TEMPLE' OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType='BUILDING_TEMPLE');
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_PLOT_WITHIN_6_OF_TEMPLE_MET', 'REQUIREMENT_REQUIREMENTSET_IS_MET');
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_PLOT_WITHIN_6_OF_TEMPLE_MET', 'RequirementSetId', 'BBG_PLOT_WITHIN_6_OF_TEMPLE_REQSET');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_THEODORIC_SETTLER_NEAR_TEMPLE_REQSET', 'BBG_UTILS_UNIT_IS_UNIT_SETTLER'),
+    ('BBG_THEODORIC_SETTLER_NEAR_TEMPLE_REQSET', 'BBG_PLOT_WITHIN_6_OF_TEMPLE_MET');
+
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_THEODORIC_SETTLER_MOVEMENT_NEAR_TEMPLE', 'MODIFIER_PLAYER_UNITS_ADJUST_MOVEMENT', 'BBG_THEODORIC_SETTLER_NEAR_TEMPLE_REQSET');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_THEODORIC_SETTLER_MOVEMENT_NEAR_TEMPLE', 'Amount', 1);
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+    ('TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE', 'BBG_THEODORIC_SETTLER_MOVEMENT_NEAR_TEMPLE');

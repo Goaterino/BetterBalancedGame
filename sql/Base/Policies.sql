@@ -18,6 +18,24 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
     ('POLICY_DISCIPLINE', 'BBG_DISCIPLINE_RECON_VISION_GIVER');
 
+-- 10/12/26 Discipline sight bonus only works from the next turn after the card is slotted (the card has to be kept, no more free sight on a one turn swap)
+-- a "ready" ability is given by lua (bbg_script.lua : DisciplineUpdateRecon) at the start of each turn to the recon units of players with Discipline slotted
+INSERT INTO Types (Type, Kind) VALUES
+    ('BBG_DISCIPLINE_READY_ABILITY', 'KIND_ABILITY');
+INSERT INTO TypeTags (Type, Tag) VALUES
+    ('BBG_DISCIPLINE_READY_ABILITY', 'CLASS_RECON');
+INSERT INTO UnitAbilities (UnitAbilityType, Name, Description, Inactive) VALUES
+    ('BBG_DISCIPLINE_READY_ABILITY', 'LOC_BBG_DISCIPLINE_READY_ABILITY_NAME', 'LOC_BBG_DISCIPLINE_READY_ABILITY_DESC', 1);
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_UNIT_HAS_DISCIPLINE_READY_ABILITY', 'REQUIREMENT_UNIT_HAS_ABILITY');
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_UNIT_HAS_DISCIPLINE_READY_ABILITY', 'UnitAbilityType', 'BBG_DISCIPLINE_READY_ABILITY');
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_UNIT_HAS_DISCIPLINE_READY_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_UNIT_HAS_DISCIPLINE_READY_REQSET', 'BBG_UNIT_HAS_DISCIPLINE_READY_ABILITY');
+UPDATE Modifiers SET OwnerRequirementSetId='BBG_UNIT_HAS_DISCIPLINE_READY_REQSET' WHERE ModifierId='BBG_DISCIPLINE_RECON_VISION';
+
 -- Bastillon ""bugfix"" (Value is doubled, so put 2*+3 instead of 2*+5)
 UPDATE ModifierArguments SET Value='3' WHERE ModifierId='BASTIONS_RANGEDSTRIKE' AND Name='Amount';
 -- 02/07/24 Bastion ranged strength removed
@@ -598,3 +616,44 @@ INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
     ('POLICY_MARITIME_INDUSTRIES', 'BBG_POLICY_NAVAL_GUILDS'),
     ('BBG_POLICY_NAVAL_GUILDS', 'POLICY_PRESS_GANGS'),
     ('BBG_POLICY_NAVAL_GUILDS', 'POLICY_INTERNATIONAL_WATERS');
+-- 10/12/26 Survey (+100% recon experience) and Conscription (-1 gold maintenance for all units) are merged into a new military card : Basic Training (Divine Right)
+INSERT INTO Types (Type, Kind) VALUES
+    ('BBG_POLICY_BASIC_TRAINING', 'KIND_POLICY');
+INSERT INTO Policies (PolicyType, Name, Description, PrereqCivic, GovernmentSlotType) VALUES
+    ('BBG_POLICY_BASIC_TRAINING', 'LOC_POLICY_BBG_BASIC_TRAINING_NAME', 'LOC_POLICY_BBG_BASIC_TRAINING_DESCRIPTION', 'CIVIC_DIVINE_RIGHT', 'SLOT_MILITARY');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('BBG_POLICY_BASIC_TRAINING', 'SURVEY_RECONUNITEXPERIENCE'),
+    ('BBG_POLICY_BASIC_TRAINING', 'CONSCRIPTION_UNITMAINTENANCEDISCOUNT');
+INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
+    ('BBG_POLICY_BASIC_TRAINING', 'POLICY_LEVEE_EN_MASSE');
+-- 14/12/26 Survey (Code of Laws) is kept, and becomes obsolete when Basic Training is unlocked (Conscription is removed)
+INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
+    ('POLICY_SURVEY', 'BBG_POLICY_BASIC_TRAINING');
+DELETE FROM Policies WHERE PolicyType='POLICY_CONSCRIPTION';
+
+-- 10/12/26 New military cards for support units
+-- Siege Logistics (Military Training) : +50% production toward Battering Rams and Military Engineers
+-- Military Logistics (Medieval Faires) : +50% production toward Battering Rams, Military Engineers, Siege Towers and Medics
+INSERT INTO Types (Type, Kind) VALUES
+    ('BBG_POLICY_SIEGE_LOGISTICS', 'KIND_POLICY'),
+    ('BBG_POLICY_MILITARY_LOGISTICS', 'KIND_POLICY');
+INSERT INTO Policies (PolicyType, Name, Description, PrereqCivic, GovernmentSlotType) VALUES
+    ('BBG_POLICY_SIEGE_LOGISTICS', 'LOC_POLICY_BBG_SIEGE_LOGISTICS_NAME', 'LOC_POLICY_BBG_SIEGE_LOGISTICS_DESCRIPTION', 'CIVIC_MILITARY_TRAINING', 'SLOT_MILITARY'),
+    ('BBG_POLICY_MILITARY_LOGISTICS', 'LOC_POLICY_BBG_MILITARY_LOGISTICS_NAME', 'LOC_POLICY_BBG_MILITARY_LOGISTICS_DESCRIPTION', 'CIVIC_MEDIEVAL_FAIRES', 'SLOT_MILITARY');
+INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
+    ('BBG_POLICY_SIEGE_LOGISTICS', 'BBG_POLICY_MILITARY_LOGISTICS');
+INSERT INTO Modifiers (ModifierId, ModifierType)
+    SELECT 'BBG_LOGISTICS_PRODUCTION_' || UnitType, 'MODIFIER_PLAYER_CITIES_ADJUST_UNIT_PRODUCTION' FROM Units
+    WHERE UnitType IN ('UNIT_BATTERING_RAM', 'UNIT_MILITARY_ENGINEER', 'UNIT_SIEGE_TOWER', 'UNIT_MEDIC');
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_LOGISTICS_PRODUCTION_' || UnitType, 'UnitType', UnitType FROM Units
+    WHERE UnitType IN ('UNIT_BATTERING_RAM', 'UNIT_MILITARY_ENGINEER', 'UNIT_SIEGE_TOWER', 'UNIT_MEDIC');
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_LOGISTICS_PRODUCTION_' || UnitType, 'Amount', 50 FROM Units
+    WHERE UnitType IN ('UNIT_BATTERING_RAM', 'UNIT_MILITARY_ENGINEER', 'UNIT_SIEGE_TOWER', 'UNIT_MEDIC');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId)
+    SELECT 'BBG_POLICY_SIEGE_LOGISTICS', 'BBG_LOGISTICS_PRODUCTION_' || UnitType FROM Units
+    WHERE UnitType IN ('UNIT_BATTERING_RAM', 'UNIT_MILITARY_ENGINEER');
+INSERT INTO PolicyModifiers (PolicyType, ModifierId)
+    SELECT 'BBG_POLICY_MILITARY_LOGISTICS', 'BBG_LOGISTICS_PRODUCTION_' || UnitType FROM Units
+    WHERE UnitType IN ('UNIT_BATTERING_RAM', 'UNIT_MILITARY_ENGINEER', 'UNIT_SIEGE_TOWER', 'UNIT_MEDIC');

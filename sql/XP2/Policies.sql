@@ -138,3 +138,6 @@ DELETE FROM ObsoletePolicies  WHERE PolicyType='POLICY_REVELATION';
 --         END + 1
 --     )
 -- WHERE g1.PolicyToUnlock IS NOT NULL;
+
+-- 10/12/26 Strategic Air Force and International Waters moved to Mass Media
+UPDATE Policies SET PrereqCivic='CIVIC_MASS_MEDIA' WHERE PolicyType IN ('POLICY_STRATEGIC_AIR_FORCE', 'POLICY_INTERNATIONAL_WATERS');

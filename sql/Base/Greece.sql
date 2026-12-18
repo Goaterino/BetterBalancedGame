@@ -160,3 +160,5 @@ INSERT INTO Requirements(RequirementId , RequirementType) VALUES
 
 INSERT INTO RequirementArguments(RequirementId , Name, Value) VALUES
 	('BBG_PLAYER_IS_GORGO_REQUIREMENT' , 'LeaderType', 'LEADER_GORGO');
+-- 10/12/26 Acropolis adjacency bonus from the City Center +1 -> +2
+UPDATE Adjacency_YieldChanges SET YieldChange=2 WHERE ID='District_Culture_City_Center';

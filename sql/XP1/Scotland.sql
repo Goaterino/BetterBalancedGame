@@ -150,3 +150,11 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 	
 
 
+
+-- 10/12/26 Recon units +50% -> +75% xp
+UPDATE ModifierArguments SET Value=75 WHERE ModifierId='BBG_SCOTLAND_XP_RECON_MODIFIER' AND Name='Amount';
+-- 10/12/26 Golf Courses +1 food and +1 production with Industrialization
+INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqTech) VALUES
+    (26103, 'IMPROVEMENT_GOLF_COURSE', 'YIELD_FOOD', 1, 'TECH_INDUSTRIALIZATION');
+INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqTech) VALUES
+    (26104, 'IMPROVEMENT_GOLF_COURSE', 'YIELD_PRODUCTION', 1, 'TECH_INDUSTRIALIZATION');

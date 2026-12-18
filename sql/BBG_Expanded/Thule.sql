@@ -214,3 +214,5 @@ UPDATE Adjacency_YieldChanges SET PrereqCivic='CIVIC_FOREIGN_TRADE' WHERE ID='Li
 UPDATE ModifierArguments SET Value=5 WHERE ModifierId='LIME_RECON_STRONG' AND Name='Amount';
 
 DELETE FROM UnitPromotionModifiers WHERE ModifierId='LIME_RECON_FAITH';
+-- 10/12/26 Hunter's House culture and faith delayed from Foreign Trade to Early Empire
+UPDATE Adjacency_YieldChanges SET PrereqCivic='CIVIC_EARLY_EMPIRE' WHERE ID IN ('BBG_WBH_CULTURE_CAMP', 'BBG_WBH_FAITH_CAMP', 'Lime_WBH_Faith', 'Lime_WBH_Culture');

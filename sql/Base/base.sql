@@ -358,6 +358,9 @@ DELETE FROM TechnologyPrereqs WHERE Technology='TECH_GUIDANCE_SYSTEMS' AND Prere
 INSERT INTO TechnologyPrereqs (Technology, PrereqTech) VALUES
     ('TECH_COMPOSITES', 'TECH_NUCLEAR_FISSION'),
     ('TECH_GUIDANCE_SYSTEMS', 'TECH_NUCLEAR_FISSION');
+-- 10/12/26 Rocket Artillery (Guidance Systems) also requires Synthetic Materials
+INSERT INTO TechnologyPrereqs (Technology, PrereqTech) VALUES
+    ('TECH_GUIDANCE_SYSTEMS', 'TECH_SYNTHETIC_MATERIALS');
 
 -- 19/07/26 test for naval
 INSERT INTO TechnologyPrereqs (Technology, PrereqTech) VALUES
@@ -463,3 +466,68 @@ INSERT INTO ModifierArguments(ModifierId, Name, Value) VALUES
 
 INSERT INTO TechnologyModifiers(TechnologyType, ModifierId) VALUES
     ('TECH_CARTOGRAPHY', 'BBG_CARTOGRAPHY_OCEAN_FAST_MOVEMENT_GIVER');
+-- 10/12/26 Quarries on flat tiles get +1 production
+INSERT INTO Requirements (RequirementId, RequirementType, Inverse) VALUES
+    ('BBG_PLOT_IS_NOT_HILLS_REQUIREMENT', 'REQUIREMENT_PLOT_IS_HILLS', 1);
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_PLOT_HAS_FLAT_QUARRY_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_PLOT_HAS_FLAT_QUARRY_REQSET', 'REQUIRES_PLOT_HAS_QUARRY'),
+    ('BBG_PLOT_HAS_FLAT_QUARRY_REQSET', 'BBG_PLOT_IS_NOT_HILLS_REQUIREMENT');
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_FLAT_QUARRY_PRODUCTION', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', 'BBG_PLOT_HAS_FLAT_QUARRY_REQSET');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_FLAT_QUARRY_PRODUCTION', 'YieldType', 'YIELD_PRODUCTION'),
+    ('BBG_FLAT_QUARRY_PRODUCTION', 'Amount', '1');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+    ('TRAIT_LEADER_MAJOR_CIV', 'BBG_FLAT_QUARRY_PRODUCTION'),
+    ('MINOR_CIV_DEFAULT_TRAIT', 'BBG_FLAT_QUARRY_PRODUCTION');
+
+-- 10/12/26 City-States cannot build builders before turn 20 (purchased ones are removed by bbg_script.lua)
+INSERT INTO Requirements (RequirementId, RequirementType, Inverse) VALUES
+    ('BBG_GAME_TURN_IS_BEFORE_20_REQUIREMENT', 'REQUIREMENT_GAME_TURN_ATLEAST', 1);
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_GAME_TURN_IS_BEFORE_20_REQUIREMENT', 'MinGameTurn', '20');
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_GAME_TURN_IS_BEFORE_20_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_GAME_TURN_IS_BEFORE_20_REQSET', 'BBG_GAME_TURN_IS_BEFORE_20_REQUIREMENT');
+INSERT INTO Modifiers (ModifierId, ModifierType, OwnerRequirementSetId) VALUES
+    ('BBG_CITY_STATE_NO_BUILDER_BEFORE_TURN_20', 'MODIFIER_PLAYER_UNITS_ADJUST_UNIT_PRODUCTION', 'BBG_GAME_TURN_IS_BEFORE_20_REQSET');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_CITY_STATE_NO_BUILDER_BEFORE_TURN_20', 'UnitType', 'UNIT_BUILDER'),
+    ('BBG_CITY_STATE_NO_BUILDER_BEFORE_TURN_20', 'Amount', '-100');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+    ('MINOR_CIV_DEFAULT_TRAIT', 'BBG_CITY_STATE_NO_BUILDER_BEFORE_TURN_20');
+-- the base game +200% City-State builder production (MINOR_CIV_PRODUCTION_BUILDERS) only applies from turn 20, otherwise the -100% above is not enough
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_GAME_TURN_IS_AT_LEAST_20_REQUIREMENT', 'REQUIREMENT_GAME_TURN_ATLEAST');
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_GAME_TURN_IS_AT_LEAST_20_REQUIREMENT', 'MinGameTurn', '20');
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_GAME_TURN_IS_AT_LEAST_20_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_GAME_TURN_IS_AT_LEAST_20_REQSET', 'BBG_GAME_TURN_IS_AT_LEAST_20_REQUIREMENT');
+UPDATE Modifiers SET OwnerRequirementSetId='BBG_GAME_TURN_IS_AT_LEAST_20_REQSET' WHERE ModifierId='MINOR_CIV_PRODUCTION_BUILDERS';
+
+-- 13/12/26 capturing a city from a major civ gives -100% war weariness for 10 turns (not cumulative, a new capture restarts the 10 turns)
+-- scripts/bbg_script.lua sets BBG_CAPTURE_WAR_WEARINESS on the player's city center plots; the modifier goes through the capital only, so it applies once
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_PLOT_HAS_CAPTURE_WAR_WEARINESS', 'REQUIREMENT_PLOT_PROPERTY_MATCHES');
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_PLOT_HAS_CAPTURE_WAR_WEARINESS', 'PropertyName', 'BBG_CAPTURE_WAR_WEARINESS'),
+    ('BBG_PLOT_HAS_CAPTURE_WAR_WEARINESS', 'PropertyMinimum', '1');
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_CAPITAL_HAS_CAPTURE_WAR_WEARINESS_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_CAPITAL_HAS_CAPTURE_WAR_WEARINESS_REQSET', 'REQUIRES_CITY_HAS_PALACE'),
+    ('BBG_CAPITAL_HAS_CAPTURE_WAR_WEARINESS_REQSET', 'BBG_PLOT_HAS_CAPTURE_WAR_WEARINESS');
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_CAPTURE_WAR_WEARINESS_ATTACH', 'MODIFIER_PLAYER_CITIES_ATTACH_MODIFIER', 'BBG_CAPITAL_HAS_CAPTURE_WAR_WEARINESS_REQSET'),
+    ('BBG_CAPTURE_WAR_WEARINESS', 'MODIFIER_PLAYER_ADJUST_WAR_WEARINESS', NULL);
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_CAPTURE_WAR_WEARINESS_ATTACH', 'ModifierId', 'BBG_CAPTURE_WAR_WEARINESS'),
+    ('BBG_CAPTURE_WAR_WEARINESS', 'Amount', '-100'),
+    ('BBG_CAPTURE_WAR_WEARINESS', 'Overall', 'true');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+    ('TRAIT_LEADER_MAJOR_CIV', 'BBG_CAPTURE_WAR_WEARINESS_ATTACH');

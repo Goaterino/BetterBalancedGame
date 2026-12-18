@@ -94,3 +94,7 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_LAUTARO_ENCAMPMENT_APPEAL_MODIFIER', 'Amount', 1);
 INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_LAUTARO_ABILITY', 'BBG_LAUTARO_ENCAMPMENT_APPEAL_GIVER');
+
+-- 10/12/26 Chemamull +1 food with Diplomatic Service
+INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqCivic) VALUES
+    (26102, 'IMPROVEMENT_CHEMAMULL', 'YIELD_FOOD', 1, 'CIVIC_DIPLOMATIC_SERVICE');

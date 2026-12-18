@@ -49,13 +49,25 @@ UPDATE ModifierArguments SET Value = '1' WHERE ModifierId = 'LUDWIG_WONDER_ADJAC
 -- 10/03/2024 CHub culture bomb
 -- 19/12/25 Moved from Germany to Ludwig
 -- 16/03/26 No more culture bomb on commercial hub
--- INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
--- 	('BBG_HUB_CULTURE_BOMB', 'MODIFIER_PLAYER_ADD_CULTURE_BOMB_TRIGGER');
--- INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
--- 	('BBG_HUB_CULTURE_BOMB', 'DistrictType', 'DISTRICT_COMMERCIAL_HUB'),
--- 	('BBG_HUB_CULTURE_BOMB', 'CaptureOwnedTerritory', 0);
--- INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
--- 	('TRAIT_LEADER_LUDWIG', 'BBG_HUB_CULTURE_BOMB');
+-- 10/12/26 revert : culture bomb on commercial hub is back
+INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
+	('BBG_HUB_CULTURE_BOMB', 'MODIFIER_PLAYER_ADD_CULTURE_BOMB_TRIGGER');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+	('BBG_HUB_CULTURE_BOMB', 'DistrictType', 'DISTRICT_COMMERCIAL_HUB'),
+	('BBG_HUB_CULTURE_BOMB', 'CaptureOwnedTerritory', 0);
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+	('TRAIT_LEADER_LUDWIG', 'BBG_HUB_CULTURE_BOMB');
+
+-- 10/12/26 Wonders culture adjacency per district +1 -> +2 after Diplomatic Service
+INSERT INTO Modifiers (ModifierId, ModifierType, OwnerRequirementSetId) VALUES
+	('BBG_LUDWIG_WONDER_ADJACENCY_DIPLOMATIC_SERVICE', 'MODIFIER_PLAYER_CITIES_DISTRICT_ADJACENCY', 'BBG_UTILS_PLAYER_HAS_CIVIC_DIPLOMATIC_SERVICE_REQSET');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+	('BBG_LUDWIG_WONDER_ADJACENCY_DIPLOMATIC_SERVICE', 'DistrictType', 'DISTRICT_WONDER'),
+	('BBG_LUDWIG_WONDER_ADJACENCY_DIPLOMATIC_SERVICE', 'YieldType', 'YIELD_CULTURE'),
+	('BBG_LUDWIG_WONDER_ADJACENCY_DIPLOMATIC_SERVICE', 'Amount', 1),
+	('BBG_LUDWIG_WONDER_ADJACENCY_DIPLOMATIC_SERVICE', 'Description', 'LOC_DISTRICT_DISTRICT_1_CULTURE');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+	('TRAIT_LEADER_LUDWIG', 'BBG_LUDWIG_WONDER_ADJACENCY_DIPLOMATIC_SERVICE');
 
 -- 19/12/25 Ludwig excluded from encampment/hansa adj
 INSERT INTO ExcludedAdjacencies (TraitType, YieldChangeId) VALUES

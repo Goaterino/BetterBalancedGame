@@ -192,6 +192,79 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('GREATPERSON_SUDIRMAN_ACTIVE', 'UniqueOverride', '1');
 UPDATE GreatPersonIndividualActionModifiers SET AttachmentTargetType='GREAT_PERSON_ACTION_ATTACHMENT_TARGET_UNIT_GREATPERSON' WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_SUDIRMAN';
 
+-- 10/12/26 New generals : Subotai (Medieval) and Albrecht von Wallenstein (Renaissance), both retired on an Encampment
+INSERT INTO Types (Type, Kind) VALUES
+    ('GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI', 'KIND_GREAT_PERSON_INDIVIDUAL'),
+    ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'KIND_GREAT_PERSON_INDIVIDUAL');
+INSERT INTO GreatPersonIndividuals (GreatPersonIndividualType, Name, GreatPersonClassType, EraType, Gender, ActionCharges, ActionRequiresOwnedTile, ActionRequiresCompletedDistrictType, ActionNameTextOverride, ActionEffectTextOverride, ActionEffectTileHighlighting, AreaHighlightRadius) VALUES
+    ('GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI', 'LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME', 'GREAT_PERSON_CLASS_GENERAL', 'ERA_MEDIEVAL', 'M', 1, 1, 'DISTRICT_ENCAMPMENT', 'LOC_GREATPERSON_ACTION_NAME_RETIRE', 'LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE', 1, 2),
+    ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'LOC_GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN_NAME', 'GREAT_PERSON_CLASS_GENERAL', 'ERA_RENAISSANCE', 'M', 1, 1, 'DISTRICT_ENCAMPMENT', 'LOC_GREATPERSON_ACTION_NAME_RETIRE', 'LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE', 1, 2);
+INSERT INTO GreatPersonIndividualBirthModifiers (GreatPersonIndividualType, ModifierId) VALUES
+    ('GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI', 'GREATPERSON_COMBAT_STRENGTH_AOE_MEDIEVAL_LAND'),
+    ('GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI', 'GREATPERSON_MOVEMENT_AOE_MEDIEVAL_LAND'),
+    ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'GREATPERSON_COMBAT_STRENGTH_AOE_RENAISSANCE_LAND'),
+    ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'GREATPERSON_MOVEMENT_AOE_RENAISSANCE_LAND');
+
+-- Subotai : the Encampment and its buildings generate +100% Great General points (= their own base points added a second time)
+INSERT INTO Modifiers (ModifierId, ModifierType, Permanent)
+    SELECT 'BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 1;
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'GreatPersonClassType', 'GREAT_PERSON_CLASS_GENERAL'),
+    ('BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'Amount', 1);
+INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType) VALUES
+    ('GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI', 'BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE');
+-- every building of the encampment (or of an encampment replacement) generating great general points
+INSERT INTO Modifiers (ModifierId, ModifierType, Permanent, SubjectRequirementSetId)
+    SELECT 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 1, 'BBG_UTILS_CITY_HAS_' || b.BuildingType
+    FROM Building_GreatPersonPoints g JOIN Buildings b ON b.BuildingType=g.BuildingType
+    WHERE g.GreatPersonClassType='GREAT_PERSON_CLASS_GENERAL'
+        AND (b.PrereqDistrict='DISTRICT_ENCAMPMENT' OR b.PrereqDistrict IN (SELECT CivUniqueDistrictType FROM DistrictReplaces WHERE ReplacesDistrictType='DISTRICT_ENCAMPMENT'));
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'GreatPersonClassType', 'GREAT_PERSON_CLASS_GENERAL'
+    FROM Building_GreatPersonPoints g JOIN Buildings b ON b.BuildingType=g.BuildingType
+    WHERE g.GreatPersonClassType='GREAT_PERSON_CLASS_GENERAL'
+        AND (b.PrereqDistrict='DISTRICT_ENCAMPMENT' OR b.PrereqDistrict IN (SELECT CivUniqueDistrictType FROM DistrictReplaces WHERE ReplacesDistrictType='DISTRICT_ENCAMPMENT'));
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'Amount', g.PointsPerTurn
+    FROM Building_GreatPersonPoints g JOIN Buildings b ON b.BuildingType=g.BuildingType
+    WHERE g.GreatPersonClassType='GREAT_PERSON_CLASS_GENERAL'
+        AND (b.PrereqDistrict='DISTRICT_ENCAMPMENT' OR b.PrereqDistrict IN (SELECT CivUniqueDistrictType FROM DistrictReplaces WHERE ReplacesDistrictType='DISTRICT_ENCAMPMENT'));
+INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType)
+    SELECT 'GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI', 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE'
+    FROM Building_GreatPersonPoints g JOIN Buildings b ON b.BuildingType=g.BuildingType
+    WHERE g.GreatPersonClassType='GREAT_PERSON_CLASS_GENERAL'
+        AND (b.PrereqDistrict='DISTRICT_ENCAMPMENT' OR b.PrereqDistrict IN (SELECT CivUniqueDistrictType FROM DistrictReplaces WHERE ReplacesDistrictType='DISTRICT_ENCAMPMENT'));
+
+-- Wallenstein : instantly builds a Barracks (if the city has no Stable) and an Armory in this district. Armories provide +2 Production.
+INSERT INTO Requirements (RequirementId, RequirementType, Inverse)
+    SELECT 'BBG_CITY_HAS_NO_' || BuildingType || '_REQUIREMENT', 'REQUIREMENT_CITY_HAS_BUILDING', 1 FROM Buildings
+    WHERE BuildingType IN ('BUILDING_STABLE', 'BUILDING_BARRACKS')
+        OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType IN ('BUILDING_STABLE', 'BUILDING_BARRACKS'));
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_CITY_HAS_NO_' || BuildingType || '_REQUIREMENT', 'BuildingType', BuildingType FROM Buildings
+    WHERE BuildingType IN ('BUILDING_STABLE', 'BUILDING_BARRACKS')
+        OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType IN ('BUILDING_STABLE', 'BUILDING_BARRACKS'));
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_CITY_HAS_NO_BARRACKS_OR_STABLE_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT 'BBG_CITY_HAS_NO_BARRACKS_OR_STABLE_REQSET', 'BBG_CITY_HAS_NO_' || BuildingType || '_REQUIREMENT' FROM Buildings
+    WHERE BuildingType IN ('BUILDING_STABLE', 'BUILDING_BARRACKS')
+        OR BuildingType IN (SELECT CivUniqueBuildingType FROM BuildingReplaces WHERE ReplacesBuildingType IN ('BUILDING_STABLE', 'BUILDING_BARRACKS'));
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent, SubjectRequirementSetId) VALUES
+    ('BBG_GREATPERSON_WALLENSTEIN_BARRACKS', 'MODIFIER_SINGLE_CITY_GRANT_BUILDING_IN_CITY_IGNORE', 1, 1, 'BBG_CITY_HAS_NO_BARRACKS_OR_STABLE_REQSET'),
+    ('BBG_GREATPERSON_WALLENSTEIN_ARMORY', 'MODIFIER_SINGLE_CITY_GRANT_BUILDING_IN_CITY_IGNORE', 1, 1, NULL),
+    ('BBG_GREATPERSON_WALLENSTEIN_ARMORIES_PRODUCTION', 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_YIELD_CHANGE', 0, 1, NULL);
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_GREATPERSON_WALLENSTEIN_BARRACKS', 'BuildingType', 'BUILDING_BARRACKS'),
+    ('BBG_GREATPERSON_WALLENSTEIN_ARMORY', 'BuildingType', 'BUILDING_ARMORY'),
+    ('BBG_GREATPERSON_WALLENSTEIN_ARMORIES_PRODUCTION', 'BuildingType', 'BUILDING_ARMORY'),
+    ('BBG_GREATPERSON_WALLENSTEIN_ARMORIES_PRODUCTION', 'YieldType', 'YIELD_PRODUCTION'),
+    ('BBG_GREATPERSON_WALLENSTEIN_ARMORIES_PRODUCTION', 'Amount', 2);
+INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, ModifierId, AttachmentTargetType) VALUES
+    ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'BBG_GREATPERSON_WALLENSTEIN_BARRACKS', 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE'),
+    ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'BBG_GREATPERSON_WALLENSTEIN_ARMORY', 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE'),
+    ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'BBG_GREATPERSON_WALLENSTEIN_ARMORIES_PRODUCTION', 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE');
+
 ---- ============================
 ---- GREAT GENERAL (Simon Bolivar)
 ---- ============================
@@ -246,3 +319,10 @@ UPDATE GreatPersonIndividuals SET ActionRequiresVisibleLuxury=0 WHERE GreatPerso
 UPDATE GreatPersonIndividuals SET ActionEffectTileHighlighting=0 WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN';
 UPDATE GreatPersonIndividuals SET ActionRequiresVisibleLuxury=1 WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_RAJENDRA_CHOLA';
 UPDATE GreatPersonIndividuals SET ActionEffectTileHighlighting=1 WHERE GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_RAJENDRA_CHOLA';
+
+-- 10/12/26 swap Magellan (+3 combat strength for naval units) and Ching Shih (500 gold and +60% sea trade routes plunder) effects
+UPDATE GreatPersonIndividualActionModifiers SET GreatPersonIndividualType = CASE
+        WHEN GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN' THEN 'GREAT_PERSON_INDIVIDUAL_CHING_SHIH'
+        ELSE 'GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN' END
+    WHERE (GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_FERDINAND_MAGELLAN' AND ModifierId='GREATPERSON_RAJENDRA_CHOLA_ACTIVE')
+        OR GreatPersonIndividualType='GREAT_PERSON_INDIVIDUAL_CHING_SHIH';

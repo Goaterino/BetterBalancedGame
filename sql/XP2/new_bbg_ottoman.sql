@@ -115,3 +115,7 @@ INSERT INTO GovernorPromotionModifiers (GovernorPromotionType, ModifierId) VALUE
     ('GOVERNOR_PROMOTION_GRAND_VISIER', 'BBG_IBRAHIM_HOUSING'),
     ('GOVERNOR_PROMOTION_GRAND_VISIER', 'BBG_IBRAHIM_AMENITY');
 
+
+-- 10/12/26 Grand Bazaar cost 110 -> 130 (online speed), extra trade route capacity only with Banking
+UPDATE Buildings SET Cost=260 WHERE BuildingType='BUILDING_GRAND_BAZAAR';
+UPDATE Modifiers SET OwnerRequirementSetId='BBG_UTILS_PLAYER_HAS_TECH_BANKING' WHERE ModifierId='BBG_GRAND_BAZAAR_TRADEROUTE_CAPACITY';

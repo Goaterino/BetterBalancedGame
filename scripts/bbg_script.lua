@@ -42,8 +42,9 @@ local iReligion_DecayTech = GameInfo.Technologies["TECH_SCIENTIFIC_THEORY"].Inde
 local iReligion_ByzantiumRange = 90; -- In tiles covered, 90 tiles covered = 5 tiles radius 
 local iReligion_ByzantiumMultiplier = 5; -- multipler X unit base combat strength
 
-local iTrait_GilgameshPillageRange = 6; -- In Radius 6 anything less than 6 excluding 6
-local iTrait_GilgameshXPRange = 6; -- In Radius 6 anything less than 6 excluding 6
+-- 10/12/26 range increased from 5 to 8 tiles
+local iTrait_GilgameshPillageRange = 9; -- In Radius 9 anything less than 9 excluding 9
+local iTrait_GilgameshXPRange = 9; -- In Radius 9 anything less than 9 excluding 9
 
 local iDomination_level = 0.60;
 
@@ -195,6 +196,36 @@ function OnGameTurnStarted( turn:number )
 	--print ("BBG TURN STARTING: " .. turn);
 	Check_DominationVictory()
 	Check_Barbarians()
+	DisciplineUpdateRecon()
+end
+
+-- 10/12/26 Discipline : the recon sight bonus only works if the card was already slotted at the start of the turn
+function DisciplineUpdateRecon()
+	local kPolicy = GameInfo.Policies["POLICY_DISCIPLINE"]
+	local kAbility = GameInfo.UnitAbilities["BBG_DISCIPLINE_READY_ABILITY"]
+	if kPolicy == nil or kAbility == nil then
+		return
+	end
+	for _, iPlayerID in ipairs(PlayerManager.GetAliveMajorIDs()) do
+		local pPlayer = Players[iPlayerID]
+		local bActive = false
+		local pCulture = pPlayer:GetCulture()
+		if pCulture ~= nil then
+			bActive = pCulture:IsPolicyActive(kPolicy.Index)
+		end
+		for _, pUnit in pPlayer:GetUnits():Members() do
+			local kUnit = GameInfo.Units[pUnit:GetType()]
+			if kUnit ~= nil and kUnit.PromotionClass == "PROMOTION_CLASS_RECON" then
+				local pAbilities = pUnit:GetAbility()
+				local iCount = pAbilities:GetAbilityCount("BBG_DISCIPLINE_READY_ABILITY")
+				if bActive and iCount < 1 then
+					pAbilities:ChangeAbilityCount("BBG_DISCIPLINE_READY_ABILITY", 1 - iCount)
+				elseif not bActive and iCount > 0 then
+					pAbilities:ChangeAbilityCount("BBG_DISCIPLINE_READY_ABILITY", -iCount)
+				end
+			end
+		end
+	end
 end
 
 function OnByzantiumCombatOccurred(attackerPlayerID :number, attackerUnitID :number, defenderPlayerID :number, defenderUnitID :number, attackerDistrictID :number, defenderDistrictID :number)
@@ -4213,6 +4244,209 @@ end
 --	Initialize
 -- ===========================================================================
 
+-- 10/12/26 Gandhi: +2 faith in the City Center per religion present in the city (modifiers in Base/India.sql read this property)
+function OnGameTurnStartedUpdateGandhiReligions(iTurn)
+	for _, iPlayerID in ipairs(PlayerManager.GetAliveMajorIDs()) do
+		if PlayerConfigurations[iPlayerID]:GetLeaderTypeName() == "LEADER_GANDHI" then
+			for _, pCity in Players[iPlayerID]:GetCities():Members() do
+				-- CityReligion:GetReligionsInCity only exists in the UI context, gameplay has GetNumFollowers(religionIndex)
+				local nReligions = 0
+				local pCityReligion = pCity:GetReligion()
+				for tReligion in GameInfo.Religions() do
+					if tReligion.ReligionType ~= "RELIGION_PANTHEON" and pCityReligion:GetNumFollowers(tReligion.Index) > 0 then
+						nReligions = nReligions + 1
+					end
+				end
+				local pPlot = Map.GetPlot(pCity:GetX(), pCity:GetY())
+				if pPlot ~= nil and pPlot:GetProperty("BBG_GANDHI_CITY_RELIGIONS") ~= nReligions then
+					pPlot:SetProperty("BBG_GANDHI_CITY_RELIGIONS", nReligions)
+					print("BBG - Gandhi religions in city", pCity:GetName(), nReligions)
+				end
+			end
+		end
+	end
+end
+
+-- 14/12/26 Barbarossa: +1 faith in the City Center per visible resource adjacent to the city's Holy Site (modifiers in Base/Germany.sql read this property)
+function BBGGetHolySiteDistrictIndexes()
+	local tIndexes = {}
+	if GameInfo.Districts["DISTRICT_HOLY_SITE"] ~= nil then
+		table.insert(tIndexes, GameInfo.Districts["DISTRICT_HOLY_SITE"].Index)
+	end
+	for tReplace in GameInfo.DistrictReplaces() do
+		if tReplace.ReplacesDistrictType == "DISTRICT_HOLY_SITE" and GameInfo.Districts[tReplace.CivUniqueDistrictType] ~= nil then
+			table.insert(tIndexes, GameInfo.Districts[tReplace.CivUniqueDistrictType].Index)
+		end
+	end
+	return tIndexes
+end
+
+-- PlayerResources:IsResourceVisible only exists in the UI context, check the resource reveal tech/civic instead
+function BBGPlayerCanSeeResource(pPlayer, tResource)
+	if tResource == nil then
+		return false
+	end
+	if tResource.PrereqTech ~= nil and GameInfo.Technologies[tResource.PrereqTech] ~= nil
+			and not pPlayer:GetTechs():HasTech(GameInfo.Technologies[tResource.PrereqTech].Index) then
+		return false
+	end
+	if tResource.PrereqCivic ~= nil and GameInfo.Civics[tResource.PrereqCivic] ~= nil
+			and not pPlayer:GetCulture():HasCivic(GameInfo.Civics[tResource.PrereqCivic].Index) then
+		return false
+	end
+	return true
+end
+
+function OnGameTurnStartedUpdateBarbarossaHolySites(iTurn)
+	for _, iPlayerID in ipairs(PlayerManager.GetAliveMajorIDs()) do
+		if PlayerConfigurations[iPlayerID]:GetLeaderTypeName() == "LEADER_BARBAROSSA" then
+			local pPlayer = Players[iPlayerID]
+			local tHolySiteIndexes = BBGGetHolySiteDistrictIndexes()
+			for _, pCity in Players[iPlayerID]:GetCities():Members() do
+				local nResources = 0
+				local pCityDistricts = pCity:GetDistricts()
+				local tHolySites = {}
+				for _, iDistrictIndex in ipairs(tHolySiteIndexes) do
+					if pCityDistricts:HasDistrict(iDistrictIndex) then
+						local pDistrict = pCityDistricts:GetDistrict(iDistrictIndex)
+						if pDistrict ~= nil and tHolySites[pDistrict:GetX() .. "_" .. pDistrict:GetY()] == nil then
+							tHolySites[pDistrict:GetX() .. "_" .. pDistrict:GetY()] = pDistrict
+						end
+					end
+				end
+				for _, pDistrict in pairs(tHolySites) do
+					if pDistrict:IsComplete() and not pDistrict:IsPillaged() then
+						for iDirection = 0, DirectionTypes.NUM_DIRECTION_TYPES - 1 do
+							local pAdjPlot = Map.GetAdjacentPlot(pDistrict:GetX(), pDistrict:GetY(), iDirection)
+							if pAdjPlot ~= nil then
+								local iResource = pAdjPlot:GetResourceType()
+								if iResource ~= nil and iResource >= 0 and BBGPlayerCanSeeResource(pPlayer, GameInfo.Resources[iResource]) then
+									nResources = nResources + 1
+								end
+							end
+						end
+					end
+				end
+				local pPlot = Map.GetPlot(pCity:GetX(), pCity:GetY())
+				if pPlot ~= nil and pPlot:GetProperty("BBG_BARBAROSSA_HOLY_SITE_RESOURCES") ~= nResources then
+					pPlot:SetProperty("BBG_BARBAROSSA_HOLY_SITE_RESOURCES", nResources)
+					print("BBG - Barbarossa holy site resources", pCity:GetName(), nResources)
+				end
+			end
+		end
+	end
+end
+
+-- 10/12/26 City-States cannot have builders before turn 20 (builder production is set to -100% in base.sql, this removes purchased ones)
+local BBG_CS_BUILDER_MIN_TURN = 20
+function OnGameTurnStartedRemoveCityStateBuilders(iTurn)
+	if Game.GetCurrentGameTurn() >= BBG_CS_BUILDER_MIN_TURN then
+		return
+	end
+	local iBuilder = GameInfo.Units["UNIT_BUILDER"].Index
+	for _, iPlayerID in ipairs(PlayerManager.GetAliveMinorIDs()) do
+		local pPlayer = Players[iPlayerID]
+		if pPlayer ~= nil and pPlayer:IsMajor() == false and pPlayer:IsBarbarian() == false then
+			local tBuilders = {}
+			for _, pUnit in pPlayer:GetUnits():Members() do
+				if pUnit:GetType() == iBuilder then
+					table.insert(tBuilders, pUnit)
+				end
+			end
+			for _, pUnit in ipairs(tBuilders) do
+				UnitManager.Kill(pUnit)
+			end
+		end
+	end
+end
+
+-- 13/12/26 capturing a city from a major civ: -100% war weariness for 10 turns (modifier in Base/base.sql reads the capital plot property)
+-- Not cumulative: a new capture restarts the 10 turns. The expiration turn is stored as a player property so it survives reloads.
+local BBG_CAPTURE_WAR_WEARINESS_TURNS = 10
+
+function BBGUpdateCaptureWarWeariness(iPlayerID)
+	local pPlayer = Players[iPlayerID]
+	local iExpiration = pPlayer:GetProperty("BBG_CAPTURE_WAR_WEARINESS_END")
+	local value = nil
+	if iExpiration ~= nil and Game.GetCurrentGameTurn() <= iExpiration then
+		value = 1
+	end
+	for _, pCity in pPlayer:GetCities():Members() do
+		local pPlot = Map.GetPlot(pCity:GetX(), pCity:GetY())
+		if pPlot ~= nil and pPlot:GetProperty("BBG_CAPTURE_WAR_WEARINESS") ~= value then
+			pPlot:SetProperty("BBG_CAPTURE_WAR_WEARINESS", value)
+		end
+	end
+end
+
+function OnCityConqueredCaptureWarWeariness(iNewOwnerID, iOldOwnerID, iCityID, iX, iY)
+	local pNewOwner = Players[iNewOwnerID]
+	local pOldOwner = Players[iOldOwnerID]
+	if pNewOwner == nil or pOldOwner == nil or not pNewOwner:IsMajor() or not pOldOwner:IsMajor() then
+		return
+	end
+	pNewOwner:SetProperty("BBG_CAPTURE_WAR_WEARINESS_END", Game.GetCurrentGameTurn() + BBG_CAPTURE_WAR_WEARINESS_TURNS - 1)
+	BBGUpdateCaptureWarWeariness(iNewOwnerID)
+	-- the captured city may not be listed in the new owner's cities yet: set its plot explicitly
+	local pPlot = Map.GetPlot(iX, iY)
+	if pPlot ~= nil then
+		pPlot:SetProperty("BBG_CAPTURE_WAR_WEARINESS", 1)
+	end
+end
+
+function OnGameTurnStartedUpdateCaptureWarWeariness(iTurn)
+	for _, iPlayerID in ipairs(PlayerManager.GetAliveMajorIDs()) do
+		BBGUpdateCaptureWarWeariness(iPlayerID)
+	end
+end
+
+-- 13/12/26 the military engineer granted by Boudica only has 2 charges (Base/Units.sql : BBG_ABILITY_BOUDICA_ENGINEER_CHARGES gives -1 charge)
+-- Works whether OnGreatPersonActivated is fired before or after the engineer is created:
+-- - after : the engineer is the last unit created in the game, it is caught in the activation event
+-- - before : the activation leaves a pending flag, the engineer is caught when it is created
+local iBBGUnitsCreated = 0
+local tBBGLastEngineer = nil
+local tBBGBoudicaPending = {}
+
+function BBGGiveBoudicaEngineerAbility(iPlayerID, iUnitID, sOrder)
+	local pUnit = UnitManager.GetUnit(iPlayerID, iUnitID)
+	if pUnit == nil then
+		return
+	end
+	local pAbilities = pUnit:GetAbility()
+	if pAbilities:GetAbilityCount("BBG_ABILITY_BOUDICA_ENGINEER_CHARGES") < 1 then
+		pAbilities:ChangeAbilityCount("BBG_ABILITY_BOUDICA_ENGINEER_CHARGES", 1)
+		print("BBG - Boudica engineer -1 charge (" .. sOrder .. "), unit", iUnitID)
+	end
+end
+
+function OnUnitCreatedBoudicaEngineer(iPlayerID, iUnitID)
+	iBBGUnitsCreated = iBBGUnitsCreated + 1
+	local pUnit = UnitManager.GetUnit(iPlayerID, iUnitID)
+	if pUnit == nil or GameInfo.Units[pUnit:GetType()].UnitType ~= "UNIT_MILITARY_ENGINEER" then
+		return
+	end
+	if tBBGBoudicaPending[iPlayerID] then
+		tBBGBoudicaPending[iPlayerID] = nil
+		BBGGiveBoudicaEngineerAbility(iPlayerID, iUnitID, "created after activation")
+		return
+	end
+	tBBGLastEngineer = { Player = iPlayerID, Unit = iUnitID, Count = iBBGUnitsCreated }
+end
+
+function OnGreatPersonActivatedBoudicaEngineer(iPlayerID, iUnitID, iGPIndividual, iGPClass)
+	local kBoudica = GameInfo.GreatPersonIndividuals["GREAT_PERSON_INDIVIDUAL_BOUDICA"]
+	if kBoudica == nil or iGPIndividual ~= kBoudica.Index then
+		return
+	end
+	if tBBGLastEngineer ~= nil and tBBGLastEngineer.Player == iPlayerID and tBBGLastEngineer.Count == iBBGUnitsCreated then
+		BBGGiveBoudicaEngineerAbility(iPlayerID, tBBGLastEngineer.Unit, "created before activation")
+		tBBGLastEngineer = nil
+	else
+		tBBGBoudicaPending[iPlayerID] = true
+	end
+end
+
 function Initialize()
 	--print("BBG - Gameplay Script Launched")
 	local currentTurn = Game.GetCurrentGameTurn()
@@ -4234,6 +4468,13 @@ function Initialize()
 	Events.LoadGameViewStateDone.Add(InitializeMacedonTraitTurnTracker);
 
 	GameEvents.OnGameTurnStarted.Add(OnGameTurnStarted);
+	GameEvents.OnGameTurnStarted.Add(OnGameTurnStartedRemoveCityStateBuilders);
+	GameEvents.OnGameTurnStarted.Add(OnGameTurnStartedUpdateGandhiReligions);
+	GameEvents.OnGameTurnStarted.Add(OnGameTurnStartedUpdateBarbarossaHolySites);
+	GameEvents.OnGameTurnStarted.Add(OnGameTurnStartedUpdateCaptureWarWeariness);
+	GameEvents.CityConquered.Add(OnCityConqueredCaptureWarWeariness);
+	GameEvents.UnitCreated.Add(OnUnitCreatedBoudicaEngineer);
+	GameEvents.OnGreatPersonActivated.Add(OnGreatPersonActivatedBoudicaEngineer);
 	--print("BBG Barb Hooks Added")
 	--print("BBG Domination Victory Hook Added")
 	-- monk spread
@@ -4307,14 +4548,12 @@ function Initialize()
 			GameEvents.OnCombatOccurred.Add(OnGilgaCombatOccurred)
 			--print("BBG Gilga Hooks Added")
 			-- 15/12/24 starting warcart removed
-			-- if PlayerConfigurations[iPlayerID]:GetCivilizationTypeName() == "CIVILIZATION_SUMERIA" then
-			-- 	--print("Sumeria Detected")
-			-- 	if currentTurn == startTurn then
-			-- 		ApplySumeriaTrait()
-			-- 		--InitBarbData()
-			-- 	end
-			-- 	--print("Sumeria Warcart Added")
-			-- end
+			-- 10/12/26 starting warcart is back (replaces the starting warrior)
+			if PlayerConfigurations[iPlayerID]:GetCivilizationTypeName() == "CIVILIZATION_SUMERIA" then
+				if currentTurn == startTurn then
+					ApplySumeriaTrait()
+				end
+			end
 		elseif PlayerConfigurations[iPlayerID]:GetCivilizationTypeName() == "CIVILIZATION_SUMERIA" then
 			--print("Sumeria Detected")
 			if currentTurn == startTurn then

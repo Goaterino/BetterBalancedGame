@@ -93,3 +93,7 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 
 -- Cyrus surprise war movement bonus nullified
 UPDATE ModifierArguments SET Value='0' WHERE ModifierId='TRAIT_FALLBABYLON_SURPRISE_MOVEMENT' and Name='Amount';
+
+-- 10/12/26 Pairidaeza +1 production with Diplomatic Service (alliances)
+INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqCivic) VALUES
+    (26101, 'IMPROVEMENT_PAIRIDAEZA', 'YIELD_PRODUCTION', 1, 'CIVIC_DIPLOMATIC_SERVICE');

@@ -29,7 +29,8 @@ UPDATE ModifierArguments SET Value='20' WHERE ModifierId='GDR_AA_DEFENSE' AND Na
 UPDATE Units SET Cost=310 WHERE UnitType='UNIT_CAVALRY';
 
 -- 03/10/22: movement from 6 to 5
-UPDATE Units SET BaseMoves=5 WHERE UnitType='UNIT_HELICOPTER';
+-- 10/12/26 5 -> 6
+UPDATE Units SET BaseMoves=6 WHERE UnitType='UNIT_HELICOPTER';
 
 -- 04/07/26 Light cav heal +10 on kill
 -- 29/08/26 reverted
@@ -116,7 +117,9 @@ INSERT INTO ModifierStrings(ModifierId, Context, Text) VALUES
 INSERT INTO Types(Type, Kind) VALUES
     ('BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE', 'KIND_ABILITY');
 INSERT INTO TypeTags(Type, Tag) VALUES
-    ('BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE', 'CLASS_HEAVY_CAVALRY');
+    ('BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE', 'CLASS_HEAVY_CAVALRY'),
+    -- 10/12/26 Sumerian War Cart also gets the bonus vs melee
+    ('BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE', 'CLASS_WAR_CART');
 
 INSERT INTO UnitAbilities(UnitAbilityType, Name, Description) VALUES
     ('BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE', 'LOC_BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE_NAME', 'LOC_BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE_DESC');
@@ -124,7 +127,8 @@ INSERT INTO UnitAbilityModifiers(UnitAbilityType, ModifierId) VALUES
     ('BBG_ABILITY_HEAVY_CAVALRY_BONUS_VS_MELEE', 'BBG_HEAVY_CAVALRY_BONUS_VS_MELEE');
 
 -- 12/07/26 rework heavy chariot as an answer to melee uu
-UPDATE Units set Combat=36, BaseMoves=2, Cost=90 where UnitType='UNIT_HEAVY_CHARIOT';
+-- 10/12/26 36 -> 38
+UPDATE Units set Combat=38, BaseMoves=2, Cost=90 where UnitType='UNIT_HEAVY_CHARIOT';
 --=======================================================================
 --******                        RECON                              ******
 --=======================================================================
@@ -473,6 +477,20 @@ UPDATE Units SET ObsoleteCivic=NULL WHERE UnitType IN ('UNIT_BATTERING_RAM', 'UN
 UPDATE Units SET BaseMoves=3 WHERE UnitType='UNIT_MILITARY_ENGINEER';
 -- 09/03/24 Buff military engineers +1 charge
 UPDATE Units SET BuildCharges=3 WHERE UnitType='UNIT_MILITARY_ENGINEER';
+-- 13/12/26 the military engineer granted by Boudica only has 2 charges
+-- (no modifier can tell a granted unit from a trained one, so bbg_script.lua gives this -1 charge ability to Boudica's engineer)
+INSERT INTO Types (Type, Kind) VALUES
+    ('BBG_ABILITY_BOUDICA_ENGINEER_CHARGES', 'KIND_ABILITY');
+INSERT INTO TypeTags (Type, Tag) VALUES
+    ('BBG_ABILITY_BOUDICA_ENGINEER_CHARGES', 'CLASS_SUPPORT');
+INSERT INTO UnitAbilities (UnitAbilityType, Name, Description, Inactive) VALUES
+    ('BBG_ABILITY_BOUDICA_ENGINEER_CHARGES', 'LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME', 'LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC', 1);
+INSERT INTO Modifiers (ModifierId, ModifierType, Permanent) VALUES
+    ('BBG_BOUDICA_ENGINEER_MINUS_ONE_CHARGE', 'MODIFIER_UNIT_ADJUST_BUILDER_CHARGES', 1);
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_BOUDICA_ENGINEER_MINUS_ONE_CHARGE', 'Amount', '-1');
+INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId) VALUES
+    ('BBG_ABILITY_BOUDICA_ENGINEER_CHARGES', 'BBG_BOUDICA_ENGINEER_MINUS_ONE_CHARGE');
 
 -- 04/07/26 Military Engineers require barracks or stable, moved to engineering (and units buildings in corresponding files)
 UPDATE Units SET PrereqTech='TECH_ENGINEERING' WHERE UnitType='UNIT_MILITARY_ENGINEER';
@@ -744,3 +762,24 @@ INSERT INTO Types (Type, Kind) VALUES
     ('BBG_ABILITY_CHARGE_VS_FORTIFIED_CAVALRY', 'KIND_ABILITY');
 INSERT INTO TypeTags (Type, Tag) VALUES
     ('BBG_ABILITY_CHARGE_VS_FORTIFIED_CAVALRY', 'CLASS_ALL_COMBAT_UNITS');
+--=======================================================================
+--******                    10/12/26 UNITS PATCH                   ******
+--=======================================================================
+-- Recon R2 promotion (Guerrilla) : can move after attacking and also ignores Zone of Control
+INSERT INTO UnitPromotionModifiers (UnitPromotionType, ModifierId) VALUES
+    ('PROMOTION_GUERRILLA', 'IGNOREZOC_IGNORE_ZOC');
+
+-- Siege promotions against land units : Grape Shot +7 -> +5, Shrapnel +10 -> +7
+UPDATE ModifierArguments SET Value='5' WHERE ModifierId='GRAPE_SHOT_BONUS_VS_UNITS' AND Name='Amount';
+UPDATE ModifierArguments SET Value='7' WHERE ModifierId='SHRAPNEL_BONUS_VS_UNITS' AND Name='Amount';
+
+-- Tortoise promotion +10 -> +7
+UPDATE ModifierArguments SET Value='7' WHERE ModifierId='TORTOISE_DEFENSE_BONUS_VS_RANGED_COMBAT' AND Name='Amount';
+
+-- Machine Gun delayed to Plastics
+UPDATE Units SET PrereqTech='TECH_PLASTICS' WHERE UnitType='UNIT_MACHINE_GUN';
+
+-- Siege Tower : no longer lets units ignore walls, it now fully damages walls like the Battering Ram
+DELETE FROM TypeTags WHERE Tag='CLASS_SIEGE_TOWER' AND Type LIKE 'ABILITY_BYPASS_WALLS%';
+INSERT OR IGNORE INTO TypeTags (Type, Tag)
+    SELECT Type, 'CLASS_SIEGE_TOWER' FROM TypeTags WHERE Tag='CLASS_BATTERING_RAM' AND Type LIKE 'ABILITY_ENABLE_WALL_ATTACK%';

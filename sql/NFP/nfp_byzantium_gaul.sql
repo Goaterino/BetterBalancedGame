@@ -11,7 +11,8 @@ INSERT INTO TypeTags(Type, Tag) VALUES
 --==============================================================
 
 -- Reduce statue of zeus from 50 to 35
-UPDATE ModifierArguments SET Value=35 WHERE ModifierId='STAUEZEUS_ANTI_CAVALRY_PRODUCTION' AND Name='Amount';
+-- 10/12/26 35 -> 25
+UPDATE ModifierArguments SET Value=25 WHERE ModifierId='STAUEZEUS_ANTI_CAVALRY_PRODUCTION' AND Name='Amount';
 
 --==============================================================
 --******                  CITY STATE                      ******

@@ -158,3 +158,8 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_MEDITERRANEAN', 'BBG_CLEO_FASTER_HUB_RIVER'),
     ('TRAIT_LEADER_MEDITERRANEAN', 'BBG_CLEO_FASTER_THEATER_RIVER');
 
+
+-- 10/12/26 Sphinx base faith back to 1, +1 faith with Divine Right (Monarchy)
+UPDATE Improvement_YieldChanges SET YieldChange=1 WHERE ImprovementType='IMPROVEMENT_SPHINX' AND YieldType='YIELD_FAITH';
+INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqCivic) VALUES
+    (26105, 'IMPROVEMENT_SPHINX', 'YIELD_FAITH', 1, 'CIVIC_DIVINE_RIGHT');
