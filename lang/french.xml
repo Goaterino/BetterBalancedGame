@@ -2951,19 +2951,19 @@
 			<Text>Arrivée de l'Émissaire</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL_DESC" Language="fr_FR"> <!-- M0 -->
-			<Text>Peut être envoyé dans une Cité-état, où il fournit 3 [ICON_ENVOY] émissaires. [ICON_STRENGTH] Puissance de combat +5 dans le territoire de la ville.[NEWLINE]Les [ICON_ENVOY] émissaires envoyés dans une Cité-état avec laquelle vous échangez une [ICON_TRADEROUTE] route commerciale comptent pour deux.[NEWLINE][ICON_PRODUCTION] Production +30% pour les Plateformes commerciales, les Ports et les Quartiers diplomatiques pour les villes dans un rayon de 20 cases.</Text>
+			<Text>Peut être envoyé dans une Cité-état, où il fournit 3 [ICON_ENVOY] émissaires. [ICON_STRENGTH] Puissance de combat +5 dans le territoire de la ville.[NEWLINE]Les [ICON_ENVOY] émissaires envoyés dans une Cité-état avec laquelle vous échangez une [ICON_TRADEROUTE] route commerciale comptent pour deux.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_NAME" Language="fr_FR"> <!-- L1 -->
 			<Text>Poste avancé</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_DESC" Language="fr_FR"> <!-- L1 -->
-			<Text>[ICON_PRODUCTION] Production +25% pour les bâtiments de Plateforme commerciale, de Port et de Centre Ville pour les villes dans un rayon de 15 cases.</Text>
+			<Text>[ICON_PRODUCTION] Production +30% pour les Plateformes commerciales et les Ports pour les villes dans un rayon de 20 cases.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_NAME" Language="fr_FR"> <!-- L2 -->
 			<Text>Chute de Patte de Jaguar</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_DESC" Language="fr_FR"> <!-- L2 -->
-			<Text>[ICON_PRODUCTION] Production +30% pour tous les bâtiments de Plateforme commerciale et de Port de vos villes.</Text>
+			<Text>[ICON_PRODUCTION] Production +30% pour les bâtiments de Plateforme commerciale, de Port et de Centre-ville pour les villes dans un rayon de 20 cases.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_EXPEDITION_NAME" Language="fr_FR"> <!-- R1 -->
 			<Text>Expédition vers Petén</Text>

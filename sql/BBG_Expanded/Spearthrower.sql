@@ -284,8 +284,11 @@ UPDATE Modifiers SET SubjectRequirementSetId=NULL WHERE ModifierId='MOD_LIME_TEO
 -- Base : 2 -> 3 envoys
 UPDATE ModifierArguments SET Value=3 WHERE ModifierId='BBG_FIREISBORN_BASE_ENVOY' AND Name='Amount';
 
--- Base : old L1 moved into the base ability (envoys doubled with a trade route, district production)
--- District production 25% -> 30%, range 15 -> 20 tiles, also works for Diplomatic Quarters
+-- Base : the envoy duplication (old L1) moves into the base ability, the district production stays on L1
+UPDATE GovernorPromotionModifiers SET GovernorPromotionType='GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL'
+    WHERE GovernorPromotionType='GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST' AND ModifierId='BBG_DUPLICATE_ENVOY_IF_TRADER';
+
+-- 20 tiles range for L1 and L2
 INSERT INTO Requirements (RequirementId, RequirementType) VALUES
     ('BBG_PLOT_20_TILES_MAX_REQUIREMENT', 'REQUIREMENT_PLOT_ADJACENT_TO_OWNER');
 INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
@@ -296,35 +299,15 @@ INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
     ('BBG_PLOT_20_TILES_MAX_REQSET', 'BBG_PLOT_20_TILES_MAX_REQUIREMENT');
 
-INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
-    ('BBG_DIPLOMATIC_QUARTER_PRODUCTION', 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', 'BBG_PLOT_20_TILES_MAX_REQSET');
-INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
-    ('BBG_DIPLOMATIC_QUARTER_PRODUCTION', 'DistrictType', 'DISTRICT_DIPLOMATIC_QUARTER'),
-    ('BBG_DIPLOMATIC_QUARTER_PRODUCTION', 'Amount', 30);
+-- L1 : +30% production toward Commercial Hub and Harbor districts within 20 tiles (was 25% within 15 tiles)
 UPDATE Modifiers SET SubjectRequirementSetId='BBG_PLOT_20_TILES_MAX_REQSET' WHERE ModifierId IN ('BBG_HARBOR_PRODUCTION', 'BBG_HUB_PRODUCTION');
 UPDATE ModifierArguments SET Value=30 WHERE ModifierId IN ('BBG_HARBOR_PRODUCTION', 'BBG_HUB_PRODUCTION') AND Name='Amount';
 
-UPDATE GovernorPromotionModifiers SET GovernorPromotionType='GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL'
-    WHERE GovernorPromotionType='GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST';
-INSERT INTO GovernorPromotionModifiers (GovernorPromotionType, ModifierId) VALUES
-    ('GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL', 'BBG_DIPLOMATIC_QUARTER_PRODUCTION');
-
--- L1 : old L2 (+25% production toward hub, harbor and city center buildings within 15 tiles)
-UPDATE GovernorPromotionModifiers SET GovernorPromotionType='GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST'
-    WHERE GovernorPromotionType='GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL';
-
--- L2 : +30% production toward all Commercial Hub and Harbor buildings
-INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
-    ('BBG_FIREISBORN_HUB_BUILDINGS_PRODUCTION', 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_PRODUCTION'),
-    ('BBG_FIREISBORN_HARBOR_BUILDINGS_PRODUCTION', 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_PRODUCTION');
-INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
-    ('BBG_FIREISBORN_HUB_BUILDINGS_PRODUCTION', 'DistrictType', 'DISTRICT_COMMERCIAL_HUB'),
-    ('BBG_FIREISBORN_HUB_BUILDINGS_PRODUCTION', 'Amount', 30),
-    ('BBG_FIREISBORN_HARBOR_BUILDINGS_PRODUCTION', 'DistrictType', 'DISTRICT_HARBOR'),
-    ('BBG_FIREISBORN_HARBOR_BUILDINGS_PRODUCTION', 'Amount', 30);
-INSERT INTO GovernorPromotionModifiers (GovernorPromotionType, ModifierId) VALUES
-    ('GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL', 'BBG_FIREISBORN_HUB_BUILDINGS_PRODUCTION'),
-    ('GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL', 'BBG_FIREISBORN_HARBOR_BUILDINGS_PRODUCTION');
+-- L2 : +30% production toward Commercial Hub, Harbor and City Center buildings within 20 tiles (was 25% within 15 tiles)
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_PLOT_20_TILES_MAX_REQSET'
+    WHERE ModifierId IN ('BBG_CITY_CENTER_BUILDING_PRODUCTION', 'BBG_HUB_BUILDING_PRODUCTION', 'BBG_HARBOR_BUILDING_PRODUCTION');
+UPDATE ModifierArguments SET Value=30
+    WHERE ModifierId IN ('BBG_CITY_CENTER_BUILDING_PRODUCTION', 'BBG_HUB_BUILDING_PRODUCTION', 'BBG_HARBOR_BUILDING_PRODUCTION') AND Name='Amount';
 
 -- M3 : also +3 influence points per turn per City-State you are suzerain of (same mechanism as the favor)
 INSERT INTO Types (Type, Kind) VALUES
