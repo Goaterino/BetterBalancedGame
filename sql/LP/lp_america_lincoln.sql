@@ -21,12 +21,13 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 
 -- Base unit discount
 -- 14/10/23 removed
--- INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
---     ('BBG_LINCOLN_UNITMAINTENANCEDISCOUNT', 'MODIFIER_PLAYER_ADJUST_UNIT_MAINTENANCE_DISCOUNT');
--- INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
---     ('BBG_LINCOLN_UNITMAINTENANCEDISCOUNT', 'Amount', '1');
--- INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
---     ('TRAIT_LEADER_LINCOLN', 'BBG_LINCOLN_UNITMAINTENANCEDISCOUNT');
+-- 20/12/26 back : -1 gold maintenance for all units (same as Conscription)
+INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
+    ('BBG_LINCOLN_UNITMAINTENANCEDISCOUNT', 'MODIFIER_PLAYER_ADJUST_UNIT_MAINTENANCE_DISCOUNT');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_LINCOLN_UNITMAINTENANCEDISCOUNT', 'Amount', '1');
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
+    ('TRAIT_LEADER_LINCOLN', 'BBG_LINCOLN_UNITMAINTENANCEDISCOUNT');
 
 -- 19/06/25 Free units no longer get +5
 DELETE FROM UnitAbilityModifiers WHERE ModifierId='LINCOLN_MELEE_BUFF';
@@ -52,13 +53,3 @@ INSERT INTO TraitModifiers(TraitType, ModifierId)
 	SELECT 'TRAIT_LEADER_LINCOLN', 'BBG_LINCOLN_INDUSTRIAL_ZONE_CULTURE_' || buildingType
 	FROM Buildings WHERE PrereqDistrict='DISTRICT_INDUSTRIAL_ZONE';
 
--- 13/12/26 each free unit from Industrial Zones and their buildings gives +1 gold per turn to the empire (offsets 1 gold of its maintenance)
--- MODIFIER_PLAYER_ADJUST_UNIT_MAINTENANCE_DISCOUNT can't be used : the discount is stored on the player, so each free unit lowered the maintenance of every unit
--- player yield (not a city yield) so city gold multipliers don't boost it
-INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
-    ('BBG_LINCOLN_FREE_UNITS_GOLD', 'MODIFIER_PLAYER_ADJUST_YIELD_CHANGE');
-INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
-    ('BBG_LINCOLN_FREE_UNITS_GOLD', 'YieldType', 'YIELD_GOLD'),
-    ('BBG_LINCOLN_FREE_UNITS_GOLD', 'Amount', '1');
-INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId) VALUES
-    ('ABILITY_LINCOLN_MELEE_UNITS', 'BBG_LINCOLN_FREE_UNITS_GOLD');
