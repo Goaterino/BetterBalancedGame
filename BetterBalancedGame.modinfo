@@ -17,14 +17,14 @@
 <!-- WIP ModID -->
 <Mod id="cb84075d-5007-4207-b662-c35a5f7be254" version="70600">
 	<Properties>
-		<Name>Better Balanced Game 7.6.0 (bêta)</Name>
+		<Name>Better Balanced Game 7.7.0 (beta)</Name>
 		<Description>
-			BETA build of Better Balanced Game 7.6.0
+			BETA build of Better Balanced Game 7.7.0
 		</Description>
 		<Teaser>Mod to balance multiplayer game.</Teaser>
-		<Authors>github.com/CivilizationVIBetterBalancedGame</Authors>
+		<Authors>github.com/Goaterino</Authors>
 		<Version>70600</Version>
-		<SpecialThanks>abstr, acsess, Apeul, Bastik, Bobnotarobot, Calcifer, codenaugh, coloo, D. / Jack The Narrator, Hej, Facu, FaelSCCP, FlashyFeeds, fl0r3k, GLaYD, goldfire, iElden, Ignasiuz, keride, Kid, Klas, MarsLife(puj), Moumoulax, Onyxum, OSCAR., Pebbleton, priz, robal, seed.of.apricot, Sent Kurokawa, _vadya_queen, VioletXU1534, Vodairo, wazabaza, WhySoHate, Ybanca, Yenaleesternberg, ZhenjaMax, 3JIO6HbIU_Kycb</SpecialThanks>
+		<SpecialThanks>abstr, acsess, Apeul, Bastik, Bobnotarobot, Calcifer, codenaugh, coloo, D. / Jack The Narrator, Hej, Facu, FaelSCCP, FlashyFeeds, fl0r3k, GLaYD, goldfire, iElden, Ignasiuz, keride, Kid, Klas, MarsLife(puj), Moumoulax, Onyxum, OSCAR., Pebbleton, priz, robal, seed.of.apricot, Sent Kurokawa, _vadya_queen, VioletXU1534, Vodairo, wazabaza, WhySoHate, Ybanca, Yenaleesternberg, ZhenjaMax, 3JIO6HbIU_Kycb, Goaterino</SpecialThanks>
 		<CompatibleVersions>2.0</CompatibleVersions>
 	</Properties>
 
@@ -1216,6 +1216,20 @@
 			<File>data/new_bbg_icons.xml</File>
 			<File>data/bbg_teutonic_knight_icons.sql</File>
 		</UpdateIcons>
+		<!-- 20/12/26 Teutonic Knight 3D model (from the Black Death scenario), moved from BBG Expanded -->
+		<UpdateArt id="bbg_TeutonicKnightArt">
+			<Properties>
+				<LoadOrder>100</LoadOrder>
+			</Properties>
+			<File>art/TeutonicKnight/BBG Teutonic Knight Art.dep</File>
+		</UpdateArt>
+		<!-- 20/12/26 the BBG Great Generals (Subotai, Wallenstein) use the existing Great General models of their era, moved from BBG Expanded -->
+		<UpdateArt id="bbg_GeneralsArt">
+			<Properties>
+				<LoadOrder>100</LoadOrder>
+			</Properties>
+			<File>art/Generals/BBG Generals Art.dep</File>
+		</UpdateArt>
 		<!-- -->
 		<ReplaceUIScript id="bbg_worldranking">
 			<Properties>
@@ -1578,6 +1592,25 @@
 
 		<File>data/new_bbg_icons.xml</File>
 		<File>data/bbg_teutonic_knight_icons.sql</File>
+		<File>art/Generals/ArtDefs/Units_Great_People.artdef</File>
+		<File>art/Generals/BBG Generals Art.dep</File>
+		<File>art/TeutonicKnight/ArtDefs/Unit_Bins.artdef</File>
+		<File>art/TeutonicKnight/ArtDefs/Units.artdef</File>
+		<File>art/TeutonicKnight/BBG Teutonic Knight Art.dep</File>
+		<File>art/TeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_Knight_albedo_Knight_tint</File>
+		<File>art/TeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_ao</File>
+		<File>art/TeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_gloss</File>
+		<File>art/TeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_metalness</File>
+		<File>art/TeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_normal0</File>
+		<File>art/TeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_normal1</File>
+		<File>art/TeutonicKnight/Platforms/MacOS/BLPs/units/units.blp</File>
+		<File>art/TeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_Knight_albedo_Knight_tint</File>
+		<File>art/TeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_ao</File>
+		<File>art/TeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_gloss</File>
+		<File>art/TeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_metalness</File>
+		<File>art/TeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_normal0</File>
+		<File>art/TeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_normal1</File>
+		<File>art/TeutonicKnight/Platforms/Windows/BLPs/units/units.blp</File>
 		<File>config/config.xml</File>
 		<File>config/config.sql</File>
 

@@ -248,7 +248,7 @@
 		</Replace>
 		<!-- = leader ability (Theodora) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="en_US">
-			<Text>After researching Political Philosophy, Holy Sites provide +1 [ICON_CULTURE] Culture for each adjacent district (+2 with Civil Engineering). Farms provide a +1 [ICON_FAITH] Faith adjacency to Hippodromes and Holy Sites.</Text>
+			<Text>After researching [COLOR:212,115,212,255]Political Philosophy[ENDCOLOR], Holy Sites provide +1 [ICON_CULTURE] Culture for each adjacent district (+2 with [COLOR:212,115,212,255]Civil Engineering[ENDCOLOR]). Farms provide a +1 [ICON_FAITH] Faith adjacency to Hippodromes and Holy Sites.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_THEODORA_HOLYSITE_CULTURE" Language="en_US">
 			<Text>+{1_num} [ICON_CULTURE] Culture from the adjacent {1_Num : plural 1?district; other?districts;}.</Text>
@@ -296,7 +296,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION" Language="en_US">
-			<Text>Canadian unique Builder improvement unlocked with Diplomatic Service. Can be built on Tundra, Tundra Hills, Snow, and Snow Hills. One per city.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent Tundra, Tundra Hills, Snow, and Snow Hills tile.[NEWLINE]+1 [ICON_AMENITIES] Amenity and +2 Appeal to adjacent tiles.[NEWLINE]+2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production with Professional Sports.[NEWLINE]+4 [ICON_CULTURE] Culture if adjacent to a Stadium building.[NEWLINE]+2 [ICON_CULTURE] Culture if adjacent to an Entertainment Complex with Urbanization.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from Culture once Flight is unlocked.</Text>
+			<Text>Canadian unique Builder improvement unlocked with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR]. Can be built on Tundra, Tundra Hills, Snow, and Snow Hills. One per city.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent Tundra, Tundra Hills, Snow, and Snow Hills tile.[NEWLINE]+1 [ICON_AMENITIES] Amenity and +2 Appeal to adjacent tiles.[NEWLINE]+2 [ICON_FOOD] Food and [ICON_PRODUCTION] Production with [COLOR:212,115,212,255]Professional Sports[ENDCOLOR].[NEWLINE]+4 [ICON_CULTURE] Culture if adjacent to a Stadium building.[NEWLINE]+2 [ICON_CULTURE] Culture if adjacent to an Entertainment Complex with [COLOR:212,115,212,255]Urbanization[ENDCOLOR].[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from Culture once [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR] is unlocked.</Text>
 		</Replace>
 
 
@@ -313,10 +313,10 @@
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Mandate of Heaven) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_DESCRIPTION" Language="en_US">
-			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food per wonder built in each city. Canals are unlocked with the Masonry technology.[NEWLINE][NEWLINE]When completing a wonder receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the wonder if available.[NEWLINE][NEWLINE]Great Wall tiles adjacent to another Great Wall tile receive +3 [ICON_FAITH] Faith.</Text>
+			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food per wonder built in each city. Canals are unlocked with the [COLOR_FLOAT_SCIENCE]Masonry[ENDCOLOR] technology.[NEWLINE][NEWLINE]When completing a wonder receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the wonder if available.[NEWLINE][NEWLINE]Great Wall tiles adjacent to another Great Wall tile receive +3 [ICON_FAITH] Faith.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food per wonder built in each city. Canals are unlocked with the Masonry technology.[NEWLINE][NEWLINE]When completing a wonder receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the wonder if available.[NEWLINE][NEWLINE]Great Wall tiles adjacent to another Great Wall tile receive +3 [ICON_FAITH] Faith.</Text>
+			<Text>Builder receive an additional [ICON_CHARGES] charge. When building Ancient and Classical Wonders you may spend Builder [ICON_CHARGES] charge to complete 15% of the Wonder [ICON_PRODUCTION] Production cost. +1 [ICON_FOOD] Food per wonder built in each city. Canals are unlocked with the [COLOR_FLOAT_SCIENCE]Masonry[ENDCOLOR] technology.[NEWLINE][NEWLINE]When completing a wonder receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration from the era of the wonder if available.[NEWLINE][NEWLINE]Great Wall tiles adjacent to another Great Wall tile receive +3 [ICON_FAITH] Faith.</Text>
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Unifier) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_QIN_ALT_DESCRIPTION" Language="en_US">
@@ -337,7 +337,7 @@
 		</Replace>
 		<!-- = leader ability (Wu Zetian) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="en_US">
-			<Text>Receive a free spy (and extra spy capacity) after discovering Divine Right. Can purchase Spies with [ICON_FAITH] Faith. All offensive Spies operate at 1 level higher. Whenever an offensive spy mission is successful, you also gain 100% of the [ICON_SCIENCE] Science, [ICON_CULTURE] Culture, and [ICON_FAITH] Faith that the targeted city earned that turn.[NEWLINE][NEWLINE]Land units within 3 tiles of a Recon unit receive +3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]When completing a Government Plaza building or Diplomatic Quarter building receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration.</Text>
+			<Text>Receive a free spy (and extra spy capacity) after discovering [COLOR:212,115,212,255]Divine Right[ENDCOLOR]. Can purchase Spies with [ICON_FAITH] Faith. All offensive Spies operate at 1 level higher. Whenever an offensive spy mission is successful, you also gain 100% of the [ICON_SCIENCE] Science, [ICON_CULTURE] Culture, and [ICON_FAITH] Faith that the targeted city earned that turn.[NEWLINE][NEWLINE]Land units within 3 tiles of a Recon unit receive +3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]When completing a Government Plaza building or Diplomatic Quarter building receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_RECON_ABILITY_PREVIEW" Language="en_US">
 			<Text>Nearby Recon unit: +3</Text>
@@ -485,7 +485,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION" Language="en_US">
-			<Text>Egyptian unique builder improvement unlocked with Craftsmanship. Cannot be built next to another Sphinx. Cannot be built on Snow tiles.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FOOD] Food on Plains tiles. +1 [ICON_PRODUCTION] Production on Grassland tiles.[NEWLINE]+1 [ICON_CULTURE] Culture if built on Floodplains.[NEWLINE]+1 [ICON_FAITH] Faith with Divine Right.[NEWLINE]+1 [ICON_CULTURE] Culture with Diplomatic Service.[NEWLINE]+1 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture if built next to a wonder.[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production if built on Desert (not Floodplains) or Desert Hills.[NEWLINE]+2 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
+			<Text>Egyptian unique builder improvement unlocked with [COLOR:212,115,212,255]Craftsmanship[ENDCOLOR]. Cannot be built next to another Sphinx. Cannot be built on Snow tiles.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FOOD] Food on Plains tiles. +1 [ICON_PRODUCTION] Production on Grassland tiles.[NEWLINE]+1 [ICON_CULTURE] Culture if built on Floodplains.[NEWLINE]+1 [ICON_FAITH] Faith with [COLOR:212,115,212,255]Divine Right[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] Culture with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR].[NEWLINE]+1 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture if built next to a wonder.[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production if built on Desert (not Floodplains) or Desert Hills.[NEWLINE]+2 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION" Language="en_US">
 			<Text>Egyptian unique builder improvement unlocked with Craftsmanship. Cannot be built next to another Sphinx. Cannot be built on Snow tiles.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture and +2 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FOOD] Food on Plains tiles. +1 [ICON_PRODUCTION] Production on Grassland tiles.[NEWLINE]+1 [ICON_CULTURE] Culture if built on Floodplains.[NEWLINE]+1 [ICON_CULTURE] Culture with Diplomatic Service.[NEWLINE]+1 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture if built next to a wonder.[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production if built on Desert (not Floodplains) or Desert Hills.[NEWLINE]+2 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
@@ -515,7 +515,7 @@
 		</Row>
 		<!-- = leader ability (Victoria - Age of Steam) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="en_US">
-			<Text>+5% [ICON_PRODUCTION] Production in Cities for each Factory and Power Plant in that city.Industrial Zones receive standard adjacency from Royal Navy Dockyards. +20% [ICON_PRODUCTION] Production towards Industrial Zone buildings.[NEWLINE]+1 [ICON_PRODUCTION] Production to all improved Strategic Resources with Early Empire.[NEWLINE]Lighthouse grants +1 [ICON_GREATENGINEER] Great Engineer point per turn.</Text>
+			<Text>+5% [ICON_PRODUCTION] Production in Cities for each Factory and Power Plant in that city.Industrial Zones receive standard adjacency from Royal Navy Dockyards. +20% [ICON_PRODUCTION] Production towards Industrial Zone buildings.[NEWLINE]+1 [ICON_PRODUCTION] Production to all improved Strategic Resources with [COLOR:212,115,212,255]Early Empire[ENDCOLOR].[NEWLINE]Lighthouse grants +1 [ICON_GREATENGINEER] Great Engineer point per turn.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_AOS_ADJENCY_IZ_RND_DESC" Language="en_US">
 			<Text>+{1_num} [ICON_PRODUCTION] Production per adjacent Royal Navy Dockyard.</Text>
@@ -582,10 +582,10 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_DESCRIPTION" Language="en_US">
-			<Text>Ethiopian unique builder improvement unlocked with Drama and Poetry. Can only be built on Hills or Volcanic Soil not adjacent to another Rock-Hewn Church.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +3 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FAITH] Faith with Feudalism.[NEWLINE]+1 [ICON_FAITH] Faith with Reformed Church.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from [ICON_FAITH] Faith after researching Flight.</Text>
+			<Text>Ethiopian unique builder improvement unlocked with [COLOR:212,115,212,255]Drama and Poetry[ENDCOLOR]. Can only be built on Hills or Volcanic Soil not adjacent to another Rock-Hewn Church.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +3 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FAITH] Faith with [COLOR:212,115,212,255]Feudalism[ENDCOLOR].[NEWLINE]+1 [ICON_FAITH] Faith with [COLOR:212,115,212,255]Reformed Church[ENDCOLOR].[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Ethiopian unique builder improvement unlocked with Drama and Poetry. Can only be built on Hills or Volcanic Soil not adjacent to another Rock-Hewn Church. Can only be pillaged (never destroyed) by natural disasters.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +3 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FAITH] Faith with Feudalism.[NEWLINE]+1 [ICON_FAITH] Faith with Reformed Church.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from [ICON_FAITH] Faith after researching Flight.</Text>
+			<Text>Ethiopian unique builder improvement unlocked with [COLOR:212,115,212,255]Drama and Poetry[ENDCOLOR]. Can only be built on Hills or Volcanic Soil not adjacent to another Rock-Hewn Church. Can only be pillaged (never destroyed) by natural disasters.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +3 [ICON_FAITH] Faith.[NEWLINE]+1 [ICON_FAITH] Faith with [COLOR:212,115,212,255]Feudalism[ENDCOLOR].[NEWLINE]+1 [ICON_FAITH] Faith with [COLOR:212,115,212,255]Reformed Church[ENDCOLOR].[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism from [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
 		</Replace>
 
 
@@ -639,7 +639,7 @@
 			<Text>Gallic Confederation</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_CULTURE] Culture on mines after unlocking Bronze Working.[NEWLINE][NEWLINE]Workshops grant +1 [ICON_INFLUENCEPERTURN] Influence per turn. Recruiting a [ICON_GREATENGINEER] Great Engineer grants 1 [ICON_ENVOY] envoy.</Text>
+			<Text>+1 [ICON_CULTURE] Culture on mines after unlocking [COLOR_FLOAT_SCIENCE]Bronze Working[ENDCOLOR].[NEWLINE][NEWLINE]Workshops grant +1 [ICON_INFLUENCEPERTURN] Influence per turn. Recruiting a [ICON_GREATENGINEER] Great Engineer grants 1 [ICON_ENVOY] envoy.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION_DLC" Language="en_US">
 			<Text>+1 [ICON_CULTURE] Culture on mines with Bronze Working.[NEWLINE][NEWLINE]+1 [ICON_INFLUENCEPERTURN] Influence per turn per Workshop and Recruiting a [ICON_GREATENGINEER] Great Engineer grants 1 [ICON_ENVOY] envoy.</Text>
@@ -797,7 +797,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="en_US">
-			<Text>Domestic [ICON_TRADEROUTE] Trade Routes gain +1 [ICON_FOOD] Food for every Mountain tile in the origin city. International [ICON_TRADEROUTE] Trade Routes gain +1 [ICON_GOLD] Gold for every Mountain tile in the origin city. -50% of the normal [ICON_GOLD] Gold cost to purchase Mountain tiles. Mountains receive +1 [ICON_PRODUCTION] Production from the Renaissance era.[NEWLINE][NEWLINE]Gain the Qhapaq Ñan improvement with Foreign Trade. Recon units gain +1 [ICON_CHARGES] build charge to build a Qhapaq Ñan.</Text>
+			<Text>Domestic [ICON_TRADEROUTE] Trade Routes gain +1 [ICON_FOOD] Food for every Mountain tile in the origin city. International [ICON_TRADEROUTE] Trade Routes gain +1 [ICON_GOLD] Gold for every Mountain tile in the origin city. -50% of the normal [ICON_GOLD] Gold cost to purchase Mountain tiles. Mountains receive +1 [ICON_PRODUCTION] Production from the Renaissance era.[NEWLINE][NEWLINE]Gain the Qhapaq Ñan improvement with [COLOR:212,115,212,255]Foreign Trade[ENDCOLOR]. Recon units gain +1 [ICON_CHARGES] build charge to build a Qhapaq Ñan.</Text>
 		</Replace>
 			<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_TERRACE_FARM_DESCRIPTION" Language="en_US">
@@ -1011,7 +1011,7 @@
 		<!-- == KUBLAI (LEADER) == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="en_US">
-			<Text>One extra Economic policy slot in any [ICON_GOVERNMENT] government.[NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international trade route and +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture for each 25 tiles traveled on all trade routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time.[NEWLINE][NEWLINE]China only: receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration after recruiting a [ICON_GreatMerchant] Great Merchant or a [ICON_GreatAdmiral] Great Admiral.</Text>
+			<Text>One extra [COLOR:235,184,35,255]Economic[ENDCOLOR] policy slot in any [ICON_GOVERNMENT] government.[NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international trade route and +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture for each 25 tiles traveled on all trade routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time.[NEWLINE][NEWLINE]China only: receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration after recruiting a [ICON_GreatMerchant] Great Merchant or a [ICON_GreatAdmiral] Great Admiral.</Text>
 		</Replace>
 		
 
@@ -1138,7 +1138,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION" Language="en_US">
-			<Text>Mapuche unique builder improvement unlocked with Craftsmanship. Requires a minimum Appeal of Breathtaking (+4 Appeal).[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production.[NEWLINE][ICON_CULTURE] Culture equal to 75% of the tile's Appeal.[NEWLINE]+1 [ICON_PRODUCTION] Production with Civil Service.[NEWLINE]+1 [ICON_FOOD] Food with Diplomatic Service.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
+			<Text>Mapuche unique builder improvement unlocked with [COLOR:212,115,212,255]Craftsmanship[ENDCOLOR]. Requires a minimum Appeal of Breathtaking (+4 Appeal).[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production.[NEWLINE][ICON_CULTURE] Culture equal to 75% of the tile's Appeal.[NEWLINE]+1 [ICON_PRODUCTION] Production with [COLOR:212,115,212,255]Civil Service[ENDCOLOR].[NEWLINE]+1 [ICON_FOOD] Food with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR].[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
 		</Replace>
 
 
@@ -1254,7 +1254,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="en_US">
-			<Text>Nubian unique builder improvement unlocked at Craftsmanship and limited to 1 per city. Nubian Districts receive standard adjacency from Nubian Pyramids. Can be built on any flat tile or on Hills. Cannot be built next to another Nubian Pyramid.[NEWLINE][NEWLINE]+2 [ICON_FOOD] Food and +2 [ICON_FAITH] Faith.[NEWLINE][NEWLINE]Receives additional yields from adjacent districts:[NEWLINE]+1 [ICON_FOOD] Food for the City Center.[NEWLINE]+1 [ICON_SCIENCE] Science per adjacent Campus.[NEWLINE]+1 [ICON_CULTURE] Culture per adjacent Theater Square.[NEWLINE]+1 [ICON_FAITH] Faith per adjacent Holy Site.[NEWLINE]+1 [ICON_GOLD] Gold per adjacent Commercial Hub and Harbor.[NEWLINE]+1 [ICON_PRODUCTION] Production per adjacent Industrial Zone, Encampment, and Aerodrome.[NEWLINE]+1 [ICON_CULTURE] Culture and +2 [ICON_GOLD] Gold per adjacent Government Plaza and Diplomatic Quarter.</Text>
+			<Text>Nubian unique builder improvement unlocked at [COLOR:212,115,212,255]Craftsmanship[ENDCOLOR] and limited to 1 per city. Nubian Districts receive standard adjacency from Nubian Pyramids. Can be built on any flat tile or on Hills. Cannot be built next to another Nubian Pyramid.[NEWLINE][NEWLINE]+2 [ICON_FOOD] Food and +2 [ICON_FAITH] Faith.[NEWLINE][NEWLINE]Receives additional yields from adjacent districts:[NEWLINE]+1 [ICON_FOOD] Food for the City Center.[NEWLINE]+1 [ICON_SCIENCE] Science per adjacent Campus.[NEWLINE]+1 [ICON_CULTURE] Culture per adjacent Theater Square.[NEWLINE]+1 [ICON_FAITH] Faith per adjacent Holy Site.[NEWLINE]+1 [ICON_GOLD] Gold per adjacent Commercial Hub and Harbor.[NEWLINE]+1 [ICON_PRODUCTION] Production per adjacent Industrial Zone, Encampment, and Aerodrome.[NEWLINE]+1 [ICON_CULTURE] Culture and +2 [ICON_GOLD] Gold per adjacent Government Plaza and Diplomatic Quarter.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PYRAMID_DISTRICT_SCIENCE_DESC" Language="en_US">
 			<Text>+1 [ICON_SCIENCE] Science from adjacent pyramid</Text>
@@ -1306,7 +1306,7 @@
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION" Language="en_US">
-			<Text>A building unique to the Ottomans that replaces the Bank available at Guilds. Accumulate 1 extra Strategic resource for every different type of Strategic resource this city has improved. Receive +1 [ICON_AMENITIES] Amenity for every Luxury resource this city has improved. Grants a [ICON_GOVERNOR] Governor Title when constructed for the first time.[NEWLINE]+1 [ICON_TRADEROUTE] Trade route capacity with Banking.[NEWLINE]+6 [ICON_GOLD] Gold.[NEWLINE]+2 [ICON_GOLD] Gold for each [ICON_TRADEROUTE] trade route from this city.[NEWLINE]+1 [ICON_GOLD] Gold for each [ICON_TRADEROUTE] trade routes to this city.[NEWLINE]+2 [ICON_GreatMerchant] Great Merchant points per turn.</Text>
+			<Text>A building unique to the Ottomans that replaces the Bank available at [COLOR:212,115,212,255]Guilds[ENDCOLOR]. Accumulate 1 extra Strategic resource for every different type of Strategic resource this city has improved. Receive +1 [ICON_AMENITIES] Amenity for every Luxury resource this city has improved. Grants a [ICON_GOVERNOR] Governor Title when constructed for the first time.[NEWLINE]+1 [ICON_TRADEROUTE] Trade route capacity with [COLOR_FLOAT_SCIENCE]Banking[ENDCOLOR].[NEWLINE]+6 [ICON_GOLD] Gold.[NEWLINE]+2 [ICON_GOLD] Gold for each [ICON_TRADEROUTE] trade route from this city.[NEWLINE]+1 [ICON_GOLD] Gold for each [ICON_TRADEROUTE] trade routes to this city.[NEWLINE]+2 [ICON_GreatMerchant] Great Merchant points per turn.</Text>
 		</Replace>
 
 
@@ -1334,7 +1334,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="en_US">
-			<Text>Persian unique builder improvement unlocked with Early Empire. Cannot be built on Snow tiles, Tundra tiles or Floodplains. Cannot be build next to another Pairidaeza.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_PRODUCTION] Production with Diplomatic Service.[NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent City Center, Holy Site, Campus, and Theater Square.[NEWLINE]+1 [ICON_GOLD] Gold for each adjacent City Center, Commercial Hub, Harbor, and Industrial Zone.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE]Provides [ICON_TOURISM] Tourism after researching Flight.</Text>
+			<Text>Persian unique builder improvement unlocked with [COLOR:212,115,212,255]Early Empire[ENDCOLOR]. Cannot be built on Snow tiles, Tundra tiles or Floodplains. Cannot be build next to another Pairidaeza.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_PRODUCTION] Production with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent City Center, Holy Site, Campus, and Theater Square.[NEWLINE]+1 [ICON_GOLD] Gold for each adjacent City Center, Commercial Hub, Harbor, and Industrial Zone.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE]Provides [ICON_TOURISM] Tourism after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
 		</Replace>
 		
 
@@ -1469,7 +1469,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="en_US">
-			<Text>Scottish unique builder improvement unlocked with Games and Recreation. Cannot be placed on Desert or Desert Hills. One per City. Tiles with Golf Courses cannot be swapped.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_AMENITIES] Amenity.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold if adjacent to a City Center.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_AMENITIES] Amenity if adjacent to an Entertainment Complex.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold with Enlightenment.[NEWLINE]+1 [ICON_AMENITIES] Amenity with Guilds.[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production with Industrialization.[NEWLINE]+1 [ICON_HOUSING] Housing with Globalization.[NEWLINE]+1 Appeal to adjacent tiles</Text>
+			<Text>Scottish unique builder improvement unlocked with [COLOR:212,115,212,255]Games and Recreation[ENDCOLOR]. Cannot be placed on Desert or Desert Hills. One per City. Tiles with Golf Courses cannot be swapped.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_AMENITIES] Amenity.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold if adjacent to a City Center.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_AMENITIES] Amenity if adjacent to an Entertainment Complex.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold with Enlightenment.[NEWLINE]+1 [ICON_AMENITIES] Amenity with [COLOR:212,115,212,255]Guilds[ENDCOLOR].[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production with [COLOR_FLOAT_SCIENCE]Industrialization[ENDCOLOR].[NEWLINE]+1 [ICON_HOUSING] Housing with [COLOR:212,115,212,255]Globalization[ENDCOLOR].[NEWLINE]+1 Appeal to adjacent tiles</Text>
 		</Replace>
 
 
@@ -1703,7 +1703,7 @@
 			<Text>Hunter's House</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_LIME_THULE_WBH_DESCRIPTION" Language="en_US">
-			<Text>Unique improvement for Thule.[NEWLINE]+1 [ICON_HOUSING] Housing[NEWLINE]+1 [ICON_FOOD] Food if built on a Tundra tile (doubled on snow)[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_FAITH] Faith for each adjacent sea resource and Camp tile after Early Empire.[NEWLINE][NEWLINE]Must be built adjacent to a resource tile. Can be placed on forests. Cannot be placed next to another Hunter's House.</Text>
+			<Text>Unique improvement for Thule.[NEWLINE]+1 [ICON_HOUSING] Housing[NEWLINE]+1 [ICON_FOOD] Food if built on a Tundra tile (doubled on snow)[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_FAITH] Faith for each adjacent sea resource and Camp tile after [COLOR:212,115,212,255]Early Empire[ENDCOLOR].[NEWLINE][NEWLINE]Must be built adjacent to a resource tile. Can be placed on forests. Cannot be placed next to another Hunter's House.</Text>
 		</Replace>
 		<Replace Tag="LOC_RESOURCE_WHALES_DESCRIPTION" Language="en_US">
 			<Text>Unlocks the ability for builders to create a Whale tile by sacrificing a population from the city.  Unique to Thule.</Text>
@@ -1773,7 +1773,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION" Language="en_US">
-			<Text>May form [ICON_CORPS] Corps at the Mercenaries Civic and [ICON_ARMY] Armies at the Nationalism Civic. Corps and Armies both gain +5 [ICON_STRENGTH] base Combat Strength at the Mobilization Civic.</Text>
+			<Text>May form [ICON_CORPS] Corps at the [COLOR:212,115,212,255]Mercenaries[ENDCOLOR] Civic and [ICON_ARMY] Armies at the [COLOR:212,115,212,255]Nationalism[ENDCOLOR] Civic. Corps and Armies both gain +5 [ICON_STRENGTH] base Combat Strength at the [COLOR:212,115,212,255]Mobilization[ENDCOLOR] Civic.</Text>
 		</Replace>
 		<!-- = unique district = -->
 		<Replace Tag="LOC_DISTRICT_IKANDA_DESCRIPTION" Language="en_US">
@@ -2567,7 +2567,7 @@
 			<Text>Unlocks the Builder ability to construct Seaside Resorts.[NEWLINE][NEWLINE]Provides [ICON_TOURISM] Tourism equal to 100% of the tile's Appeal. Can only be built on Coastal Desert, Coastal Plains, or Coastal Grassland tiles. Minimum Appeal of Charming.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_QUARRY_DESCRIPTION" Language="en_US">
-			<Text>Unlocks the Builder ability to construct a Quarry.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production (+1 additional [ICON_PRODUCTION] Production on flat tiles). +1 [ICON_PRODUCTION] Production after researching Military Engineering, and +2 [ICON_PRODUCTION] Production after researching Rocketry. -1 Appeal to adjacent tiles. Can only be constructed on a valid bonus or luxury resource tile (Stone, Marble, Gypsum).</Text>
+			<Text>Unlocks the Builder ability to construct a Quarry.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production (+1 additional [ICON_PRODUCTION] Production on flat tiles). +1 [ICON_PRODUCTION] Production after researching [COLOR_FLOAT_SCIENCE]Military Engineering[ENDCOLOR], and +2 [ICON_PRODUCTION] Production after researching [COLOR_FLOAT_SCIENCE]Rocketry[ENDCOLOR]. -1 Appeal to adjacent tiles. Can only be constructed on a valid bonus or luxury resource tile (Stone, Marble, Gypsum).</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_LUMBER_MILL_DESCRIPTION" Language="en_US">
 			<Text>Unlocks the Builder ability to construct Lumber Mills.[NEWLINE][NEWLINE]+2 [ICON_PRODUCTION] Production. +1 [ICON_PRODUCTION] Production after researching Ballistics and +1 [ICON_PRODUCTION] Production after researching Synthetic Materials. Can only be placed on Woods tiles, or on Rainforest tiles after researching Mercantilism.</Text>
@@ -3158,16 +3158,16 @@
 			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_DESCRIPTION" Language="en_US">
-			<Text>Unlocks the Builder ability to construct a Monastery.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith. +15 HP healing for friendly religious unit on this tile that has not attacked this turn. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching Flight.[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
+			<Text>Unlocks the Builder ability to construct a Monastery.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith. +15 HP healing for friendly religious unit on this tile that has not attacked this turn. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>		
 		<Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="en_US">
-			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at Reformed Church. Additional +1 [ICON_HOUSING] Housing with the Colonialism civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching Flight.[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
+			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at Reformed Church. Additional +1 [ICON_HOUSING] Housing with the Colonialism civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching Flight.[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
+			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at Reformed Church. Additional +1 [ICON_HOUSING] Housing with the Colonialism civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching Flight.[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
+			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>		
 		<!-- = Chinguetti = -->
 		<Replace Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS" Language="en_US">
@@ -4897,7 +4897,7 @@
 			<Text>Philosophy</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="en_US">
-			<Text>+4 [ICON_Strength] Combat Strength after Political Philosophy is unlocked.</Text>
+			<Text>+4 [ICON_Strength] Combat Strength after [COLOR:212,115,212,255]Political Philosophy[ENDCOLOR] is unlocked.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_LAUNCH_EARTH_SATELLITE_DESCRIPTION" Language="en_US">
 			<Text>Space Race project which launches a small satellite into orbit. Reveals the geography of any unexplored corner of the world, grants a [ICON_CULTURE] Culture bonus equal to 5 times your [ICON_SCIENCE] Science per turn, and marks the first step towards the Science Victory.</Text>
