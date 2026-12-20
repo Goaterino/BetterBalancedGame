@@ -21,6 +21,10 @@ UPDATE GlobalParameters SET Value=30 WHERE Name='COMBAT_BASE_DAMAGE';
 -- 07/08/26 Max xp per attack increase to 10 from 8
 UPDATE GlobalParameters SET Value=10 WHERE Name='EXPERIENCE_MAXIMUM_ONE_COMBAT';
 
+-- 20/12/26 Minimum war duration 8 -> 12 turns at online speed
+-- scaled by SCALING_HALF: values not listed in GameSpeed_Durations are multiplied by 66% (rounded down), 19 * 0.66 = 12
+UPDATE GlobalParameters SET Value=19 WHERE Name='DIPLOMACY_WAR_MIN_TURNS';
+
 --==============================================================
 --******				S  C  O  R  E				  	  ******
 --==============================================================
@@ -278,7 +282,8 @@ UPDATE GoodyHutSubTypes SET Turn=62 WHERE ModifierID='GOODY_SCIENCE_GRANT_ONE_TE
 -- 18/12/25 Pop and Builder delayed to turn 10
 -- 02/01/26 Builder reverted to turn 1
 UPDATE GoodyHutSubTypes SET Turn=20 WHERE ModifierID='GOODY_SURVIVORS_ADD_POPULATION';
--- UPDATE GoodyHutSubTypes SET Turn=20 WHERE ModifierID='GOODY_SURVIVORS_GRANT_BUILDER';
+-- 20/12/26 Builder delayed to turn 15 (online speed)
+UPDATE GoodyHutSubTypes SET Turn=30 WHERE ModifierID='GOODY_SURVIVORS_GRANT_BUILDER';
 
 
 --=======================================================================
