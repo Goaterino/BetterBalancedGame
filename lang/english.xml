@@ -1334,7 +1334,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="en_US">
-			<Text>Persian unique builder improvement unlocked with [COLOR:212,115,212,255]Early Empire[ENDCOLOR]. Cannot be built on Snow tiles, Tundra tiles or Floodplains. Cannot be built next to another Pairidaeza.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_PRODUCTION] Production with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent City Center, Holy Site, Campus, and Theater Square.[NEWLINE]+1 [ICON_GOLD] Gold for each adjacent City Center, Commercial Hub, Harbor, and Industrial Zone.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE]Provides [ICON_TOURISM] Tourism after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
+			<Text>Persian unique builder improvement unlocked with [COLOR:212,115,212,255]Early Empire[ENDCOLOR]. Cannot be built on Snow tiles, Tundra tiles or Floodplains. Cannot be built next to another Pairidaeza.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_PRODUCTION] Production with [COLOR:212,115,212,255]Civil Service[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] Culture with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent City Center, Holy Site, Campus, and Theater Square.[NEWLINE]+1 [ICON_GOLD] Gold for each adjacent City Center, Commercial Hub, Harbor, and Industrial Zone.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE]Provides [ICON_TOURISM] Tourism after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
 		</Replace>
 		
 

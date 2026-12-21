@@ -1301,7 +1301,7 @@
             <Text>+3 [ICON_STRENGTH] 战斗力（长生军）</Text>
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="zh_Hans_CN">
-            <Text>波斯特色改良设施，解锁于 [COLOR:212,115,212,255]帝国初期[ENDCOLOR] 市政。[NEWLINE][NEWLINE]+2 [ICON_GOLD] 金币、+1 [ICON_CULTURE] 文化值和+1 [ICON_HOUSING] 住房。[NEWLINE]每相邻1个市中心、工业区、港口或商业中心，提供+1 [ICON_GOLD] 金币。[NEWLINE]每相邻1个市中心、学院、剧院广场或圣地，提供+1 [ICON_CULTURE] 文化值。[NEWLINE]解锁 [COLOR:212,115,212,255]外交部门[ENDCOLOR] 市政后额外提供+1 [ICON_CULTURE] 文化值和+1 [ICON_PRODUCTION] 生产力。[NEWLINE][NEWLINE]为相邻单元格提供+1魅力。[NEWLINE][NEWLINE]研究 [COLOR_FLOAT_SCIENCE]飞行[ENDCOLOR] 科技后基于 [ICON_CULTURE] 文化值产出提供 [ICON_TOURISM] 旅游业绩。[NEWLINE][NEWLINE]不能建在雪地和冻土单元格上。两座波斯庭院不能相邻。</Text>
+            <Text>波斯特色改良设施，解锁于 [COLOR:212,115,212,255]帝国初期[ENDCOLOR] 市政。[NEWLINE][NEWLINE]+2 [ICON_GOLD] 金币、+1 [ICON_CULTURE] 文化值和+1 [ICON_HOUSING] 住房。[NEWLINE]每相邻1个市中心、工业区、港口或商业中心，提供+1 [ICON_GOLD] 金币。[NEWLINE]每相邻1个市中心、学院、剧院广场或圣地，提供+1 [ICON_CULTURE] 文化值。[NEWLINE]解锁 [COLOR:212,115,212,255]行政部门[ENDCOLOR] 市政后额外提供+1 [ICON_PRODUCTION] 生产力。[NEWLINE]解锁 [COLOR:212,115,212,255]外交部门[ENDCOLOR] 市政后额外提供+1 [ICON_CULTURE] 文化值。[NEWLINE][NEWLINE]为相邻单元格提供+1魅力。[NEWLINE][NEWLINE]研究 [COLOR_FLOAT_SCIENCE]飞行[ENDCOLOR] 科技后基于 [ICON_CULTURE] 文化值产出提供 [ICON_TOURISM] 旅游业绩。[NEWLINE][NEWLINE]不能建在雪地和冻土单元格上。两座波斯庭院不能相邻。</Text>
         </Replace>
 
         <Replace Tag="LOC_TRAIT_CIVILIZATION_MEDITERRANEAN_COLONIES_DESCRIPTION" Language="zh_Hans_CN">

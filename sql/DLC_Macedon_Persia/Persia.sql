@@ -95,5 +95,6 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 UPDATE ModifierArguments SET Value='0' WHERE ModifierId='TRAIT_FALLBABYLON_SURPRISE_MOVEMENT' and Name='Amount';
 
 -- 10/12/26 Pairidaeza +1 production with Diplomatic Service (alliances)
+-- 21/12/26 moved to Civil Service
 INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqCivic) VALUES
-    (26101, 'IMPROVEMENT_PAIRIDAEZA', 'YIELD_PRODUCTION', 1, 'CIVIC_DIPLOMATIC_SERVICE');
+    (26101, 'IMPROVEMENT_PAIRIDAEZA', 'YIELD_PRODUCTION', 1, 'CIVIC_CIVIL_SERVICE');

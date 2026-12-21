@@ -1165,7 +1165,7 @@
     </Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="ja_JP">
-			<Text>[COLOR:212,115,212,255]古代の帝国[ENDCOLOR]で解禁される、労働者が建設できるペルシャ固有の施設。雪原、ツンドラ、氾濫原には建設できない。他のパイリダエーザの隣には建設できない。[NEWLINE][NEWLINE][ICON_CULTURE] 文化力+1、[ICON_GOLD] ゴールド+2、[ICON_HOUSING] 住宅+1。[NEWLINE][COLOR:212,115,212,255]外交官[ENDCOLOR]の完了後、[ICON_CULTURE] 文化力+1、[ICON_PRODUCTION] 生産力+1。[NEWLINE]隣接する都心、聖地、キャンパス、劇場区域1つごとに [ICON_CULTURE] 文化力+1。[NEWLINE]隣接する都心、商業ハブ、港、工業地帯1つごとに [ICON_GOLD] ゴールド+1。[NEWLINE]隣接するタイルのアピール+1。[NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後、[ICON_Tourism] 観光力をもたらす。</Text>
+			<Text>[COLOR:212,115,212,255]古代の帝国[ENDCOLOR]で解禁される、労働者が建設できるペルシャ固有の施設。雪原、ツンドラ、氾濫原には建設できない。他のパイリダエーザの隣には建設できない。[NEWLINE][NEWLINE][ICON_CULTURE] 文化力+1、[ICON_GOLD] ゴールド+2、[ICON_HOUSING] 住宅+1。[NEWLINE][COLOR:212,115,212,255]公務員制度[ENDCOLOR]の完了後、[ICON_PRODUCTION] 生産力+1。[NEWLINE][COLOR:212,115,212,255]外交官[ENDCOLOR]の完了後、[ICON_CULTURE] 文化力+1。[NEWLINE]隣接する都心、聖地、キャンパス、劇場区域1つごとに [ICON_CULTURE] 文化力+1。[NEWLINE]隣接する都心、商業ハブ、港、工業地帯1つごとに [ICON_GOLD] ゴールド+1。[NEWLINE]隣接するタイルのアピール+1。[NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後、[ICON_Tourism] 観光力をもたらす。</Text>
 		</Replace>
 
 		<!-- == PHOENICIA == -->
