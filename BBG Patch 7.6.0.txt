@@ -108,7 +108,7 @@ Civilizations
 * Germany (Barbarossa)
    * Hansa major adjacency (+2 Production) now comes from adjacent Holy Sites instead of Encampments
    * Each Holy Site gives +1 Faith in its City Center for each visible resource on its adjacent tiles. Not an adjacency bonus (not doubled by policies), and the resource tiles do not need to be worked
-   * New unique unit Teutonic Knight, replaces the Man-At-Arms: 48 Combat Strength (+4 with Political Philosophy), 100 Production, 5 Iron, same maintenance as the Man-At-Arms
+   * New unique unit Teutonic Knight, replaces the Man-At-Arms: 48 Combat Strength (+4 with Political Philosophy), 100 Production, 5 Iron, same maintenance as the Man-At-Arms, unlocked with Military Tactics
    * Teutonic Knight: +2 Combat Strength when near an enemy city following your Religion
 * Germany (Ludwig)
    * Culture Bomb when completing a Commercial Hub is back

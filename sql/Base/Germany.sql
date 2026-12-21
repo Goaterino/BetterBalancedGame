@@ -66,6 +66,7 @@ DROP TABLE BBG_BarbarossaNumbers;
 -- New unique unit : Teutonic Knight (from the Black Death scenario), replaces the Man-At-Arms
 -- 100 production (online speed), same maintenance as the Man-At-Arms, 48 base combat strength (52 after Political Philosophy)
 -- +2 combat strength near an enemy city following your religion ("little crusade")
+-- 21/12/26 unlocked with Military Tactics (explicit, does not depend on the Man-At-Arms PrereqTech being updated first)
 INSERT INTO Types (Type, Kind) VALUES
     ('UNIT_TEUTONIC_KNIGHT', 'KIND_UNIT'),
     ('TRAIT_CIVILIZATION_UNIT_TEUTONIC_KNIGHT', 'KIND_TRAIT'),
@@ -78,7 +79,7 @@ INSERT INTO LeaderTraits (LeaderType, TraitType) VALUES
 INSERT INTO Units (UnitType, Name, Description, Cost, Maintenance, BaseMoves, BaseSightRange, ZoneOfControl, Domain, Combat,
         StrategicResource, FormationClass, PromotionClass, AdvisorType, PurchaseYield, MandatoryObsoleteTech, PrereqTech, PrereqCivic, TraitType)
     SELECT 'UNIT_TEUTONIC_KNIGHT', 'LOC_UNIT_TEUTONIC_KNIGHT_NAME', 'LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION', 200, Maintenance, BaseMoves, BaseSightRange, ZoneOfControl, Domain, 48,
-        StrategicResource, FormationClass, PromotionClass, AdvisorType, PurchaseYield, MandatoryObsoleteTech, PrereqTech, PrereqCivic, 'TRAIT_CIVILIZATION_UNIT_TEUTONIC_KNIGHT'
+        StrategicResource, FormationClass, PromotionClass, AdvisorType, PurchaseYield, MandatoryObsoleteTech, 'TECH_MILITARY_TACTICS', PrereqCivic, 'TRAIT_CIVILIZATION_UNIT_TEUTONIC_KNIGHT'
     FROM Units WHERE UnitType='UNIT_MAN_AT_ARMS';
 INSERT INTO UnitReplaces (CivUniqueUnitType, ReplacesUnitType) VALUES
     ('UNIT_TEUTONIC_KNIGHT', 'UNIT_MAN_AT_ARMS');
