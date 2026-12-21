@@ -626,10 +626,11 @@ INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
     ('BBG_POLICY_BASIC_TRAINING', 'CONSCRIPTION_UNITMAINTENANCEDISCOUNT');
 INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
     ('BBG_POLICY_BASIC_TRAINING', 'POLICY_LEVEE_EN_MASSE');
--- 14/12/26 Survey (Code of Laws) is kept, and becomes obsolete when Basic Training is unlocked (Conscription is removed)
+-- 14/12/26 Survey (Code of Laws) is kept, and becomes obsolete when Basic Training is unlocked
+-- 21/12/26 Conscription (State Workforce) is kept too, and also becomes obsolete when Basic Training is unlocked
 INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
-    ('POLICY_SURVEY', 'BBG_POLICY_BASIC_TRAINING');
-DELETE FROM Policies WHERE PolicyType='POLICY_CONSCRIPTION';
+    ('POLICY_SURVEY', 'BBG_POLICY_BASIC_TRAINING'),
+    ('POLICY_CONSCRIPTION', 'BBG_POLICY_BASIC_TRAINING');
 
 -- 10/12/26 New military cards for support units
 -- Siege Logistics (Military Training) : +50% production toward Battering Rams and Military Engineers

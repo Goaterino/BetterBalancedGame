@@ -35,8 +35,8 @@ Policies
    * Obsolete with Levée en Masse
 * Survey (Code of Laws)
    * Becomes obsolete when Basic Training is unlocked
-* Conscription
-   * Removed
+* Conscription (State Workforce)
+   * Becomes obsolete when Basic Training is unlocked
 * Siege Logistics (new Military card, Military Training)
    * +50% Production toward Battering Rams and Military Engineers
    * Obsolete with Military Logistics
