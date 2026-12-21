@@ -47,7 +47,7 @@
 			<Text>工業地帯と用水路に対する [ICON_Production] 生産力+100%。工業地帯は[ICON_AMENITIES]快適性+2とターン毎の忠誠心+3をもたらす。工業地帯の建造物は [ICON_Culture] 文化力+2をもたらす。プランテーションはターン毎の忠誠心-2をもたらす。工業地帯やその建造物を築くと、近接戦闘ユニットが無償で手に入る。この無償のユニットは作成や維持に資源を必要とせず、 [ICON_Strength] 戦闘力+5を受け取る。</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_LINCOLN_EXPANSION_DESCRIPTION" Language="ja_JP">
-			<Text>工業地帯と用水路に対する [ICON_Production] 生産力+100%。工業地帯は[ICON_AMENITIES]快適性+2とターン毎の忠誠心+3をもたらす。工業地帯の建造物は [ICON_Culture] 文化力+2をもたらす。プランテーションはターン毎の忠誠心-2をもたらす。工業地帯やその建造物を築くと、近接戦闘ユニットが無償で手に入る。この無償のユニットは作成や維持に資源を必要しない。</Text>
+			<Text>工業地帯と用水路に対する [ICON_Production] 生産力+100%。工業地帯は [ICON_AMENITIES] 快適性+2とターン毎の忠誠心+3をもたらす。工業地帯の建造物は [ICON_Culture] 文化力+2をもたらす。プランテーションはターン毎の忠誠心-2をもたらす。[NEWLINE][NEWLINE]工業地帯やその建造物を築くと、近接戦闘ユニットが無償で手に入る。この無償のユニットは作成や維持に戦略資源を必要としない。[NEWLINE][NEWLINE]すべてのユニットの [ICON_GOLD] ゴールド維持費-1。</Text>
 		</Replace>
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_UNIT_AMERICAN_ROUGH_RIDER_DESCRIPTION" Language="ja_JP">
@@ -190,7 +190,7 @@
     </Replace>
     <!-- = leader ability (Theodora) = -->
     <Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="ja_JP">
-      <Text>政治哲学の完了後、聖地が隣接する区域1つにつき [ICON_Culture] 文化力+1。農場はヒッポドロームと聖地に隣接ボーナスとして [ICON_Faith] 信仰力+1をもたらす。</Text>
+      <Text>[COLOR:212,115,212,255]政治哲学[ENDCOLOR]の解禁後、聖地は隣接する区域1つにつき [ICON_Culture] 文化力+1（[COLOR:212,115,212,255]土木工学[ENDCOLOR]の解禁後は+2）。農場はヒッポドロームと聖地に隣接ボーナスとして [ICON_Faith] 信仰力+1をもたらす。</Text>
     </Replace>
     <Row Tag="LOC_BBG_THEODORA_HOLYSITE_CULTURE" Language="ja_JP">
       <Text>隣接する{1_num}つの区域により [ICON_CULTURE]文化力+{1_num}。</Text>
@@ -230,6 +230,9 @@
 		<Replace Tag="LOC_OWNER_PARK_COMBAT_BONUS_DESCRIPTION" Language="ja_JP">
 			<Text>カナダの保有する国立公園から4タイル以内で戦闘を行う際の戦闘力+{1_Amount}</Text>
 		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION" Language="ja_JP">
+			<Text>[COLOR:212,115,212,255]外交官[ENDCOLOR]で解禁される、労働者が建設できるカナダ固有の施設。ツンドラ、ツンドラの丘陵、雪原、雪原の丘陵に建設可能。1都市につき1つしか建設できない。[NEWLINE][NEWLINE]隣接するツンドラ、ツンドラの丘陵、雪原、雪原の丘陵タイル1つにつき [ICON_CULTURE] 文化力+1。[NEWLINE][ICON_AMENITIES] 快適性+1、隣接するタイルのアピール+2。[NEWLINE][COLOR:212,115,212,255]プロスポーツ[ENDCOLOR]の完了後、[ICON_FOOD] 食料+2、[ICON_PRODUCTION] 生産力+2。[NEWLINE]スタジアムに隣接している場合、[ICON_CULTURE] 文化力+4。[NEWLINE][COLOR:212,115,212,255]都市化[ENDCOLOR]の完了後、総合娯楽施設に隣接している場合 [ICON_CULTURE] 文化力+2。[NEWLINE][NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の解禁後、文化力から [ICON_TOURISM] 観光力を得る。</Text>
+		</Replace>
 
 		<!-- == CHINA == -->
 		<!-- = civilization ability = -->
@@ -244,10 +247,10 @@
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Mandate of Heaven) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_DESCRIPTION" Language="ja_JP">
-			<Text>労働者の使用可能回数が1回増える。太古や古典時代の遺産を建設する際、労働者を費やすことで建設コストを15%減らせる。世界遺産から [ICON_FOOD] 食料+1。遺産の建設が完了するたび、その遺産の時代のランダムな[ICON_Techboosted]ひらめきと[ICON_Civicboosted]天啓を得る。</Text>
+			<Text>労働者の [ICON_CHARGES] 使用可能回数が1回増える。太古や古典時代の遺産を建設する際、労働者の [ICON_CHARGES] 使用可能回数を1回費やすことで、遺産の [ICON_PRODUCTION] 生産力コストの15%を完了できる。世界遺産1つにつき、その都市の [ICON_FOOD] 食料+1。運河は[COLOR_FLOAT_SCIENCE]石工術[ENDCOLOR]の技術で解禁される。[NEWLINE][NEWLINE]遺産の建設が完了するたび、可能であればその遺産の時代のランダムな [ICON_Techboosted] ひらめきと [ICON_Civicboosted] 天啓を得る。[NEWLINE][NEWLINE]他の長城タイルに隣接する長城タイルの [ICON_FAITH] 信仰力+3。</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_EXPANSION2_DESCRIPTION" Language="ja_JP">
-			<Text>労働者の使用可能回数が1回増える。太古や古典時代の遺産を建設する際、労働者を費やすことで建設コストを15%減らせる。運河は「石工術」を研究すると解除される。世界遺産から [ICON_FOOD] 食料+1。遺産の建設が完了するたび、その遺産の時代のランダムな[ICON_Techboosted]ひらめきと[ICON_Civicboosted]天啓を得る。</Text>
+			<Text>労働者の [ICON_CHARGES] 使用可能回数が1回増える。太古や古典時代の遺産を建設する際、労働者の [ICON_CHARGES] 使用可能回数を1回費やすことで、遺産の [ICON_PRODUCTION] 生産力コストの15%を完了できる。世界遺産1つにつき、その都市の [ICON_FOOD] 食料+1。運河は[COLOR_FLOAT_SCIENCE]石工術[ENDCOLOR]の技術で解禁される。[NEWLINE][NEWLINE]遺産の建設が完了するたび、可能であればその遺産の時代のランダムな [ICON_Techboosted] ひらめきと [ICON_Civicboosted] 天啓を得る。[NEWLINE][NEWLINE]他の長城タイルに隣接する長城タイルの [ICON_FAITH] 信仰力+3。</Text>
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Unifier) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_QIN_ALT_DESCRIPTION" Language="ja_JP">
@@ -268,7 +271,7 @@
     </Replace>
     <!-- = leader ability (Wu Zetian) = -->
     <Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="ja_JP">
-      <Text>スパイは攻撃的な任務を１レベル高いレベルで実行する。スパイの任務が成功すると、対象の都市がそのターンに獲得した[ICON_Faith]信仰力、[ICON_Culture]文化力、[ICON_SCIENCE]科学力の100%を得る。公務員制度の社会制度を完了すると、無償のスパイ（とスパイ許容量）を得る。[ICON_Faith]信仰力でスパイを購入できる。偵察ユニットから3タイル以内の陸上ユニットの[ICON_Strength]戦闘力+3。政府複合区域や外交街の建造物を建設するたびランダムな[ICON_Techboosted]ひらめきと[ICON_Civicboosted]天啓を得る。</Text>
+      <Text>[COLOR:212,115,212,255]王権神授説[ENDCOLOR]の社会制度を完了すると、無償のスパイ（とスパイ許容量）を得る。[ICON_Faith] 信仰力でスパイを購入できる。すべての攻撃的なスパイは1レベル高いレベルで任務を実行する。攻撃的なスパイの任務が成功するたび、対象の都市がそのターンに獲得した [ICON_SCIENCE] 科学力、[ICON_Culture] 文化力、[ICON_Faith] 信仰力の100%も得る。[NEWLINE][NEWLINE]偵察ユニットから3タイル以内の陸上ユニットの [ICON_Strength] 戦闘力+3。[NEWLINE][NEWLINE]政府複合施設や外交街の建造物を建設するたびランダムな [ICON_Techboosted] ひらめきと [ICON_Civicboosted] 天啓を得る。[NEWLINE][NEWLINE]他の長城タイルに隣接する長城タイルの [ICON_SCIENCE] 科学力+1。</Text>
     </Replace>
     <Row Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_RECON_ABILITY_PREVIEW" Language="ja_JP">
       <Text>3タイル以内に存在する偵察ユニットにより [ICON_Strength] 戦闘力+3。</Text>
@@ -364,7 +367,7 @@
 		<!-- == DUTCH == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="ja_JP">
-			<Text>[ICON_TradeRoute]国内交易路が起点となる都市に毎ターン+2の忠誠度を与える。オランダが送った[ICON_TradeRoute]国際交易路はオランダに[ICON_Culture]文化力+2を与え、他文明または都市国家がオランダに送った[ICON_TradeRoute]国際交易路は送った文明または都市国家に[ICON_Culture]文化力+1を、オランダに[ICON_Culture]文化力+2を与える。[NEWLINE]ポルダーで防御する際、オランダのすべての海軍ユニットの[ICON_Strength]戦闘力+3。オランダのキャンパスは大提督ポイント+1を産出する。</Text>
+			<Text>自文明の都市への [ICON_TradeRoute] 交易路は、出発都市にターン毎の忠誠心+2をもたらす。外国の都市への、または外国の都市からの [ICON_TradeRoute] 交易路は、自文明に [ICON_Culture] 文化力+2を、送り手に [ICON_Culture] 文化力+2をもたらす。ポルダーで防御する際、すべての海軍ユニットの [ICON_Strength] 戦闘力+3。オランダのキャンパスは [ICON_GREATADMIRAL] 大提督ポイント+1をもたらす。</Text>
 		</Replace>
     <Row Tag="LOC_BBG_POLDER_DEFENSIVE_CS" Language="ja_JP">
       <Text>ポルダーで防御する際+3（ラジオ・オラニエ）</Text>
@@ -391,7 +394,7 @@
 		</Replace>
     <!-- = leader ability (Ramses II) = -->
     <Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="ja_JP">
-      <Text>建造物の建設が完了するとその生産力コストの10%に等しい[ICON_Culture]文化力を得る。遺産が既に建設されている都市ではこの効果は2倍になる。遺産の建設が完了するとその生産力コストの25%に等しい[ICON_Culture]文化力を得る。川沿いの聖地から [ICON_Production] 生産力+1。川沿いに建設された都市において聖地と工業地帯への [ICON_Production] 生産力+15%。</Text>
+      <Text>建造物の建設が完了するとその建設コストの10%に等しい [ICON_Culture] 文化力を得る。遺産のある都市ではこの効果は2倍になる。遺産の建設が完了するとその建設コストの20%に等しい [ICON_Culture] 文化力を得る。川に隣接する聖地から [ICON_Production] 生産力+1。[NEWLINE][NEWLINE]川沿いに建設された都市において、聖地と工業地帯への生産力+15%。</Text>
     </Replace>
     <!-- = leader ability (Egypt, Cleopatra Ptolemaic) = -->
     <Replace Tag="LOC_TRAIT_LEADER_CLEOPATRA_ALT_DESCRIPTION" Language="ja_JP">
@@ -409,7 +412,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION" Language="ja_JP">
-			<Text>労働者がエジプト固有の改善であるスフィンクスを建設できるようになる。[NEWLINE][NEWLINE][ICON_Faith]信仰力+2、[ICON_CULTURE]文化力+1、隣接するタイルのアピール+2。[NEWLINE][NEWLINE]遺産に隣接している場合は追加で[ICON_Faith]信仰力+1、[ICON_CULTURE]文化力+1。平原に建設された場合は[ICON_Food]食料+1、草原に建設された場合は[ICON_Production]生産+1。氾濫原でない砂漠に建設された場合は[ICON_Food]食料+1、[ICON_PRODUCTION]生産力+1。氾濫原に建設された場合は[ICON_CULTURE]文化力+1。[NEWLINE][NEWLINE]外交官の社会制度を解禁すると追加の[ICON_CULTURE]文化力を産出するようになる。航空技術の科学技術を発明すると観光力を産出するようになる。スフィンクスの隣、雪原および雪原の丘陵上には建設できない。</Text>
+			<Text>[COLOR:212,115,212,255]職人技[ENDCOLOR]で解禁される、労働者が建設できるエジプト固有の施設。他のスフィンクスの隣には建設できない。雪原タイルには建設できない。[NEWLINE][NEWLINE][ICON_CULTURE] 文化力+1、[ICON_Faith] 信仰力+1。[NEWLINE]平原に建設された場合 [ICON_Food] 食料+1。草原に建設された場合 [ICON_Production] 生産力+1。[NEWLINE]氾濫原に建設された場合 [ICON_CULTURE] 文化力+1。[NEWLINE][COLOR:212,115,212,255]王権神授説[ENDCOLOR]の完了後、[ICON_Faith] 信仰力+1。[NEWLINE][COLOR:212,115,212,255]外交官[ENDCOLOR]の完了後、[ICON_CULTURE] 文化力+1。[NEWLINE]遺産に隣接している場合、[ICON_Faith] 信仰力+1、[ICON_CULTURE] 文化力+1。[NEWLINE]砂漠（氾濫原を除く）または砂漠の丘陵に建設された場合、[ICON_Food] 食料+1、[ICON_PRODUCTION] 生産力+1。[NEWLINE]隣接するタイルのアピール+2。[NEWLINE][NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後、[ICON_Tourism] 観光力をもたらす。</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION" Language="ja_JP">
 			<Text>労働者がエジプト固有の改善であるスフィンクスを建設できるようになる。[NEWLINE][NEWLINE][ICON_Faith]信仰力+2、[ICON_CULTURE]文化力+1、隣接するタイルのアピール+2。[NEWLINE][NEWLINE]遺産に隣接している場合は追加で[ICON_Faith]信仰力+1、[ICON_CULTURE]文化力+1。平原に建設された場合は[ICON_Food]食料+1、草原に建設された場合は[ICON_Production]生産+1。氾濫原でない砂漠に建設された場合は[ICON_Food]食料+1、[ICON_PRODUCTION]生産力+1。氾濫原に建設された場合は[ICON_CULTURE]文化力+1。[NEWLINE][NEWLINE]外交官の社会制度を解禁すると追加の[ICON_CULTURE]文化力を産出するようになる。航空技術の科学技術を発明すると観光力を産出するようになる。スフィンクスの隣、雪原および雪原の丘陵上には建設できない。</Text>
@@ -448,7 +451,7 @@
     </Row>
     <!-- = leader ability (Victoria - Age of Steam) = -->
     <Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="ja_JP">
-      <Text>工業地帯の建造物に対する[ICON_Production]生産力+20%。工場と発電所はそれぞれ都市に [ICON_Production] 生産力+5%をもたらす。改善された戦略資源から[ICON_Production]生産力+1。[NEWLINE]灯台はターン毎に [ICON_Greatengineer] 大技術者ポイント+1をもたらす。王立海軍造船所は隣接する工業地帯に隣接ボーナスとして [ICON_Production] 生産力+1をもたらす。</Text>
+      <Text>都市の工場と発電所1つにつき、その都市の [ICON_Production] 生産力+5%。工業地帯は王立海軍造船所から標準の隣接ボーナスを受け取る。工業地帯の建造物に対する [ICON_Production] 生産力+20%。[NEWLINE][COLOR:212,115,212,255]古代の帝国[ENDCOLOR]の完了後、改善されたすべての戦略資源から [ICON_Production] 生産力+1。[NEWLINE]灯台はターン毎に [ICON_Greatengineer] 大技術者ポイント+1をもたらす。</Text>
     </Replace>
     <Row Tag="LOC_BBG_AOS_ADJENCY_IZ_RND_DESC" Language="ja_JP">
       <Text>隣接する王立海軍造船所により工業地帯の [ICON_Production] 生産力+1(ヴィクトリア(蒸気の時代)の効果)。</Text>
@@ -508,10 +511,10 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="ja_JP">
-			<Text>労働者がエチオピアに固有の改善である岩窟教会を建設できるようになる。[NEWLINE][NEWLINE]隣接する丘陵または山岳のタイル1つごとに[ICON_Faith]信仰力+1。飛行機の技術を研究後、[ICON_FAITH]信仰力に基づいた[ICON_TOURISM]観光力を産出するようになる。アピール+1。自然災害によって略奪状態にまでにしかならず、破壊されない。丘陵あるいは火山灰タイル、かつほかの岩窟教会に隣接していないタイルにしか建設できない。</Text>
+			<Text>[COLOR:212,115,212,255]演劇と詩[ENDCOLOR]で解禁されるエチオピア固有の施設。丘陵または火山性土のタイルで、かつ他の岩窟教会に隣接していないタイルにのみ建設可能。自然災害では略奪状態になるだけで、破壊されない。[NEWLINE][NEWLINE][ICON_FOOD] 食料+1、[ICON_Faith] 信仰力+3。[NEWLINE][COLOR:212,115,212,255]封建制度[ENDCOLOR]の完了後、[ICON_Faith] 信仰力+1。[NEWLINE][COLOR:212,115,212,255]宗教改革[ENDCOLOR]の完了後、[ICON_Faith] 信仰力+1。[NEWLINE]隣接するタイルのアピール+1。[NEWLINE][NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後、[ICON_FAITH] 信仰力に基づいた [ICON_TOURISM] 観光力を産出するようになる。</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_DESCRIPTION" Language="ja_JP">
-			<Text>労働者がエチオピアに固有の改善である岩窟教会を建設できるようになる。[NEWLINE][NEWLINE]隣接する丘陵または山岳のタイル1つごとに[ICON_Faith]信仰力+1。飛行機の技術を研究後、[ICON_FAITH]信仰力に基づいた[ICON_TOURISM]観光力を産出するようになる。アピール+1。自然災害によって略奪状態にまでにしかならず、破壊されない。丘陵あるいは火山灰タイル、かつほかの岩窟教会に隣接していないタイルにしか建設できない。</Text>
+			<Text>[COLOR:212,115,212,255]演劇と詩[ENDCOLOR]で解禁されるエチオピア固有の施設。丘陵または火山性土のタイルで、かつ他の岩窟教会に隣接していないタイルにのみ建設可能。[NEWLINE][NEWLINE][ICON_FOOD] 食料+1、[ICON_Faith] 信仰力+3。[NEWLINE][COLOR:212,115,212,255]封建制度[ENDCOLOR]の完了後、[ICON_Faith] 信仰力+1。[NEWLINE][COLOR:212,115,212,255]宗教改革[ENDCOLOR]の完了後、[ICON_Faith] 信仰力+1。[NEWLINE]隣接するタイルのアピール+1。[NEWLINE][NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後、[ICON_FAITH] 信仰力に基づいた [ICON_TOURISM] 観光力を産出するようになる。</Text>
 		</Replace>
 
 		<!-- == FRANCE == -->
@@ -595,21 +598,21 @@
     <!-- = leader ability (Frederick Barbarossa) = -->
     <Replace Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION" Language="ja_JP">
       <!-- add icon -->
-      <Text>軍事政策スロット+1。ユニークユニット、都市国家とそのユニットに対する [ICON_Strength] 戦闘力+7。[NEWLINE]ハンザは兵営から+2の隣接ボーナスを受け取る。[NEWLINE]内燃機関の科学技術を発明すると固有ユニットのティーガーⅠが解禁される。</Text>
+      <Text>どの [ICON_GOVERNMENT] 政府でも軍事政策スロット+1。[NEWLINE]都市国家と固有ユニットに対する [ICON_Strength] 戦闘力+7。[NEWLINE]ハンザは聖地から+2の隣接ボーナスを受け取る。[NEWLINE]聖地は隣接する資源1つにつき、都心に [ICON_FAITH] 信仰力+1をもたらす（資源タイルが利用されている必要はない）。[NEWLINE]固有ユニットのチュートン騎士を得る。</Text>
     </Replace>
     <!-- = unique unit (Tiger I Tank) = -->
     <Replace Tag="LOC_UNIT_GERMAN_PANZER_NAME" Language="ja_JP">
       <Text>ティーガーⅠ</Text>
     </Replace>
     <Replace Tag="LOC_UNIT_GERMAN_PANZER_DESCRIPTION" Language="ja_JP">
-      <Text>戦車を代替する現代のドイツ固有のユニット。 [ICON_Strength] 戦闘力+3、他のティーガーⅠと隣接していない時はさらに [ICON_Strength] 戦闘力+3。</Text>
+      <Text>戦車を代替する現代のドイツ固有のユニット。[ICON_Strength] 戦闘力+3、他のティーガーⅠと隣接していない時はさらに [ICON_Strength] 戦闘力+3。</Text>
     </Replace>
     <Replace Tag="LOC_BBG_PANZER_CS_NOT_ADJACENT_PANZER_DESC" Language="ja_JP">
       <Text>他のティーガーⅠと隣接していない時はさらに [ICON_Strength] 戦闘力+3。</Text>
     </Replace>
     <!-- = leader ability (Ludwig II) = -->
     <Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="ja_JP">
-      <Text>完成した、または未完成の遺産は隣接する区域1つにつき[ICON_Culture]文化力+1。城の技術を完了するとその[ICON_Culture]文化力に等しい[ICON_Tourism]観光力も生み出すようになる。ハンザは商業ハブから+2の隣接ボーナスを受け取る。</Text>
+      <Text>完成した、または未完成の遺産は、隣接する [ICON_DISTRICT] 区域1つにつき隣接ボーナスとして [ICON_Culture] 文化力+1（[COLOR:212,115,212,255]外交官[ENDCOLOR]の完了後は+2）。城を研究すると、すべての [ICON_Culture] 文化力の隣接ボーナスが [ICON_Tourism] 観光力ももたらすようになる。商業ハブは文化爆弾を発動する。[NEWLINE]ハンザは商業ハブから+2の隣接ボーナスを受け取る。</Text>
     </Replace>
     <!-- = unique district (Hansa) = -->
     <Replace Tag="LOC_DISTRICT_HANSA_EXPANSION2_DESCRIPTION" Language="ja_JP">
@@ -651,16 +654,16 @@
 		</Replace>
 		<!-- = unique district = -->
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION" Language="ja_JP">
-			<Text>劇場区域を低コストに代替するギリシャ固有の区域。円形競技場を建設すると[ICON_Envoy]代表団1人を得る（指導者がペリクレスの場合）。[NEWLINE][NEWLINE]都心に隣接していれば[ICON_Culture]文化力+1、隣接する（都心を含む）区域1つごとに[ICON_Culture]文化力+1、遺産1つごとに[ICON_Culture]文化力+2。丘陵タイルに建設されなければならない。</Text>
+			<Text>劇場区域を低コストに代替するギリシャ固有の区域。丘陵タイルにのみ建設可能。[NEWLINE][NEWLINE]隣接する区域1つごとに [ICON_Culture] 文化力+1。[NEWLINE]隣接する都心から [ICON_Culture] 文化力+2。[NEWLINE]隣接する遺産1つごとに [ICON_Culture] 文化力+2。</Text>
 		</Replace>	
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION1_DESCRIPTION" Language="ja_JP">
-			<Text>劇場区域を低コストに代替するギリシャ固有の区域。円形競技場を建設すると[ICON_Envoy]代表団1人を得る（指導者がペリクレスの場合）。[NEWLINE][NEWLINE]都心に隣接していれば[ICON_Culture]文化力+1、隣接する（都心を含む）区域1つごとに[ICON_Culture]文化力+1、遺産1つごとに[ICON_Culture]文化力+2。丘陵タイルに建設されなければならない。</Text>
+			<Text>劇場区域を低コストに代替するギリシャ固有の区域。丘陵タイルにのみ建設可能。[NEWLINE][NEWLINE]隣接する区域1つごとに [ICON_Culture] 文化力+1。[NEWLINE]隣接する都心から [ICON_Culture] 文化力+2。[NEWLINE]隣接する遺産1つごとに [ICON_Culture] 文化力+2。</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION2_DESCRIPTION" Language="ja_JP">
-			<Text>劇場区域を低コストに代替するギリシャ固有の区域。円形競技場を建設すると[ICON_Envoy]代表団1人を得る（指導者がペリクレスの場合）。[NEWLINE][NEWLINE]都心に隣接していれば[ICON_Culture]文化力+1、隣接する（都心を含む）区域1つごとに[ICON_Culture]文化力+1、遺産、総合娯楽区域およびウォーターパーク1つごとに[ICON_Culture]文化力+2。丘陵タイルに建設されなければならない。</Text>
+			<Text>劇場区域を低コストに代替するギリシャ固有の区域。丘陵タイルにのみ建設可能。[NEWLINE][NEWLINE]隣接する区域1つごとに [ICON_Culture] 文化力+1。[NEWLINE]隣接する都心から [ICON_Culture] 文化力+2。[NEWLINE]隣接する遺産、総合娯楽施設、ウォーターパーク1つごとに [ICON_Culture] 文化力+2。</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY" Language="ja_JP">
-			<Text>都心に隣接していれば[ICON_Culture]文化力+1、隣接する（都心を含む）区域1つごとに[ICON_Culture]文化力+1、遺産、総合娯楽区域およびウォーターパーク1つごとに[ICON_Culture]文化力+2。丘陵タイルに建設されなければならない。</Text>
+			<Text>隣接ボーナス：隣接する都心から [ICON_Culture] 文化力の大ボーナス（+2）。隣接する区域1つごとに [ICON_Culture] 文化力の標準ボーナス（+1）。隣接する遺産、総合娯楽施設、ウォーターパーク1つごとに [ICON_Culture] 文化力の大ボーナス（+2）。丘陵タイルにのみ建設可能。</Text>
 		</Replace>
 
 		<!-- == HUNGARY == -->
@@ -693,7 +696,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="ja_JP">
-			<Text>国内[ICON_Traderoute]交易路は出発都市にある山タイル1つにつき[ICON_Food]食料+1。国際[ICON_Traderoute]交易路は出発都市にある山タイル1つにつき[ICON_Gold]ゴールド+1。対外交易の社会制度を解禁後、カパック・ニャンを建設できるようになり、すべての偵察ユニットはカパック・ニャンを建設するための [ICON_CHARGES] 労働力を1持つようになる（伐採も可能）。山岳タイルを購入する際の[ICON_GOLD]ゴールドコスト-50%。</Text>
+			<Text>国内 [ICON_Traderoute] 交易路は出発都市にある山岳タイル1つにつき [ICON_Food] 食料+1。国際 [ICON_Traderoute] 交易路は出発都市にある山岳タイル1つにつき [ICON_Gold] ゴールド+1。山岳タイルを購入する際の [ICON_GOLD] ゴールドコスト-50%。ルネサンス時代以降、山岳タイルの [ICON_PRODUCTION] 生産力+1。[NEWLINE][NEWLINE][COLOR:212,115,212,255]対外貿易[ENDCOLOR]の社会制度を解禁すると、カパック・ニャンを建設できるようになる。偵察ユニットはカパック・ニャンを建設するための [ICON_CHARGES] 建設チャージを1つ得る。</Text>
 		</Replace>
 			<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_TERRACE_FARM_DESCRIPTION" Language="ja_JP">
@@ -736,10 +739,10 @@
     </Row>
 		<!-- = leader ability (Gandhi) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION" Language="ja_JP">
-			<Text>宗教を創始した際に追加の信仰を1つ得る。聖地のある都市で生産された開拓者と労働者の[ICON_Movement]移動力+1。自文明を含む主要文明のうち、戦争状態でなくすでに宗教を創始している文明1つごとに[ICON_Faith]信仰力+5。自文明と戦争している文明はその戦争における疲労が1.5倍になる。</Text>
+			<Text>[ICON_RELIGION] 宗教を創始した際に追加の信仰を1つ得る。出会った文明（インドを含む）のうち、宗教を創始していて戦争状態にない文明1つごとに [ICON_Faith] 信仰力+5。[NEWLINE][NEWLINE]聖地のある都市で生産された開拓者と労働者の [ICON_Movement] 移動力+1。ガンジーと戦っている文明は戦争による疲労+50%。[NEWLINE][NEWLINE]都市に存在する [ICON_RELIGION] 宗教1つにつき、都心の [ICON_FAITH] 信仰力+2。</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION" Language="ja_JP">
-			<Text>宗教を創始した際に追加の信仰を1つ得る。開拓者と労働者の[ICON_Movement]移動力+1。自文明を含む主要文明のうち、戦争状態でなくすでに宗教を創始している文明1つごとに[ICON_Faith]信仰力+5、[ICON_Favor]外交的支持+1。自文明と戦争している文明はその戦争における疲労が1.5倍になる。</Text>
+			<Text>[ICON_RELIGION] 宗教を創始した際に追加の信仰を1つ得る。出会った文明（インドを含む）のうち、宗教を創始していて戦争状態にない文明1つごとに [ICON_Faith] 信仰力+5。[NEWLINE][NEWLINE]聖地のある都市で生産された開拓者と労働者の [ICON_Movement] 移動力+1。ガンジーと戦っている文明は戦争による疲労+50%。[NEWLINE][NEWLINE]都市に存在する [ICON_RELIGION] 宗教1つにつき、都心の [ICON_FAITH] 信仰力+2。</Text>
 		</Replace>
     <Row Tag="LOC_BBG_ABILITY_GANDHI_SETTLER_BUILDER_MOVEMENT_DESC" Language="ja_JP">
       <Text>聖地が建設された都市で生産されたことにより移動力+1(ガンジーの効果)。</Text>
@@ -812,7 +815,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MONASTERIES_KING_EXPANSION2_DESCRIPTION" Language="ja_JP">
-			<Text>川に接している聖地は隣接ボーナスとして[ICON_FOOD] 食料+1、[ICON_Housing] 住宅+2を得る。聖地区域の建設を完了すると文化爆弾を発動する。</Text>
+			<Text>川に隣接する聖地は [ICON_FOOD] 食料+1、[ICON_FAITH] 信仰力+1、[ICON_Housing] 住宅+2を得る。聖地区域の建設を完了すると文化爆弾を発動する。</Text>
 		</Replace>
 		<Row Tag="LOC_DISTRICT_HOLY_SITE_RIVER_FAITH" Language="ja_JP">
 			<Text>川に隣接していることにより[ICON_Faith]信仰力+{1_num}。</Text>
@@ -885,7 +888,7 @@
 		<!-- == KUBLAI (LEADER) == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="ja_JP">
-			<Text>政府の経済政策スロットが1つ増える。他の文明の都市に初めて [ICON_TradingPost] 交易施設を築くと、ランダムな [ICON_TechBoosted] ひらめきと [ICON_CivicBoosted] 天啓を1つ得る。国際[ICON_Traderoute]交易路の[ICON_Science]科学力+1、[ICON_Culture]文化力+1。国際[ICON_Traderoute]交易路の道のり25タイルごとに、更に[ICON_Science]科学力+1、[ICON_Culture]文化力+1。</Text>
+			<Text>どの [ICON_GOVERNMENT] 政府でも[COLOR:235,184,35,255]経済[ENDCOLOR]政策スロット+1。[NEWLINE]国際交易路1つにつき [ICON_Science] 科学力+1、[ICON_Culture] 文化力+1。すべての交易路の道のり25タイルごとに、更に [ICON_Science] 科学力+1、[ICON_Culture] 文化力+1。[NEWLINE][NEWLINE]他の文明の都市に初めて [ICON_TradingPost] 交易施設を築くと、ランダムな [ICON_TechBoosted] ひらめきと [ICON_CivicBoosted] 天啓を1つ得る。[NEWLINE][NEWLINE]中国のみ：[ICON_GreatMerchant] 大商人または [ICON_GreatAdmiral] 大提督を獲得すると、ランダムな [ICON_TechBoosted] ひらめきと [ICON_CivicBoosted] 天啓を得る。[NEWLINE][NEWLINE]他の長城タイルに隣接する長城タイルの [ICON_CULTURE] 文化力+1。</Text>
 		</Replace>
 		
 
@@ -945,7 +948,7 @@
     </Replace>
     <!-- = leader ability (Sundiata) = -->
     <Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="ja_JP">
-      <Text>市場は2つの [ICON_GREATWORK_WRITING] 書物傑作スロットを持つ。 [ICON_Greatperson] 偉人を [ICON_Gold] ゴールドで後援する際のコスト-30%。書物から [ICON_Gold] ゴールド+4、 [ICON_Culture] 文化力+2。スグバと劇場のある都市はターン毎の [ICON_Greatwriter] 大著述家ポイント+1。スグバは劇場から隣接ボーナスとして [ICON_Gold] +2を得る。</Text>
+      <Text>[ICON_Greatperson] 偉人を [ICON_Gold] ゴールドで後援する際のコスト-30%。[NEWLINE][NEWLINE]スグバは劇場区域から+2の隣接ボーナスを受け取る。劇場区域とスグバのある都市はターン毎の [ICON_Greatwriter] 大著述家ポイント+1。スンジャタが建設した都市の市場は [ICON_GREATWORK_WRITING] 書物傑作スロットを1つ持つ。[ICON_GREATWORK_WRITING] 書物から [ICON_Culture] 文化力+1、[ICON_Gold] ゴールド+3。</Text>
     </Replace>
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_UNIT_MALI_MANDEKALU_CAVALRY_DESCRIPTION" Language="ja_JP">
@@ -1009,7 +1012,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION" Language="ja_JP">
-			<Text>労働者がマプチェの固有施設「ケマムル」を建設できるようになる。[NEWLINE][NEWLINE] タイルのアピールの75%に相当する [ICON_CULTURE]文化力が得られ、[ICON_PRODUCTION] 生産力+1。公務員制度を研究した後は追加で[ICON_PRODUCTION]生産力+1。航空技術を研究した後は、[ICON_TOURISM] 観光力がさらに高まる。「最高」以上のアピールが必要。</Text>
+			<Text>[COLOR:212,115,212,255]職人技[ENDCOLOR]で解禁される、労働者が建設できるマプチェ固有の施設。アピールが「最高」（+4）以上のタイルにのみ建設可能。[NEWLINE][NEWLINE][ICON_PRODUCTION] 生産力+1。[NEWLINE]タイルのアピールの75%に相当する [ICON_CULTURE] 文化力。[NEWLINE][COLOR:212,115,212,255]公務員制度[ENDCOLOR]の完了後、[ICON_PRODUCTION] 生産力+1。[NEWLINE][COLOR:212,115,212,255]外交官[ENDCOLOR]の完了後、[ICON_FOOD] 食料+1。[NEWLINE][NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後、[ICON_TOURISM] 観光力をもたらす。</Text>
 		</Replace>
 
 		<!-- == MAYA == -->
@@ -1019,7 +1022,7 @@
     </Replace>
     <!-- = unique district = -->
     <Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION" Language="ja_JP">
-      <Text>科学を探求するマヤ固有の区域。キャンパス区域に取ってかわり、より安価に建設できる。隣接するプランテーション1つにつき [ICON_Science] 科学力+1のボーナス。隣接する農場か区域タイル2つにつき [ICON_Science] 科学力+1のボーナス。[ICON_Housing]住宅+1。隣接する地熱孔1つにつき [ICON_Science] 科学力+2。</Text>
+      <Text>キャンパスに取ってかわるマヤ固有の区域。独自の隣接ボーナスを持つ。[NEWLINE][NEWLINE]隣接するプランテーション1つにつき [ICON_Science] 科学力+1。[NEWLINE]隣接する山岳1つにつき [ICON_Science] 科学力+1。[NEWLINE]隣接する農場か区域タイル2つにつき [ICON_Science] 科学力+1。[NEWLINE]隣接する地熱孔1つにつき [ICON_Science] 科学力+2。[NEWLINE][ICON_Housing] 住宅+1。[NEWLINE][NEWLINE]熱帯雨林を除去せずに建設できる。</Text>
     </Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MUTAL_DESCRIPTION" Language="ja_JP">
@@ -1036,7 +1039,7 @@
 		</Replace>		
     <!-- = leader ability (Genghis Khan) = -->
     <Replace Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_DESCRIPTION" Language="ja_JP">
-      <Text>軽騎兵ユニットとケシクの[ICON_Strength]戦闘力+3、敵の騎兵ユニットを捕獲する能力を持つ。</Text>
+      <Text>軽騎兵ユニットとケシクの [ICON_Strength] 戦闘力+1（中世以降は+2、産業時代以降は+3）。倒した敵の騎兵ユニットを一定の確率で捕獲する。</Text>
     </Replace>
     <!-- = leader ability (Kublai Khan: See Kublai in the 'K' Section) = -->
     <!-- = unique building = -->
@@ -1103,8 +1106,7 @@
     </Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="ja_JP">
-			<Text>
-        職人技の社会制度によって解禁される改善。草原、平原、砂漠、丘陵の砂漠あるいは氾濫原にしか建設できない。1都市につき1つのみ建設可能。他のヌビアのピラミッドの隣には建設できない。ヌビアの区域はヌビアのピラミッドから隣接ボーナス+1を受け取る。[ICON_FOOD]食料+2、[ICON_Faith]信仰力+2。隣接する区域によって追加の産出を得る。[NEWLINE]都心に隣接している場合[ICON_Food]食料+1。[NEWLINE]キャンパスに隣接するごとに、[ICON_SCIENCE]科学力+1。[NEWLINE]工業区域、兵営、飛行場に隣接するごとに、[ICON_PRODUCTION]生産力+1。[NEWLINE]劇場区域に隣接するごとに、[ICON_CULTURE]文化力+1。[NEWLINE]聖地に隣接するごとに、[ICON_FAITH]信仰力+1。[NEWLINE]商業区域や港に隣接するごとに、[ICON_GOLD]ゴールド+1。[NEWLINE]政府複合施設や外交街に隣接するごとに文化力+1、ゴールド+2。</Text>
+			<Text>[COLOR:212,115,212,255]職人技[ENDCOLOR]の社会制度によって解禁される、労働者が建設できるヌビア固有の施設。1都市につき1つのみ建設可能。ヌビアの区域はヌビアのピラミッドから標準の隣接ボーナスを受け取る。平坦なタイルまたは丘陵に建設可能。他のヌビアのピラミッドの隣には建設できない。[NEWLINE][NEWLINE][ICON_FOOD] 食料+2、[ICON_Faith] 信仰力+2。[NEWLINE][NEWLINE]隣接する区域によって追加の産出を得る：[NEWLINE]都心に隣接している場合 [ICON_Food] 食料+1。[NEWLINE]隣接するキャンパス1つにつき [ICON_SCIENCE] 科学力+1。[NEWLINE]隣接する劇場区域1つにつき [ICON_CULTURE] 文化力+1。[NEWLINE]隣接する聖地1つにつき [ICON_FAITH] 信仰力+1。[NEWLINE]隣接する商業ハブと港1つにつき [ICON_GOLD] ゴールド+1。[NEWLINE]隣接する工業地帯、兵営、飛行場1つにつき [ICON_PRODUCTION] 生産力+1。[NEWLINE]隣接する政府複合施設と外交街1つにつき [ICON_CULTURE] 文化力+1、[ICON_GOLD] ゴールド+2。</Text>
 		</Replace>
 
 		<!-- == OTTOMANS == -->
@@ -1136,7 +1138,7 @@
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION" Language="ja_JP">
-			<Text>銀行を代替する、オスマン固有の建造物。 [ICON_TradeRoute] 交易路の数+1。この都市が新たな種類の戦略資源を開発すると、戦略資源を1つ追加で蓄える。この都市が地形改善によって高級資源を1つ手に入れるたびに [ICON_AMENITIES] 快適性+1。最初のグランドバザールが建設されると、[ICON_Governor] 総督の称号+1。グランドバザールのある都市を出発する [ICON_TradeRoute] 交易路は [ICON_Gold] ゴールド+2。グランドバザールのある都市に向かう [ICON_TradeRoute] 交易路は [ICON_Gold] ゴールド+1。</Text>
+			<Text>[COLOR:212,115,212,255]ギルド[ENDCOLOR]で解禁される、銀行を代替するオスマン固有の建造物。この都市で改善された戦略資源の種類1つにつき、戦略資源を1つ追加で蓄える。この都市で改善された高級資源1つにつき [ICON_AMENITIES] 快適性+1。最初のグランドバザールが建設されると、[ICON_Governor] 総督の称号+1。[NEWLINE][COLOR_FLOAT_SCIENCE]銀行制度[ENDCOLOR]の研究後、[ICON_TradeRoute] 交易路の数+1。[NEWLINE][ICON_Gold] ゴールド+6。[NEWLINE]この都市を出発する [ICON_TradeRoute] 交易路1つにつき [ICON_Gold] ゴールド+2。[NEWLINE]この都市に向かう [ICON_TradeRoute] 交易路1つにつき [ICON_Gold] ゴールド+1。[NEWLINE]ターン毎の [ICON_GreatMerchant] 大商人ポイント+2。</Text>
 		</Replace>
 
 		<!-- == PERSIA == -->
@@ -1163,7 +1165,7 @@
     </Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="ja_JP">
-			<Text>労働者がペルシャ固有の改善であるパイリダエーザを建設できるようになる。[NEWLINE][NEWLINE][ICON_CULTURE]文化力+1、[ICON_GOLD]ゴールド+2、[ICON_HOUSING]住宅+1、タイルのアピール+1。隣接する都心、聖地、キャンパス、劇場区域1つごとに[ICON_CULTURE]文化力+1。隣接する都心、商業ハブ、港、工業区域1つごとに[ICON_GOLD]ゴールド+1。外交官の社会制度を完了すると追加で[ICON_CULTURE]文化力+1。航空技術の技術の発明後は[ICON_Tourism]観光力も生み出すようになる。雪原、雪原の丘陵、ツンドラ、ツンドラの丘陵、氾濫原の上と、パイリダエーザの隣には建設できない。</Text>
+			<Text>[COLOR:212,115,212,255]古代の帝国[ENDCOLOR]で解禁される、労働者が建設できるペルシャ固有の施設。雪原、ツンドラ、氾濫原には建設できない。他のパイリダエーザの隣には建設できない。[NEWLINE][NEWLINE][ICON_CULTURE] 文化力+1、[ICON_GOLD] ゴールド+2、[ICON_HOUSING] 住宅+1。[NEWLINE][COLOR:212,115,212,255]外交官[ENDCOLOR]の完了後、[ICON_CULTURE] 文化力+1、[ICON_PRODUCTION] 生産力+1。[NEWLINE]隣接する都心、聖地、キャンパス、劇場区域1つごとに [ICON_CULTURE] 文化力+1。[NEWLINE]隣接する都心、商業ハブ、港、工業地帯1つごとに [ICON_GOLD] ゴールド+1。[NEWLINE]隣接するタイルのアピール+1。[NEWLINE][COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後、[ICON_Tourism] 観光力をもたらす。</Text>
 		</Replace>
 
 		<!-- == PHOENICIA == -->
@@ -1262,7 +1264,7 @@
 
       <!-- leader ability-->
 		<Replace Tag="LOC_TRAIT_LEADER_BANNOCKBURN_DESCRIPTION" Language="ja_JP">
-			<Text>偵察ユニットの獲得する経験値+50%。</Text>
+			<Text>偵察ユニットの獲得する経験値+75%。</Text>
 		</Replace>
     <!--<Row Tag="TRAIT_BANNOCKBURN_EXTRA_MOVEMENT_DESC" Language="ja_JP">
 			<Text>丘でターンを開始すると[ICON_Movement]移動力+1（バノックバーン）。</Text>
@@ -1272,7 +1274,7 @@
 			<Text>労働者がスコットランドの固有施設「ゴルフコース」を建設できるようになる。[NEWLINE][NEWLINE][ICON_AMENITIES] 快適性+1, [ICON_GOLD] ゴールド+2. [ICON_CULTURE] 文化力+1。都心区域に接していると [ICON_GOLD] ゴールド+1と [ICON_CULTURE] 文化力+1, 総合娯楽施設に接していると [ICON_CULTURE] 文化力+1。ギルドの社会制度を解禁するとさらに[ICON_AMENITIES]快適性+1。啓蒙思想の社会制度を解禁すると[ICON_GOLD]ゴールド+1、[ICON_CULTURE]文化力+1。砂漠や砂漠(丘陵)には建設不可。1都市につき1つしか建設できない。ゴルフコースのあるタイルは交換できない。アピール+1。</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="ja_JP"> <!-- Last update: 4.2.0-->
-			<Text>スコットランドに固有の改善であるゴルフコースを労働者の能力を使って建設できるようになる。[NEWLINE][NEWLINE][ICON_AMENITIES]快適性+1、[ICON_GOLD]ゴールド+2、[ICON_Culture]文化力+1。都心タイルに隣接している場合、[ICON_GOLD]ゴールド+1、[ICON_CULTURE]文化力+1。総合娯楽施設に隣接している場合、[ICON_AMENITIES]快適性+1、[ICON_CULTURE]文化力+1。ギルドの社会制度を解禁するとさらに[ICON_AMENITIES]快適性+1。啓蒙思想の社会制度を解禁すると[ICON_GOLD]ゴールド+1、[ICON_CULTURE]文化力+1。砂漠や砂漠の丘陵には建設できない。1都市につき1つしか建設できない。ゴルフコースのタイルは交換できない。アピール+1。</Text>
+			<Text>[COLOR:212,115,212,255]遊びと娯楽[ENDCOLOR]で解禁される、労働者が建設できるスコットランド固有の施設。砂漠や砂漠の丘陵には建設できない。1都市につき1つしか建設できない。ゴルフコースのタイルは交換できない。[NEWLINE][NEWLINE][ICON_CULTURE] 文化力+1、[ICON_GOLD] ゴールド+2、[ICON_AMENITIES] 快適性+1。[NEWLINE]都心に隣接している場合、[ICON_CULTURE] 文化力+1、[ICON_GOLD] ゴールド+1。[NEWLINE]総合娯楽施設に隣接している場合、[ICON_CULTURE] 文化力+1、[ICON_AMENITIES] 快適性+1。[NEWLINE][COLOR:212,115,212,255]啓蒙思想[ENDCOLOR]の完了後、[ICON_CULTURE] 文化力+1、[ICON_GOLD] ゴールド+1。[NEWLINE][COLOR:212,115,212,255]ギルド[ENDCOLOR]の完了後、[ICON_AMENITIES] 快適性+1。[NEWLINE][COLOR_FLOAT_SCIENCE]工業化[ENDCOLOR]の研究後、[ICON_FOOD] 食料+1、[ICON_PRODUCTION] 生産力+1。[NEWLINE][COLOR:212,115,212,255]グローバル化[ENDCOLOR]の完了後、[ICON_HOUSING] 住宅+1。[NEWLINE]隣接するタイルのアピール+1。</Text>
 		</Replace>
 
 		<!-- == SCYTHIA == -->
@@ -1346,7 +1348,7 @@
 			<Text>軍事ユニットはシュメールが結んでいる同盟の中で最も同盟レベルが高いものの同盟レベルの分[ICON_strength]戦闘力ボーナスを受け取る(最大+3)。また、シュメールはその倍に等しい [ICON_InfluencePerTurn] 影響力ポイントを毎ターン得る(+2/+4/+6)。共通の敵と戦争状態にあるとき、5タイル以内であれば同盟国と略奪報酬と戦闘経験値を共有する。その同盟は共通の敵と戦争状態にあることで同盟ポイントを獲得する。[NEWLINE]蛮族の野営地を占領した際に追加の報酬を通常の[ICON_Gold]ゴールドに加えて得る。都市国家のユニットを徴用する際の費用が半分になる。</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION2_DESCRIPTION" Language="ja_JP">
-			<Text>軍事ユニットはシュメールが結んでいる同盟の中で最も同盟レベルが高いものの同盟レベルの分[ICON_strength]戦闘力ボーナスを受け取る(最大+3)。また、シュメールはその倍に等しい [ICON_InfluencePerTurn] 影響力ポイントを毎ターン得る(+2/+4/+6)。共通の敵と戦争状態にあるとき、5タイル以内であれば同盟国と略奪報酬と戦闘経験値を共有する。その同盟は共通の敵と戦争状態にあることで同盟ポイントを獲得する。[NEWLINE]蛮族の野営地を占領した際に追加の報酬を通常の[ICON_Gold]ゴールドに加えて得る。都市国家のユニットを徴用する際の費用が半分になる。</Text>
+			<Text>共通の敵と戦争状態にあるとき、8タイル以内であれば同盟国と略奪報酬と戦闘経験値を共有する。その同盟は共通の敵と戦争状態にあることで追加の同盟ポイントを獲得する。最も高い同盟レベルに応じて [ICON_InfluencePerTurn] 影響力ポイントのボーナスを得る（2/4/6）。[NEWLINE][NEWLINE][ICON_BARBARIAN] 蛮族の前哨地を占領すると、通常の [ICON_Gold] ゴールドに加えて原住民の集落の報酬を得る。都市国家のユニットを徴用する際の費用が半分になる。[NEWLINE][NEWLINE]ゲーム開始時に戦士の代わりに戦闘車を得る（太古時代開始の場合）。</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_SUMMER_COMBAT_ALLY_1" Language="ja_JP">
 			<Text>同盟レベルにより[ICON_Strength]戦闘力+1(ギルガメシュの能力)</Text>
@@ -1367,7 +1369,7 @@
 		-->
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_UNIT_SUMERIAN_WAR_CART_DESCRIPTION" Language="ja_JP">
-			<Text>シュメール固有の太古時代のユニット。対騎兵ユニットに対するペナルティを受けない。開けた地形でターンを開始した場合、[ICON_MOVEMENT]移動力4。文民ユニットと連結すると、連結されたユニットの残り移動力を無視して移動できる。蛮族との戦闘において[ICON_Strength]戦闘力+4。</Text>
+			<Text>シュメール固有の太古時代のユニット。開けた地形でターンを開始した場合、[ICON_MOVEMENT] 移動力4。文民ユニットや支援ユニットを護衛する際、それらのより高い [ICON_MOVEMENT] 移動力で移動できる。対騎兵ユニットに対するペナルティを受けない。近接戦闘ユニットに対する [ICON_Strength] 戦闘力+3。[ICON_BARBARIAN] 蛮族との戦闘において [ICON_Strength] 戦闘力+4。</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_WAR_CART_COMBAT_STRENGTH_VS_BARBS_DESCRIPTION_BBG" Language="ja_JP">
 			<Text>蛮族との戦闘において[ICON_Strength]戦闘力+4。対騎兵ユニットに対するペナルティを受けない。</Text>
@@ -1418,7 +1420,7 @@
 		<!-- == ZULU == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION" Language="ja_JP">
-			<Text>軍団および大軍団を早期に作成できる(傭兵の社会制度で軍団が、ナショナリズムの社会制度で大軍団が解禁される)。戦時動員の社会制度を完了させると、軍団と大軍団の[ICON_Strength]基本戦闘力が+2される。</Text>
+			<Text>[COLOR:212,115,212,255]傭兵[ENDCOLOR]の社会制度で [ICON_CORPS] 軍団を、[COLOR:212,115,212,255]ナショナリズム[ENDCOLOR]の社会制度で [ICON_ARMY] 大軍団を作成できる。[COLOR:212,115,212,255]戦時動員[ENDCOLOR]の社会制度を完了させると、軍団と大軍団の [ICON_Strength] 基本戦闘力+5。</Text>
 		</Replace>
 		<!-- = unique district = -->
 		<Replace Tag="LOC_DISTRICT_IKANDA_DESCRIPTION" Language="ja_JP">
@@ -1455,7 +1457,43 @@
       <Text>太古の支援ユニット。都市に隣接している場合、近接戦闘ユニットと対騎兵ユニットが都市の防壁にペナルティを無視してダメージを与えられるようになる。中世の防壁かルネサンス時代の防壁がある都市には効果がない。鉄鋼壁には無効。周辺1タイル以内の古典時代以前の近接戦闘、対騎兵、長距離戦闘ユニットの[ICON_MOVEMENT] 移動力+1。</Text>
     </Replace>
     <Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="ja_JP">
-      <Text>中世の支援ユニット。都市に隣接している場合、近接戦闘ユニットと対騎兵ユニットが防壁の存在を無視して都市に直接ダメージを与えられるようになる。ルネサンス時代の防壁がある都市には効果がない。鉄鋼壁には無効。周辺1タイル以内の古典時代以前の近接戦闘、対騎兵、長距離戦闘ユニットの[ICON_MOVEMENT] 移動力+1。</Text>
+      <Text>中世の支援ユニット。都市に隣接している場合、攻撃する近接戦闘ユニットと対騎兵ユニットは都市の防壁に完全なダメージを与える。ルネサンス時代の防壁がある都市には効果がない。都市防衛には無効。周辺1タイル以内のルネサンス時代以前の近接戦闘、対騎兵、長距離戦闘ユニットの[ICON_MOVEMENT] 移動力+1。</Text>
+    </Replace>
+    <Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_NAME" Language="ja_JP">
+    	<Text>攻城兵站</Text>
+    </Replace>
+    <Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_DESCRIPTION" Language="ja_JP">
+    	<Text>古典時代またはそれ以前の支援ユニット（破城槌、工兵）への [ICON_PRODUCTION] 生産力+50%。</Text>
+    </Replace>
+    <Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_NAME" Language="ja_JP">
+    	<Text>軍事兵站</Text>
+    </Replace>
+    <Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_DESCRIPTION" Language="ja_JP">
+    	<Text>産業時代またはそれ以前の支援ユニット（破城槌、工兵、攻城塔、衛生兵）への [ICON_PRODUCTION] 生産力+50%。</Text>
+    </Replace>
+    <Replace Tag="LOC_BBG_GENGHIS_KHAN_CAVALRY_BONUS_ERA_PREVIEW" Language="ja_JP">
+    	<Text>+{1_Amount} モンゴル軍団（時代）</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION" Language="ja_JP">
+    	<Text>[ICON_Strength] 戦闘力+1（中世以降は+2、産業時代以降は+3）。</Text>
+    </Replace>
+    <Replace Tag="LOC_BBG_BARBAROSSA_HANSA_HOLY_SITE_PROD_DESC" Language="ja_JP">
+    	<Text>隣接する聖地から [ICON_PRODUCTION] 生産力+{1_num}。</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_NAME" Language="ja_JP">
+    	<Text>チュートン騎士</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION" Language="ja_JP">
+    	<Text>メンアットアームズに取ってかわる、赤髭王フリードリヒ1世固有の中世の近接戦闘ユニット。メンアットアームズより強力。自文明の [ICON_RELIGION] 宗教を信仰している敵都市の領土内では [ICON_Strength] 戦闘力+2。</Text>
+    </Replace>
+    <Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME" Language="ja_JP">
+    	<Text>十字軍の熱意</Text>
+    </Replace>
+    <Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC" Language="ja_JP">
+    	<Text>自文明の [ICON_RELIGION] 宗教を信仰している敵都市の領土内では [ICON_Strength] 戦闘力+2。</Text>
+    </Replace>
+    <Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="ja_JP">
+    	<Text>十字軍の熱意：+{1_Amount}</Text>
     </Replace>
 		<!-- = Medic = -->
     <Replace Tag="LOC_UNIT_MEDIC_DESCRIPTION" Language="ja_JP">
@@ -1484,7 +1522,7 @@
     
     <!-- == Ranged Units == -->
     <Replace Tag="LOC_UNIT_MACHINE_GUN_DESCRIPTION" Language="ja_JP">
-      <Text>現代の長距離戦闘ユニット。</Text>
+      <Text>原子力時代の長距離戦闘ユニット。</Text>
     </Replace>
 
     <!-- == Naval Carrier Units== -->
@@ -1545,10 +1583,10 @@
 			<Text>近接戦闘ユニットに対する[ICON_STRENGTH]戦闘力+5。</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_GRAPE_SHOT_DESCRIPTION" Language="ja_JP">
-			<Text>陸上ユニットを攻撃する際の[ICON_Bombard]砲撃戦闘力+7。</Text>
+			<Text>陸上ユニットを攻撃する際の[ICON_Bombard]砲撃戦闘力+5。</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_SHRAPNEL_DESCRIPTION" Language="ja_JP">
-			<Text>陸上ユニットを攻撃する際の[ICON_Bombard]砲撃戦闘力+10。</Text>
+			<Text>陸上ユニットを攻撃する際の[ICON_Bombard]砲撃戦闘力+7。</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_ADVANCED_RANGEFINDING_DESCRIPTION" Language="ja_JP">
 			<Text>海上ユニットを攻撃する際の[ICON_Bombard]砲撃戦闘力+10。</Text>
@@ -1993,7 +2031,7 @@
       <Text>労働者がシーサイドリゾートを建設できるようになる。[NEWLINE][NEWLINE]タイルのアピールの100%に等しい [ICON_Tourism] 観光力をもたらす。沿岸の、砂漠・砂漠丘陵・平原・平原丘陵・草原・草原丘陵・火山性土にのみ建設できる。「素敵」以上のアピールが必要。</Text>
     </Replace>
     <Replace Tag="LOC_IMPROVEMENT_QUARRY_DESCRIPTION" Language="ja_JP">
-      <Text>労働者で採石場を建設できるようになる。[NEWLINE][NEWLINE]生産力+1。軍事工学の技術を研究すると、生産力+1。ロケット工学の技術を研究すると生産力+2。隣接タイルのアピール-1。有効なボーナスまたは高級資源タイル(石材、大理石、石膏)の上にのみ建設可能。</Text>
+      <Text>労働者で採石場を建設できるようになる。[NEWLINE][NEWLINE][ICON_PRODUCTION] 生産力+1（平坦なタイルではさらに [ICON_PRODUCTION] 生産力+1）。[COLOR_FLOAT_SCIENCE]軍事工学[ENDCOLOR]の技術を研究すると [ICON_PRODUCTION] 生産力+1、[COLOR_FLOAT_SCIENCE]ロケット工学[ENDCOLOR]の技術を研究すると [ICON_PRODUCTION] 生産力+2。隣接タイルのアピール-1。有効なボーナスまたは高級資源タイル（石材、大理石、石膏）の上にのみ建設可能。</Text>
     </Replace>
     <Replace Tag="LOC_IMPROVEMENT_LUMBER_MILL_DESCRIPTION" Language="ja_JP">
       <Text>労働者で製材所を建設できる。[NEWLINE][NEWLINE]生産力+2。弾道学の技術を研究すると生産力+1。化学合成物質の技術を研究するとさらに生産力+1。森林タイルにのみ建設可能。重商主義の社会制度を完了すると熱帯雨林タイルにも建設できるようになる。</Text>
@@ -2260,7 +2298,7 @@
 			<Text>すべての都市で[ICON_SCIENCE]科学力+20%、[ICON_PRODUCTION]生産力+10%。3タイル以内に自文明の所有するツンドラが4タイル以上ある都市では、この効果は2倍になる。研究所のあるキャンパスの隣にある、ツンドラまたは雪原タイルにしか建設できない。</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_JEBEL_BARKAL_EXPANSION2_DESCRIPTION" Language="ja_JP">
-			<Text>[ICON_RESOURCE_IRON] 鉄+6。4タイル以内のすべての改善された戦略資源タイルは所属する都市に [ICON_AMENITIES] 快適性+1をもたらすようになる。鉄資源および鉱山に隣接する丘陵タイルにのみ建設可能。</Text>
+			<Text>毎ターン [ICON_RESOURCE_IRON] 鉄+6。この遺産から4タイル以内にある改善された戦略資源は [ICON_AMENITIES] 快適性+1と [ICON_PRODUCTION] 生産力+1をもたらす。[NEWLINE][NEWLINE]鉄の鉱山に隣接する丘陵タイルにのみ建設可能。</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_APADANA_DESCRIPTION" Language="ja_JP">
 			<Text>この都市に遺産(アパダーナを含む)を建設すると、[ICON_ENVOY] 代表団を1つ得る。首都に隣接した土地にのみ建設可能。</Text>
@@ -2290,7 +2328,7 @@
 			<Text>建設すると「外交による勝利」ポイント+3。6タイル以内のすべての都市の忠誠心が常に100%になる。陸地と港区域に隣接した沿岸にのみ建設可能。</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_STATUE_OF_ZEUS_DESCRIPTION" Language="ja_JP">
-			<Text>弓兵3、槍兵3、破城槌1を得る。対騎兵ユニットの生産に対して [ICON_Production] 生産力+35%。兵舎が存在する兵営区域に隣接した平坦な土地にのみ建設可能。</Text>
+			<Text>弓兵3、槍兵3、破城槌1を得る。対騎兵ユニットの生産に対して [ICON_Production] 生産力+25%。[NEWLINE][NEWLINE]兵舎が存在する兵営区域に隣接した平坦な土地にのみ建設可能。</Text>
 		</Replace>
     <Replace Tag="LOC_BUILDING_ORSZAGHAZ_DESCRIPTION" Language="ja_JP">
       <Text>毎ターンの [ICON_InfluencePerTurn] 影響力ポイント+25%。宗主国となっている都市国家１つにつき[ICON_Favor]外交的支持+3。 [ICON_ENVOY] 代表団+2。[NEWLINE][NEWLINE]川に隣接した場所に建設しなければならない。</Text>
@@ -2303,6 +2341,9 @@
 		</Replace>
 		<Replace Tag="LOC_BUILDING_TAJ_MAHAL_DESCRIPTION" Language="ja_JP">
 			<Text>この遺産が完成した後、[ICON_GLORY_GOLDEN_AGE]時代スコア2以上の歴史的瞬間が発生するたびに[ICON_GLORY_GOLDEN_AGE]時代スコア+1。川に隣接している必要がある。[NEWLINE]自文明が[ICON_GLORY_GOLDEN_AGE]黄金時代か[ICON_GLORY_SUPER_GOLDEN_AGE]英雄時代にある時、全都市の[ICON_GOLD]ゴールド産出+10%。</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_TEMPLE_ARTEMIS_DESCRIPTION" Language="ja_JP">
+			<Text>この遺産の3タイル以内にあるキャンプ、牧草地、プランテーション1つごとに [ICON_AMENITIES] 快適性+1。キャンプに隣接するタイルにのみ建設可能。</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_CHICHEN_ITZA_DESCRIPTION" Language="ja_JP">
 			<Text>自文明のすべての熱帯雨林に[ICON_Production]生産力+1、[ICON_Culture]文化力+1。熱帯雨林にのみ建設可能。</Text>
@@ -2537,22 +2578,22 @@
     <!-- == RELIGIOUS == -->
     <!-- = Armagh = -->
     <Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS" Language="ja_JP">
-      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE] [ICON_Faith] 信仰力+3、 [ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。宗教改革の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。植民地主義の発見後は [ICON_HOUSING] 住宅がさらに+1される。航空技術の完了後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
+      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE][ICON_Faith] 信仰力+2。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
     </Replace>
     <Replace Tag="LOC_LEADER_TRAIT_ARMAGH_DESCRIPTION" Language="ja_JP">
-      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE] [ICON_Faith] 信仰力+3、 [ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。宗教改革の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。植民地主義の発見後は [ICON_HOUSING] 住宅がさらに+1される。航空技術の完了後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
+      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE][ICON_Faith] 信仰力+2。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
     </Replace>
     <Replace Tag="LOC_IMPROVEMENT_MONASTERY_DESCRIPTION" Language="ja_JP">
-      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE] [ICON_Faith] 信仰力+3、 [ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。宗教改革の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。植民地主義の発見後は [ICON_HOUSING] 住宅がさらに+1される。航空技術の完了後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
+      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE][ICON_Faith] 信仰力+2。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
     </Replace>
     <Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="ja_JP">
-      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE] [ICON_FOOD] 食料+1、 [ICON_Faith] 信仰力+3、 [ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。宗教改革の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。植民地主義の発見後は [ICON_HOUSING] 住宅がさらに+1される。航空技術の完了後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
+      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE][ICON_FOOD] 食料+1、[ICON_Faith] 信仰力+2、[ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。[COLOR:212,115,212,255]宗教改革[ENDCOLOR]の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。[COLOR:212,115,212,255]植民地主義[ENDCOLOR]の社会制度の完了後は [ICON_HOUSING] 住宅がさらに+1される。[COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
     </Replace>
     <Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="ja_JP">
-      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE] [ICON_FOOD] 食料+1、 [ICON_Faith] 信仰力+3、 [ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。宗教改革の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。植民地主義の発見後は [ICON_HOUSING] 住宅がさらに+1される。航空技術の完了後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
+      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE][ICON_FOOD] 食料+1、[ICON_Faith] 信仰力+2、[ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。[COLOR:212,115,212,255]宗教改革[ENDCOLOR]の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。[COLOR:212,115,212,255]植民地主義[ENDCOLOR]の社会制度の完了後は [ICON_HOUSING] 住宅がさらに+1される。[COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
     </Replace>
     <Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="ja_JP">
-      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE] [ICON_FOOD] 食料+1、 [ICON_Faith] 信仰力+3、 [ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。宗教改革の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。植民地主義の発見後は [ICON_HOUSING] 住宅がさらに+1される。航空技術の完了後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
+      <Text>労働者が修道院を建設できるようになる。[NEWLINE][NEWLINE][ICON_FOOD] 食料+1、[ICON_Faith] 信仰力+2、[ICON_HOUSING] 住宅+1。このタイルにいて、なおかつこのターン中に攻撃をおこなわなかった味方宗教ユニットのHP+15。[NEWLINE][NEWLINE]区域が2つ隣接するごとに [ICON_FAITH] 信仰力+1。[COLOR:212,115,212,255]宗教改革[ENDCOLOR]の社会制度の完了後は1つ隣接するごとに [ICON_FAITH] 信仰力+1に強化される。[COLOR:212,115,212,255]植民地主義[ENDCOLOR]の社会制度の完了後は [ICON_HOUSING] 住宅がさらに+1される。[COLOR_FLOAT_SCIENCE]航空技術[ENDCOLOR]の研究後は [ICON_FAITH] 信仰力に等しい [ICON_TOURISM] 観光力をもたらすようになる。[NEWLINE][NEWLINE]別の修道院の隣に築くことはできない。</Text>
     </Replace>
     <!-- = Chinguetti = -->
     <!--<Replace Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS" Language="ja_JP">
@@ -2885,7 +2926,7 @@
     
       
         <Replace Tag="LOC_CIVIC_POLITICAL_PHILOSOPHY_DESCRIPTION" Language="ja_JP">
-			<Text>全ての陸上近接戦闘、対騎兵、海洋近接戦闘クラスユニットは[ICON_Strength] 戦闘力-4のペナルティを受けなくなる。</Text>
+			<Text>すべての陸上近接戦闘ユニット、対騎兵ユニット、海洋近接戦闘ユニット、武僧、ニハングの [ICON_Strength] 戦闘力+4。</Text>
 		</Replace>
 
 		<Replace Tag="LOC_BBG_OLIGARCHY_UNIT_BASE_STRENGTH_REDUCER_ABILITY_DESC" Language="ja_JP">
@@ -2997,7 +3038,7 @@
 			<Text>商業ハブの建造物から追加の[ICON_Gold]ゴールドを得る：都市の[ICON_CITIZEN]人口が13以上の場合+100%、対象の区域の隣接ボーナスが4以上の場合+100%。</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_DISCIPLINE_DESCRIPTION" Language="ja_JP">
-			<Text>蛮族との戦闘において[ICON_Strength]戦闘力+10。</Text>
+			<Text>偵察ユニットの視野+1（このカードをセットした次のターンから）。[NEWLINE]蛮族に対する[ICON_STRENGTH] 戦闘力+10。</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_LIMES_DESCRIPTION" Language="ja_JP">
 			<Text>防御施設に対する [ICON_Production] 生産力+50%。</Text>
@@ -3128,7 +3169,7 @@
     </Replace>
     <!-- = 規律 = -->
 		<Replace Tag="LOC_POLICY_DISCIPLINE_DESCRIPTION" Language="ja_JP">
-			<Text>偵察ユニットの視野+1。[NEWLINE]蛮族に対する[ICON_STRENGTH] 戦闘力+10。</Text>
+			<Text>偵察ユニットの視野+1（このカードをセットした次のターンから）。[NEWLINE]蛮族に対する[ICON_STRENGTH] 戦闘力+10。</Text>
 		</Replace>
     <!-- = 軍事研究 = -->
     <Replace Tag="LOC_POLICY_MILITARY_RESEARCH_EXPANSION1_DESCRIPTION" Language="ja_JP">
@@ -3378,7 +3419,7 @@
 			<Text>2タイル以内の近代、原子力時代、情報化時代の陸上ユニットの[ICON_Strength] 戦闘力+5、[ICON_Movement] 移動力+1。</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_BOUDICA_ACTIVE" Language="ja_JP">
-			<Text>[ICON_Capital]首都に工兵が出現する。</Text>
+			<Text>[ICON_Capital] 首都に工兵（建設チャージ2）が出現する。</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_AETHELFLAED_ACTIVE" Language="ja_JP">
 			<Text>トレビュシェットが[ICON_Capital]首都に出現する。</Text>
@@ -3621,7 +3662,7 @@
 			<Text>戦場支援（攻城塔）</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="ja_JP">
-			<Text>周辺1タイル以内の中世時代以前の近接戦闘、対騎兵、長距離戦闘ユニットの[ICON_MOVEMENT] 移動力+1。</Text>
+			<Text>周辺1タイル以内のルネサンス時代以前の近接戦闘、対騎兵、長距離戦闘ユニットの[ICON_MOVEMENT] 移動力+1。</Text>
 		</Replace>
     <Replace Tag="LOC_BBG_MEDIC_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_NAME" Language="ja_JP">
 			<Text>戦場支援（衛生兵）</Text>
@@ -4418,7 +4459,7 @@
     </Replace>
     
     <Replace Tag="LOC_IMPROVEMENT_LIME_THULE_WBH_DESCRIPTION" Language="ja_JP">
-      <Text>資源に隣接するタイルに建設しなければならない。森林タイルにも建設可能。ツンドラに建設された場合[ICON_Food]食料+1、雪原に建設された場合[ICON_Food]食料+2。対外貿易の社会制度を完了すると、隣接する海洋資源またはキャンプ1つにつき[ICON_Faith]信仰力+1、[ICON_Culture]文化力+1。他の狩人の小屋の隣には建設できない。住宅 [ICON_Housing] +1。</Text>
+      <Text>トゥーレ固有の施設。[NEWLINE][ICON_Housing] 住宅+1[NEWLINE]ツンドラに建設された場合 [ICON_Food] 食料+1（雪原では2倍）[NEWLINE][COLOR:212,115,212,255]古代の帝国[ENDCOLOR]の社会制度を完了すると、隣接する海洋資源またはキャンプ1つにつき [ICON_Culture] 文化力+1、[ICON_Faith] 信仰力+1。[NEWLINE][NEWLINE]資源に隣接するタイルに建設しなければならない。森林タイルにも建設可能。他の狩人の小屋の隣には建設できない。</Text>
     </Replace>
     
     <Replace Tag="LOC_UNIT_LIME_THULE_DOGSLED_NAME" Language="ja_JP">
@@ -4457,7 +4498,7 @@
     </Replace>
 
     <Replace Tag="LOC_TRAIT_LEADER_JFD_CABEIRI_MYSTERIES_DESCRIPTION" Language="ja_JP">
-      <Text>バシリコイ・パイデスと聖地が建設されている都市は、[ICON_ENVOY]代表団を1つもたらし、人口1につき[ICON_SCIENCE]科学力+0.5。宗主国となっている都市国家1つにつき近接ユニットと重騎兵ユニットの[ICON_Strength]戦闘力+2。</Text>
+      <Text>バシリコイ・パイデスと聖地のある都市は [ICON_CITIZEN] 人口1につき [ICON_SCIENCE] 科学力+1。都市にバシリコイ・パイデスと聖地が初めて揃うと [ICON_ENVOY] 代表団+1。宗主国となっている都市国家1つにつき、近接戦闘ユニットと重騎兵ユニットの攻撃時の [ICON_Strength] 戦闘力+2。</Text>
     </Replace>
 
 
@@ -4602,7 +4643,7 @@
     </Replace>
 
     <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL_DESC" Language="ja_JP">
-      <Text>都市国家に配属させることができ、代表団2つ分として数えられる。この都市の領土内の友好的なユニットの[ICON_Strength]戦闘力+5。配属に3ターンかかる。</Text>
+      <Text>都市国家に配属させることができ、[ICON_Envoy] 代表団3つ分として数えられる。この都市国家の領土内の友好的なユニットの [ICON_Strength] 戦闘力+5。[NEWLINE]いずれかの都市または都市国家に着任している場合、[ICON_TRADEROUTE] 交易路を送っている都市国家に派遣した [ICON_Envoy] 代表団は2つ分として数えられる。</Text>
     </Replace>
 
     <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_NAME" Language="ja_JP">
@@ -4613,7 +4654,7 @@
       <Text>都市国家に配属させると、その高級資源のコピーをもたらす。</Text>
     </Replace> -->
     <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_DESC" Language="ja_JP"> <!-- L1 -->
-			<Text>[ICON_TRADEROUTE]交易路を配属中の都市国家に送っているなら、そこにある自文明の[ICON_Envoy]代表団が2倍あるものとして数える。この都市から15タイル以内の都市の商業ハブと港の建設に対する[ICON_Production]生産力+25%。</Text>
+			<Text>この都市から20タイル以内の都市の商業ハブと港の建設に対する [ICON_Production] 生産力+30%。</Text>
 		</Replace>
 
     <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_NAME" Language="ja_JP">
@@ -4624,7 +4665,7 @@
       <Text>交易路をこの都市に送っているなら、[ICON_Envoy]代表団を倍にし、この都市から15タイル以内の都市の商業ハブの建造物の建設に対する[ICON_Production]生産力+25%。</Text>
     </Replace> -->
     <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_DESC" Language="ja_JP"> <!-- L2 -->
-			<Text>この都市から15タイル以内の都市の商業ハブの建造物、港の建造物、都心の建造物の建設に対する[ICON_Production]生産力+25%。</Text>
+			<Text>この都市から20タイル以内の都市の商業ハブの建造物、港の建造物、都心の建造物の建設に対する [ICON_Production] 生産力+30%。</Text>
 		</Replace>
 
     <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_EXPEDITION_NAME" Language="ja_JP">
@@ -4656,7 +4697,7 @@
     </Replace>
 
     <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_HEGEMONY_DESC" Language="ja_JP">
-      <Text>すべての自文明が宗主国になっている都市国家はターン毎に[ICON_Favor]外交的支持+2をもたらす。</Text>
+      <Text>自文明が宗主国になっている都市国家1つにつき、ターン毎に [ICON_Favor] 外交的支持+2、[ICON_InfluencePerTurn] 影響力ポイント+3。</Text>
     </Replace>
 
     <Replace Tag="LOC_CITY_NAME_CACAXTLA" Language="ja_JP">
@@ -4978,11 +5019,11 @@
     </Replace>
 
     <Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION" Language="ja_JP">
-      <Text>青銅器の研究後、鉱山の[ICON_Culture]文化力+1。工房から[ICON_InfluencePerTurn]影響力ポイント+1。</Text>
+      <Text>[COLOR_FLOAT_SCIENCE]青銅器[ENDCOLOR]の研究後、鉱山の [ICON_Culture] 文化力+1。[NEWLINE][NEWLINE]工房はターン毎の [ICON_InfluencePerTurn] 影響力ポイント+1をもたらす。[ICON_GREATENGINEER] 大技術者を獲得すると [ICON_ENVOY] 代表団+1。</Text>
     </Replace>
 
     <Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION_DLC" Language="ja_JP">
-      <Text>青銅器の研究後、鉱山の[ICON_Culture]文化力+1。工房から[ICON_InfluencePerTurn]影響力ポイント+1。</Text>
+      <Text>[COLOR_FLOAT_SCIENCE]青銅器[ENDCOLOR]の研究後、鉱山の [ICON_Culture] 文化力+1。[NEWLINE][NEWLINE]工房1つにつきターン毎の [ICON_InfluencePerTurn] 影響力ポイント+1。[ICON_GREATENGINEER] 大技術者を獲得すると [ICON_ENVOY] 代表団+1。</Text>
     </Replace>
 
     <Replace Tag="LOC_ABILITY_SUK_GALLIC_WAR_COMBAT_DESCRIPTION" Language="ja_JP">
@@ -5591,7 +5632,7 @@
       <Text>ゴート族とローマ人の王</Text>
     </Replace>
     <Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE_DESCRIPTION" Language="ja_JP">
-      <Text>フライヴから6タイル以内の騎兵以外の陸上戦闘ユニットの移動力 [ICON_Movement] +1。</Text>
+      <Text>フライヴから6タイル以内の騎兵以外の陸上戦闘ユニットの [ICON_Movement] 移動力+1。[NEWLINE]神殿から6タイル以内の開拓者の [ICON_Movement] 移動力+1。</Text>
     </Replace>
     <Replace Tag="LOC_TRAIT_CIVILIZATION_UNIT_MER_MILITOND_NAME" Language="ja_JP">
       <Text>ミリトン</Text>
@@ -6930,10 +6971,10 @@
     
     <!-- === CITY PROJECTS === -->
         <Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_DESCRIPTION" Language="ja_JP">
-            <Text>大型ロケットを月面に向けて発射する宇宙開発競争プロジェクト。ターンごとの [ICON_SCIENCE] 科学力の5倍に等しい [ICON_CULTURE] 文化力を得る。科学勝利に向けた第二段階目の目標を達成する。</Text>
+            <Text>大型ロケットを月面に向けて発射する宇宙開発競争プロジェクト。[ICON_FAVOR] 外交的支持を400、[ICON_ENVOY] 代表団を5つ得る。科学勝利に向けた第二段階目の目標を達成する。</Text>
         </Replace>
         <Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_POPUP" Language="ja_JP">
-            <Text>月面有人着陸を成功させた！ターンごとの [ICON_SCIENCE] 科学力の5倍に等しい [ICON_CULTURE] 文化力を得る。科学勝利に向けた第二段階目の目標を達成する。</Text>
+            <Text>月面有人着陸を成功させた！[ICON_FAVOR] 外交的支持を400、[ICON_ENVOY] 代表団を5つ得る。科学勝利に向けた第二段階目の目標を達成する。</Text>
         </Replace>
         <Replace Tag="LOC_PROJECT_MANHATTAN_PROJECT_DESCRIPTION" Language="ja_JP">
             <Text>原子爆弾の生産が可能になる。都市に研究所が必要。</Text>
@@ -6968,6 +7009,66 @@
 		</Replace>
 		<Replace Tag="LOC_NAMED_LAKE_AUSTRIA_1_NAME" Language="ja_JP">
 			<Text>フェルテー湖</Text>
+		</Replace>
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME" Language="ja_JP">
+			<Text>スブタイ</Text>
+		</Replace>
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN_NAME" Language="ja_JP">
+			<Text>アルブレヒト・フォン・ヴァレンシュタイン</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE" Language="ja_JP">
+			<Text>この兵営とその建造物が生み出す [ICON_GreatGeneral] 大将軍ポイント+100%。</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE" Language="ja_JP">
+			<Text>この区域に兵舎（都市に厩舎がない場合）と武器庫を即座に建設する。武器庫から [ICON_Production] 生産力+2。</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_NAME" Language="ja_JP">
+			<Text>政治哲学</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="ja_JP">
+			<Text>[COLOR:212,115,212,255]政治哲学[ENDCOLOR]の解禁後、[ICON_Strength] 戦闘力+4。</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_EARTH_SATELLITE_DESCRIPTION" Language="ja_JP">
+			<Text>小型の人工衛星を軌道に乗せる宇宙開発競争プロジェクト。世界の未踏の領域の地形をすべて明らかにし、ターンごとの [ICON_SCIENCE] 科学力の5倍に等しい [ICON_CULTURE] 文化力ボーナスを得る。科学勝利に向けた第一段階目の目標を達成する。</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_MARS_BASE_DESCRIPTION" Language="ja_JP">
+			<Text>火星の表面に人類の小さな拠点を築く宇宙開発競争プロジェクト。すべての文明との外交的視野が1段階上がる。科学勝利に向けた第三段階目の目標を達成する。</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION" Language="ja_JP">
+			<Text>毎ターン1光年の速さで外宇宙を進み、人類を他の星系へ送り出す宇宙開発競争プロジェクト。完了時に3000 [ICON_GOLD] ゴールドを得る。目的地に到達すると科学勝利を達成する。他のプロジェクトによって到達を早めることができる。</Text>
+		</Replace>
+		<Replace Tag="LOC_VIZSOURCE_BBG_MARS_BASE" Language="ja_JP">
+			<Text>火星遠征プロジェクト</Text>
+		</Replace>
+		<Replace Tag="LOC_VIZSOURCE_ACTION_BBG_MARS_BASE" Language="ja_JP">
+			<Text>火星遠征プロジェクトを完了する。</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_NAME" Language="ja_JP">
+			<Text>基礎訓練</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_DESCRIPTION" Language="ja_JP">
+			<Text>ユニットの維持費が1ユニットにつきターン毎に [ICON_GOLD] ゴールド-1。[NEWLINE]偵察ユニットの経験値+100%。</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_NAME" Language="ja_JP">
+			<Text>規律</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_DESC" Language="ja_JP">
+			<Text>規律：視野+1。</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME" Language="ja_JP">
+			<Text>ブーディカ</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="ja_JP">
+			<Text>建設チャージ-1（ブーディカによって付与）。</Text>
+		</Replace>
+		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="ja_JP">
+			<Text>攻撃後に移動が可能。支配領域を無視する。</Text>
+		</Replace>
+		<Replace Tag="LOC_PROMOTION_TORTOISE_DESCRIPTION" Language="ja_JP">
+			<Text>対長距離攻撃防御時、[ICON_Strength] 戦闘力+7。</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SIEGE_RANGED_DEFENSE_NAME" Language="ja_JP">
+			<Text>攻囲防御</Text>
 		</Replace>
     
     <!-- FIRAXIS 誤訳修正 -->

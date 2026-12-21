@@ -47,7 +47,7 @@
 			<Text>+100 % de producción [ICON_Production] hacia Zonas Industriales. Las Zonas Industriales otorgan +2 [ICON_Amenities] Servicios. Recibe una unidad Cuerpo a cuerpo gratis después de completar una Zona Industrial y sus edificios. La unidad gratuita no requiere recursos cuando se crea o se mantiene y recibe +5 [ICON_Strength] Fuerza de combate.[NEWLINE][NEWLINE]El mantenimiento de la unidad se reduce en 1 [ICON_GOLD] Oro por turno, por unidad.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_LINCOLN_EXPANSION_DESCRIPTION" Language="es_ES">
-			<Text>+100% [ICON_PRODUCTION] Producción hacia Zonas Industriales. Las Zonas Industriales otorgan +2 [ICON_Amenities] Servicios y +3 Lealtad por turno. Las Plantaciones dan -2 de lealtad por turno.[NEWLINE][NEWLINE]Recibe una unidad Cuerpo a cuerpo gratis después de completar una Zona Industrial y sus edificios. La unidad gratuita no requiere recursos cuando se crea o se mantiene y recibe +5 [ICON_Strength] Fuerza de combate.[NEWLINE][NEWLINE]El mantenimiento de la unidad se reduce en 1 [ICON_GOLD] Oro por turno, por unidad.</Text>
+			<Text>+100% a la Producción [ICON_PRODUCTION] de Zonas industriales y Acueductos.[NEWLINE]Las Zonas industriales otorgan +2 a Servicios [ICON_AMENITIES] y +3 de Lealtad por turno, y sus edificios otorgan +2 a Cultura [ICON_CULTURE].[NEWLINE]Recibe una unidad cuerpo a cuerpo gratis después de completar una Zona industrial y sus edificios. La unidad gratuita no requiere recursos estratégicos al crearse ni para su mantenimiento.[NEWLINE]El mantenimiento de todas las unidades se reduce en 1 de Oro [ICON_GOLD].[NEWLINE][NEWLINE]Las Plantaciones otorgan -2 de Lealtad por turno.</Text>
 		</Replace>
 		<Row Tag="LOC_ABILITY_LINCOLN_MELEE_UNITS_COMBAT_DESCRIPTION" Language="es_ES">
 			<Text>+5 [ICON_Strength] Fuerza de combate (Abraham Lincoln)</Text>
@@ -188,7 +188,7 @@
 		</Replace>
 		<!-- = leader ability (Theodora) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="es_ES">
-		    <Text>Tras investigar Filosofía Política, los Lugares Sagrados otorgan +1 a Cultura [ICON_Culture] por cada distrito adyacente. Las granjas proporcionan +1 a Fe [ICON_FAITH] por adyacencia a Hipódromos y Lugares Sagrados.</Text>
+		    <Text>Las Granjas otorgan una bonificación de adyacencia de +1 a Fe [ICON_FAITH] a los Hipódromos y Lugares sagrados.[NEWLINE][NEWLINE]Tras desbloquear [COLOR:212,115,212,255]Filosofía política[ENDCOLOR], los Lugares sagrados otorgan +1 a Cultura [ICON_CULTURE] por cada distrito [ICON_DISTRICT] adyacente (+2 con [COLOR:212,115,212,255]Ingeniería civil[ENDCOLOR]).</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_THEODORA_HOLYSITE_CULTURE" Language="es_ES">
 		    <Text>+{1_num} [ICON_CULTURE] a Cultura por adyacencia {1_Num : plural 1?distrito; other?distritos;}.</Text>
@@ -230,6 +230,9 @@
 		<Replace Tag="LOC_OWNER_PARK_COMBAT_BONUS_DESCRIPTION" Language="es_ES">
 			<Text>+{1_Amount} a la Fuerza de combate al luchar a 4 casillas de un Parque nacional de tu propiedad.</Text>
 		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION" Language="es_ES">
+			<Text>Mejora exclusiva de Canadá, desbloqueada con [COLOR:212,115,212,255]Cuerpo diplomático[ENDCOLOR].[NEWLINE][NEWLINE]+1 a Servicios [ICON_AMENITIES].[NEWLINE]+2 a Alimentos [ICON_FOOD] y +2 a la Producción [ICON_PRODUCTION] con [COLOR:212,115,212,255]Deportes profesionales[ENDCOLOR].[NEWLINE]+1 a Cultura [ICON_CULTURE] por cada casilla de Tundra, Colinas con tundra, Nieve y Colinas nevadas adyacente.[NEWLINE]+4 a Cultura [ICON_CULTURE] si está adyacente a un Estadio.[NEWLINE]+2 a Cultura [ICON_CULTURE] si está adyacente a un Complejo de ocio con [COLOR:212,115,212,255]Urbanización[ENDCOLOR].[NEWLINE][NEWLINE]+2 de Atractivo a las casillas adyacentes.[NEWLINE]Proporciona Turismo [ICON_TOURISM] por Cultura [ICON_CULTURE] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].[NEWLINE][NEWLINE]Se puede construir en casillas de Tundra, Colinas con tundra, Nieve y Colinas nevadas. Una por ciudad.</Text>
+		</Replace>
 
 		<!-- == CHINA == -->
 		<!-- = civilization ability = -->
@@ -244,10 +247,10 @@
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Mandate of Heaven) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_DESCRIPTION" Language="es_ES">
-			<Text>El Constructor recibe una carga adicional [ICON_Charges]. Cuando construyas maravillas Antiguas y Clásicas, puedes gastar cargas del Constructor [ICON_Charges] para completar el 15% del costo original de la maravilla. +1 a Alimentos [ICON_FOOD] por cada maravilla construida en esta ciudad. Los Canales se desbloquean con la tecnología Mamposteria.[NEWLINE][NEWLINE]Al completar una maravilla recibe un Eureka [ICON_TechBoosted] y una Inspiración [ICON_CivicBoosted] al azar de la misma era que la maravilla si hay disponible.</Text>
+			<Text>Los Constructores reciben una carga adicional [ICON_CHARGES]. Cuando construyas maravillas de la Antigüedad y de la Época Clásica, puedes gastar cargas del Constructor [ICON_CHARGES] para completar el 15% del coste de Producción [ICON_PRODUCTION] de la maravilla. +1 a Alimentos [ICON_FOOD] por cada maravilla construida en cada ciudad. Los Canales se desbloquean con la tecnología [COLOR_FLOAT_SCIENCE]Mampostería[ENDCOLOR].[NEWLINE][NEWLINE]Al completar una maravilla recibe un Eureka [ICON_TechBoosted] y una Inspiración [ICON_CivicBoosted] al azar de la misma era que la maravilla si hay disponible.[NEWLINE][NEWLINE]Las casillas de Gran Muralla adyacentes a otra casilla de Gran Muralla reciben +3 a Fe [ICON_FAITH].</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>El Constructor recibe una carga adicional [ICON_Charges]. Cuando construyas maravillas Antiguas y Clásicas, puedes gastar cargas del Constructor [ICON_Charges] para completar el 15% del costo original de la maravilla. +1 a Alimentos [ICON_FOOD] por cada maravilla construida en esta ciudad. Los Canales se desbloquean con la tecnología Mamposteria.[NEWLINE][NEWLINE]Al completar una maravilla recibe un Eureka [ICON_TechBoosted] y una Inspiración [ICON_CivicBoosted] al azar de la misma era que la maravilla si hay disponible.</Text>
+			<Text>Los Constructores reciben una carga adicional [ICON_CHARGES]. Puedes gastar una carga del Constructor [ICON_CHARGES] para completar el 15% del coste de Producción [ICON_PRODUCTION] de una maravilla de la Antigüedad o de la Época Clásica.[NEWLINE][NEWLINE]+1 a Alimentos [ICON_FOOD] en cada ciudad por cada maravilla construida en ella.[NEWLINE]Al completar una maravilla recibe un Eureka [ICON_TECHBOOSTED] y una Inspiración [ICON_CIVICBOOSTED] al azar de la misma era que la maravilla si hay disponible.[NEWLINE][NEWLINE]Los Canales se desbloquean con la tecnología [COLOR_FLOAT_SCIENCE]Mampostería[ENDCOLOR].[NEWLINE][NEWLINE]Las casillas de Gran Muralla adyacentes a otra casilla de Gran Muralla reciben +3 a Fe [ICON_FAITH].</Text>
 		</Replace>
 		<!-- = leader ability (Qin Shi Huang, Unifier) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_QIN_ALT_DESCRIPTION" Language="es_ES">
@@ -268,7 +271,7 @@
 		</Replace>
 		<!-- = leader ability (Wu Zetian) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="es_ES">
-			<Text>Recibe un espía gratuito (y capacidad adicional para espías) al descubrir Servicio Civil. Puedes comprar espías con [ICON_FAITH] Fe. Todos los espías ofensivos operan con 1 nivel adicional. Cada vez que una misión ofensiva de espía tiene éxito, también ganas el 100% de la [ICON_SCIENCE] Ciencia, [ICON_CULTURE] Cultura y [ICON_FAITH] Fe que la ciudad objetivo haya generado ese turno.[NEWLINE][NEWLINE]Los comerciantes y espías reciben +2 de visión. Las unidades de reconocimiento reciben +1 de visión con Maquinaria. Las unidades terrestres dentro de 3 casillas de una unidad de reconocimiento reciben +3 de [ICON_STRENGTH] Fuerza de Combate.[NEWLINE][NEWLINE]Al completar un edificio de la Plaza del Gobierno o del Barrio Diplomático, recibe una [ICON_TechBoosted] Eureka y una [ICON_CivicBoosted] Inspiración aleatorias.</Text>
+			<Text>Todos los espías ofensivos operan con 1 nivel adicional. Cada vez que una misión ofensiva de espía tiene éxito, también ganas el 100% de la Ciencia [ICON_SCIENCE], la Cultura [ICON_CULTURE] y la Fe [ICON_FAITH] que la ciudad objetivo haya generado ese turno.[NEWLINE][NEWLINE]Recibe un espía gratuito (y capacidad adicional para espías) al descubrir [COLOR:212,115,212,255]Derecho divino[ENDCOLOR]. Puedes comprar espías con Fe [ICON_FAITH].[NEWLINE][NEWLINE]Las unidades terrestres dentro de 3 casillas de una unidad de reconocimiento reciben +3 a la Fuerza de combate [ICON_STRENGTH].[NEWLINE][NEWLINE]Al completar un edificio de la Plaza de gobierno o del Barrio diplomático, recibe una Eureka [ICON_TECHBOOSTED] y una Inspiración [ICON_CIVICBOOSTED] aleatorias.[NEWLINE][NEWLINE]Las casillas de Gran Muralla adyacentes a otra casilla de Gran Muralla reciben +1 a Ciencia [ICON_SCIENCE].</Text>
 		</Replace>
 		<!-- = unique unit = -->	
 		<Replace Tag="LOC_UNIT_CHINESE_CROUCHING_TIGER_DESCRIPTION" Language="es_ES">
@@ -339,7 +342,7 @@
 		<!-- == DUTCH == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="es_ES">
-			<Text>Las Rutas comerciales [ICON_TradeRoute] entre tus propias ciudades proporcionan +2 de Lealtad a la ciudad de origen. Las Rutas comerciales [ICON_TradeRoute] con destino a ciudades extranjeras o con origen en estas te proporcionan +2 a Cultura [ICON_Culture] a ti y +1 a Cultura [ICON_Culture] a quién la envía. +3 Fuerza de Combate [ICON_STRENGTH] a todas las unidades navales al defenderse en una casilla de Pólder. Los Campus de Paises Bajos proporcionan +1 Punto de Gran Almirante [ICON_GREATADMIRAL].[NEWLINE][ICON_BULLET]Sesgo: T2 Ríos, T3 Costa.</Text>
+			<Text>Tus Rutas comerciales [ICON_TRADEROUTE] internacionales te proporcionan +2 a Cultura [ICON_CULTURE].[NEWLINE]Las Rutas comerciales [ICON_TRADEROUTE] extranjeras con destino a tus ciudades te proporcionan +2 a Cultura [ICON_CULTURE] y +2 a Cultura [ICON_CULTURE] a quien la envía.[NEWLINE]Las Rutas comerciales [ICON_TRADEROUTE] entre tus propias ciudades proporcionan +2 de Lealtad por turno a la ciudad de origen.[NEWLINE][NEWLINE]+3 a la Fuerza de combate [ICON_STRENGTH] para todas las unidades navales al defenderse en una casilla de Pólder.[NEWLINE][NEWLINE]Los Campus holandeses proporcionan +1 punto de Gran almirante [ICON_GREATADMIRAL].</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_POLDER_DEFENSIVE_CS" Language="es_ES">
 			<Text>+3 [ICON_STRENGTH] al defenderse en Pólder (Radio Naranja)</Text>
@@ -366,7 +369,7 @@
 		</Replace>
 		<!-- = leader ability (Ramses II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="es_ES">
-		    <Text>Obtiene Cultura [ICON_CULTURE] igual al 10% de coste de produccióno al finalizar edificios y 25% al completar Maravillas. Los Lugares Sagrados reciben +1 [ICON_PRODUCTION] de Producción si se construyen adyacentes a un río.[NEWLINE][NEWLINE]+15% de bonificación de producción para Lugares Sagrados y Zonas Industriales cuando la ciudad está asentada en un río.</Text>
+		    <Text>+15% a la Producción [ICON_PRODUCTION] de Lugares sagrados y Zonas industriales en las ciudades asentadas junto a un río.[NEWLINE]Los Lugares sagrados reciben +1 a la Producción [ICON_PRODUCTION] si se construyen adyacentes a un río.[NEWLINE][NEWLINE]Al finalizar un edificio se obtiene Cultura [ICON_CULTURE] equivalente al 10% de su coste de Producción [ICON_PRODUCTION] (el doble en las ciudades con una maravilla).[NEWLINE]Al completar una maravilla se obtiene Cultura [ICON_CULTURE] equivalente al 20% de su coste de Producción [ICON_PRODUCTION].</Text>
 		</Replace>
 		<!-- = leader ability (Egypt, Cleopatra Ptolemaic) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_CLEOPATRA_ALT_DESCRIPTION" Language="es_ES">
@@ -393,7 +396,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION" Language="es_ES">
-			<Text>El principio Artesanía desbloquea la habilidad del Constructor para crear una Esfinge, exclusiva de Egipto.[NEWLINE][NEWLINE]+2 a Fe [ICON_Faith], +1 a Cultura [ICON_Culture] y +1 de Atractivo a las casillas adyacentes.[NEWLINE][NEWLINE]+1 a Fe [ICON_Faith] y +1 a Cultura [ICON_Culture] si está junto a una maravilla. +1 a Alimentos [ICON_FOOD] y +1 a Producción [ICON_PRODUCTION] si se construye en Desierto o +1 a Cultura [ICON_CULTURE] si se construye en Terrenos de aluvión.[NEWLINE][NEWLINE] +1 Cultura [ICON_CULTURE] adicional cuando se desbloquea el principio Cuerpo diplomático. Concede Turismo [ICON_TOURISM] tras investigar la tecnología Vuelo. No puede construirse junto a otra Esfinge. No puede construirse en Nieve o Colinas nevadas.</Text>
+			<Text>Mejora exclusiva de Egipto, desbloqueada con [COLOR:212,115,212,255]Artesanía[ENDCOLOR].[NEWLINE][NEWLINE]+1 a Cultura [ICON_CULTURE] y +1 a Fe [ICON_FAITH].[NEWLINE]+1 a Fe [ICON_FAITH] con [COLOR:212,115,212,255]Derecho divino[ENDCOLOR].[NEWLINE]+1 a Cultura [ICON_CULTURE] con [COLOR:212,115,212,255]Cuerpo diplomático[ENDCOLOR].[NEWLINE]+1 a Alimentos [ICON_FOOD] en casillas de Llanura, +1 a la Producción [ICON_PRODUCTION] en casillas de Pradera.[NEWLINE]+1 a Cultura [ICON_CULTURE] si se construye en Terrenos de aluvión.[NEWLINE]+1 a Fe [ICON_FAITH] y +1 a Cultura [ICON_CULTURE] si está junto a una maravilla.[NEWLINE]+1 a Alimentos [ICON_FOOD] y +1 a la Producción [ICON_PRODUCTION] si se construye en Desierto (no en Terrenos de aluvión) o en Colinas del desierto.[NEWLINE]+2 de Atractivo a las casillas adyacentes.[NEWLINE][NEWLINE]Proporciona Turismo [ICON_TOURISM] por Cultura [ICON_CULTURE] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].[NEWLINE][NEWLINE]No puede construirse junto a otra Esfinge ni en casillas de Nieve.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION" Language="es_ES">
 			<Text>Desbloquea la habilidad del Constructor para crear una Esfinge, exclusiva de Egipto.[NEWLINE][NEWLINE]+2 a Fe [ICON_Faith], +1 a Cultura [ICON_Culture] y +2 de Atractivo a las casilas adyacentes.[NEWLINE][NEWLINE]+1 a Fe [ICON_Faith] y +1 a Cultura [ICON_Culture] si está junto a una maravilla. +1 a Alimentos [ICON_FOOD] y +1 a Producción [ICON_PRODUCTION] si se construye en Desierto o +1 a Cultura [ICON_CULTURE] si se construye en Terrenos de aluvión.[NEWLINE][NEWLINE]+1 Cultura [ICON_CULTURE] adicional cuando se desbloquea el principio Cuerpo diplomático. Concede Turismo [ICON_TOURISM] tras investigar la tecnología Vuelo. No puede construirse junto a otra Esfinge. No puede construirse en Nieve o Colinas nevadas.</Text>
@@ -422,7 +425,7 @@
 		</Row>
 		<!-- = leader ability (Victoria - Age of Steam) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="es_ES">
-			<Text>+10% a la Producción [ICON_PRODUCTION] en las ciudades por cada Fábrica y Planta de Poder en ella. Los edificios que proporcionan rendimientos adicionales cuando [ICON_POWER] está activado reciben +4 de ese rendimiento.[ICON_DISTRICT_INDUSTRIAL_ZONE] Las Zonas Industriales reciben adyacencia estándar de los Astilleros de la Marina Real. +20% a la Producción[ICON_PRODUCTION] hacia edificios de Zona Industrial.[NEWLINE]Faro otorga +1 puntos de Gran Ingeniero [ICON_GREATENGINEER] por turno.</Text>
+			<Text>+20% a la Producción [ICON_PRODUCTION] de edificios de la Zona industrial.[NEWLINE]+5% a la Producción [ICON_PRODUCTION] en las ciudades por cada Fábrica y Planta eléctrica en esa ciudad.[NEWLINE]Las Zonas industriales reciben una bonificación de adyacencia normal (+1 a la Producción [ICON_PRODUCTION]) por los Astilleros de la Marina Real.[NEWLINE][NEWLINE]El Faro otorga +1 punto de Gran ingeniero [ICON_GREATENGINEER] por turno.[NEWLINE]+1 a la Producción [ICON_PRODUCTION] en todos los recursos estratégicos mejorados con [COLOR:212,115,212,255]Imperio inicial[ENDCOLOR].</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_AOS_ADJENCY_IZ_RND_DESC" Language="es_ES">
 			<Text>+{1_num} [ICON_Production] a Producción por Astillero de la Marina Real.</Text>
@@ -470,10 +473,10 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_DESCRIPTION" Language="es_ES">
-			<Text>El principio Drama y Poesía desbloquea la habilidad del Constructor de erigir una Iglesia tallada en la roca, exclusiva de Etiopía.[NEWLINE][NEWLINE] +1 de Atractivo a casillas adyacentes.[NEWLINE][NEWLINE] +1 a Fe [ICON_Faith] por cada casilla de Colina o Montaña adyacente. Da Turismo [ICON_TOURISM] por Fe [ICON_FAITH] después de investigar Vuelo.[NEWLINE][NEWLINE] Solo puede construirse en Colinas o Suelo volcánico. No puede estar adyacente a otra Iglesia tallada en la roca.</Text>
+			<Text>Mejora exclusiva de Etiopía, desbloqueada con [COLOR:212,115,212,255]Drama y poesía[ENDCOLOR]. Solo puede construirse en Colinas o Suelo volcánico y no puede estar adyacente a otra Iglesia tallada en la roca.[NEWLINE][NEWLINE]+1 a Alimentos [ICON_FOOD] y +3 a Fe [ICON_FAITH].[NEWLINE]+1 a Fe [ICON_FAITH] con [COLOR:212,115,212,255]Feudalismo[ENDCOLOR].[NEWLINE]+1 a Fe [ICON_FAITH] con [COLOR:212,115,212,255]Iglesia reformista[ENDCOLOR].[NEWLINE]+1 de Atractivo a las casillas adyacentes.[NEWLINE][NEWLINE]Proporciona Turismo [ICON_TOURISM] por Fe [ICON_FAITH] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>El principio Drama y Poesía desbloquea la habilidad del Constructor de erigir una Iglesia tallada en la roca, exclusiva de Etiopía.[NEWLINE][NEWLINE] +1 de Atractivo a casillas adyacentes.[NEWLINE][NEWLINE] +1 a Fe [ICON_Faith] por cada casilla de Colina o Montaña adyacente. Da Turismo [ICON_TOURISM] por Fe [ICON_FAITH] después de investigar Vuelo.[NEWLINE][NEWLINE] Solo puede construirse en Colinas o Suelo volcánico. No puede estar adyacente a otra Iglesia tallada en la roca. Solo puede ser saqueada (nunca destruida) por desastres naturales.</Text>
+			<Text>Mejora exclusiva de Etiopía, desbloqueada con [COLOR:212,115,212,255]Drama y poesía[ENDCOLOR].[NEWLINE][NEWLINE]+1 a Alimentos [ICON_FOOD] y +3 a Fe [ICON_FAITH].[NEWLINE]+1 a Fe [ICON_FAITH] con [COLOR:212,115,212,255]Feudalismo[ENDCOLOR].[NEWLINE]+1 a Fe [ICON_FAITH] con [COLOR:212,115,212,255]Iglesia reformista[ENDCOLOR].[NEWLINE][NEWLINE]+1 de Atractivo a las casillas adyacentes.[NEWLINE][NEWLINE]Proporciona Turismo [ICON_TOURISM] por Fe [ICON_FAITH] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].[NEWLINE][NEWLINE]Solo puede ser saqueada (nunca destruida) por desastres naturales. Solo puede construirse en Colinas o Suelo volcánico. No puede estar adyacente a otra Iglesia tallada en la roca.</Text>
 		</Replace>
 
 		<!-- == FRANCE == -->
@@ -519,6 +522,12 @@
 		<Replace Tag="LOC_ABILITY_AMBIORIX_NEIGHBOR_COMBAT_BONUS_DESCRIPTION" Language="es_ES">
 		    <Text>Recibe +1 a la Fuerza de combate [ICON_Strength] por cada unidad de combate adyacente (Rey de los eburones).</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION" Language="es_ES">
+			<Text>+1 a Cultura [ICON_CULTURE] en las Minas tras desbloquear [COLOR_FLOAT_SCIENCE]Forja del bronce[ENDCOLOR].[NEWLINE][NEWLINE]Reclutar un Gran ingeniero [ICON_GREATENGINEER] otorga 1 Enviado [ICON_ENVOY].[NEWLINE]Los Talleres otorgan +1 de Influencia por turno [ICON_INFLUENCEPERTURN].</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION_DLC" Language="es_ES">
+			<Text>+1 a Cultura [ICON_CULTURE] en las Minas con [COLOR_FLOAT_SCIENCE]Forja del bronce[ENDCOLOR].[NEWLINE][NEWLINE]+1 de Influencia por turno [ICON_INFLUENCEPERTURN] por cada Taller.[NEWLINE]Reclutar un Gran ingeniero [ICON_GREATENGINEER] otorga 1 Enviado [ICON_ENVOY].</Text>
+		</Replace>
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_ABILITY_GAESATAE_DESCRIPTION" Language="es_ES">
 			<Text>+10 [ICON_Strength] Fuerza de combate contra unidades con una Fuerza de combate base más alta.[NEWLINE][ICON_Bullet] +5 [ICON_Strength] Fuerza de combate contra defensas de distrito.</Text>
@@ -559,11 +568,14 @@
 		</Replace>
 		<!-- = leader ability (Frederick Barbarossa) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION" Language="es_ES"> <!-- add icon -->
-			<Text>Un espacio de política Militar adicional en cualquier gobierno [ICON_Government]. +7 [ICON_Strength] Fuerza de combate al atacar Ciudades-estado.</Text>
+			<Text>Un espacio de política [COLOR:217,67,67,255]Militar[ENDCOLOR] adicional en cualquier gobierno [ICON_GOVERNMENT].[NEWLINE][NEWLINE]+7 a la Fuerza de combate [ICON_STRENGTH] contra Ciudades-estado y unidades exclusivas.[NEWLINE][NEWLINE]Hansa: +2 a la Producción [ICON_PRODUCTION] por cada Lugar sagrado adyacente.[NEWLINE]Lugares sagrados: +1 a Fe [ICON_FAITH] en el Centro urbano por cada recurso adyacente (no es necesario trabajar las casillas de recurso). Obtiene la unidad exclusiva Caballero teutón.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_GERMAN_PANZER_DESCRIPTION" Language="es_ES">
+			<Text>Unidad exclusiva alemana de caballería pesada de la Época Moderna que sustituye al Tanque.[NEWLINE][NEWLINE]+3 a la Fuerza de combate [ICON_STRENGTH].[NEWLINE]+3 a la Fuerza de combate [ICON_STRENGTH] si no está adyacente a otro Tiger I.</Text>
 		</Replace>
 		<!-- = leader ability (Ludwig II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="es_ES">
-		    <Text>Maravillas (completas e incompletas) reciben +1 Cultura [ICON_CULTURE] por cada Distrito como bonus de adyacencia. Toda la Cultura [ICON_CULTURE] por adyacencia otorga Turismo [ICON_TOURISM] tras investigar Castillos.</Text>
+		    <Text>Las maravillas (completas e incompletas) reciben +1 a Cultura [ICON_CULTURE] por cada distrito [ICON_DISTRICT] adyacente como bonificación de adyacencia (+2 con [COLOR:212,115,212,255]Cuerpo diplomático[ENDCOLOR]). Toda la Cultura [ICON_CULTURE] por adyacencia otorga Turismo [ICON_TOURISM] tras investigar [COLOR_FLOAT_SCIENCE]Castillos[ENDCOLOR].[NEWLINE][NEWLINE]Los Centros comerciales provocan un Bombardeo cultural.[NEWLINE][NEWLINE]Hansa: +2 a la Producción [ICON_PRODUCTION] por cada Centro comercial adyacente.</Text>
 		</Replace>
 
 		<!-- == GREECE == -->
@@ -597,16 +609,16 @@
 		</Replace>
 		<!-- = unique district = -->
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION" Language="es_ES">
-			<Text>Un distrito exclusivo de Grecia que sustituye al Teatro y es más barato de construir.[NEWLINE][NEWLINE]+1 a Cultura [ICON_Culture] por cada distrito adyacente. +1 a Cultura [ICON_Culture] adicional por Centro urbano adyacente. +2 a Cultura [ICON_Culture] por cada maravilla adyacente. Solo se puede construir en Colinas.</Text>
+			<Text>Un distrito exclusivo de Grecia que sustituye al Teatro y es más barato de construir. Solo se puede construir en Colinas.[NEWLINE][NEWLINE]+1 a Cultura [ICON_CULTURE] por cada distrito adyacente.[NEWLINE]+2 a Cultura [ICON_CULTURE] por un Centro urbano adyacente.[NEWLINE]+2 a Cultura [ICON_CULTURE] por cada maravilla adyacente.</Text>
 		</Replace>	
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION1_DESCRIPTION" Language="es_ES">
-			<Text>Un distrito exclusivo de Grecia que sustituye al Teatro y es más barato de construir.[NEWLINE][NEWLINE]+1 a Cultura [ICON_Culture] por cada distrito adyacente. +1 a Cultura [ICON_Culture] adicional por Centro urbano adyacente. +2 a Cultura [ICON_Culture] por cada maravilla adyacente. Solo se puede construir en Colinas.</Text>
+			<Text>Un distrito exclusivo de Grecia que sustituye al Teatro y es más barato de construir. Solo se puede construir en Colinas.[NEWLINE][NEWLINE]+1 a Cultura [ICON_CULTURE] por cada distrito adyacente.[NEWLINE]+2 a Cultura [ICON_CULTURE] por un Centro urbano adyacente.[NEWLINE]+2 a Cultura [ICON_CULTURE] por cada maravilla adyacente.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>Un distrito exclusivo de Grecia que sustituye al Teatro y es más barato de construir.[NEWLINE][NEWLINE]+1 a Cultura [ICON_Culture] por cada distrito adyacente. +1 a Cultura [ICON_Culture] adicional por Centro urbano adyacente. +2 a Cultura [ICON_Culture] por cada maravilla, Complejo de ocio y Parque acuático adyacente. Solo se puede construir en Colinas.</Text>
+			<Text>Un distrito exclusivo de Grecia que sustituye al Teatro y es más barato de construir.[NEWLINE][NEWLINE]+2 a Cultura [ICON_CULTURE] por cada maravilla, Complejo de ocio y Parque acuático adyacente.[NEWLINE]+2 a Cultura [ICON_CULTURE] por un Centro urbano adyacente.[NEWLINE]+1 a Cultura [ICON_CULTURE] por cada distrito [ICON_DISTRICT] adyacente, en lugar del +0,5 habitual.[NEWLINE][NEWLINE]Solo se puede construir en Colinas.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY" Language="es_ES">
-			<Text>Adyacencia: bonificación normal a Cultura [ICON_Culture] por Centro urbano adyacente. Bonificación normal a Cultura [ICON_Culture] por cada distrito adyacente. Gran bonificación a Cultura [ICON_Culture] por cada maravilla adyacente. Sólo se puede construir en Colinas.</Text>
+			<Text>Adyacencia: bonificación normal a Cultura [ICON_CULTURE] por cada distrito [ICON_DISTRICT] adyacente y gran bonificación a Cultura [ICON_CULTURE] por cada Centro urbano, maravilla, Complejo de ocio y Parque acuático adyacentes. Solo se puede construir en Colinas.</Text>
 		</Replace>
 
 		<!-- == HUNGARY == -->
@@ -643,7 +655,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="es_ES">
-			<Text>Las Rutas comerciales [ICON_TradeRoute] nacionales obtienen +1 a Alimentos [ICON_Food] por cada casilla de Montaña en la ciudad de origen. Las Rutas comerciales [ICON_TradeRoute] internacionales obtienen +1 de Oro [ICON_GOLD] por cada casilla de Montaña en la ciudad de origen. -50% Oro [ICON_GOLD] al coste de compra de las casillas de Montaña. Se obtiene la mejora Qhapaq Ñan al descubrir el principio Comercio exterior.</Text>
+			<Text>Las Rutas comerciales [ICON_TRADEROUTE] nacionales obtienen +1 a Alimentos [ICON_FOOD] por cada casilla de Montaña en la ciudad de origen.[NEWLINE]Las Rutas comerciales [ICON_TRADEROUTE] internacionales obtienen +1 de Oro [ICON_GOLD] por cada casilla de Montaña en la ciudad de origen. -50% al coste en Oro de compra de las casillas de Montaña.[NEWLINE]Las Montañas reciben +1 a la Producción [ICON_PRODUCTION] a partir de la Época del Renacimiento.[NEWLINE][NEWLINE]Se obtiene la mejora Qhapaq Ñan con [COLOR:212,115,212,255]Comercio exterior[ENDCOLOR]. Las unidades de reconocimiento obtienen +1 carga de construcción para construir un Qhapaq Ñan.</Text>
 		</Replace>
 
 		<!-- == INDIA == -->
@@ -689,10 +701,10 @@
 		</Row>
 		<!-- = leader ability (Gandhi) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION" Language="es_ES">
-			<Text>Se obtiene una creencia adicional cuando funda una Religión. +5 a Fe [ICON_Faith] por cada civilización (incluida la India) con la que se haya encontrado y que, además de haber fundado una religión, no esté en guerra actualmente.[NEWLINE][NEWLINE]Colonos y Constructores producidos en una ciudad con Lugar Sagrado [ICON_DISTRICT_HOLY_SITE] reciben +1 Movimiento [ICON_Movement]. Las civilizaciones enemigas reciben +50% de hastío bélico por luchar contra Gandhi.</Text>
+			<Text>Se obtiene una creencia adicional al fundar una Religión [ICON_RELIGION].[NEWLINE]+5 a Fe [ICON_FAITH] por cada civilización (incluida la India) con la que se haya encontrado y que, además de haber fundado una Religión [ICON_RELIGION], no esté en guerra actualmente.[NEWLINE]Los Colonos y Constructores producidos en una ciudad con Lugar sagrado reciben +1 al Movimiento [ICON_MOVEMENT].[NEWLINE][NEWLINE]Las civilizaciones enemigas reciben +50% de hastío bélico por luchar contra Gandhi.[NEWLINE][NEWLINE]+2 a Fe [ICON_FAITH] en el Centro urbano por cada Religión [ICON_RELIGION] presente en la ciudad.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>Se obtiene una creencia adicional cuando funda una Religión. +5 a Fe [ICON_Faith] por cada civilización (incluida la India) con la que se haya encontrado y que, además de haber fundado una religión, no esté en guerra actualmente.[NEWLINE][NEWLINE]Colonos y Constructores producidos en una ciudad con Lugar Sagrado [ICON_DISTRICT_HOLY_SITE] reciben +1 Movimiento [ICON_Movement]. Las civilizaciones enemigas reciben +50% de hastío bélico por luchar contra Gandhi.</Text>
+			<Text>Se obtiene una creencia adicional al fundar una Religión [ICON_RELIGION].[NEWLINE]+5 a Fe [ICON_FAITH] por cada civilización (incluida la India) con la que se haya encontrado y que, además de haber fundado una Religión [ICON_RELIGION], no esté en guerra actualmente.[NEWLINE]Los Colonos y Constructores producidos en una ciudad con Lugar sagrado reciben +1 al Movimiento [ICON_MOVEMENT].[NEWLINE][NEWLINE]Las civilizaciones enemigas reciben +50% de hastío bélico por luchar contra Gandhi.[NEWLINE][NEWLINE]+2 a Fe [ICON_FAITH] en el Centro urbano por cada Religión [ICON_RELIGION] presente en la ciudad.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_ABILITY_GANDHI_SETTLER_BUILDER_MOVEMENT_DESC" Language="es_ES">
 			<Text>+1 Movimiento [ICON_MOVEMENT] por Lugar Sagrado.</Text>
@@ -768,7 +780,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MONASTERIES_KING_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>Los Lugares sagrados obtienen una bonificación estandar de adyacencia por Rio a Fe [ICON_FAITH] por Ríos, +1 a Alimentos [ICON_FOOD] y +2 al Alojamiento [ICON_Housing] si se construye adyacente a un Rio, realiza un Bombardeo Cultural al construirse.</Text>
+			<Text>Los Lugares sagrados otorgan +1 a Alimentos [ICON_FOOD], +1 a Fe [ICON_FAITH] y +2 a Alojamiento [ICON_HOUSING] si se construyen adyacentes a un Río.[NEWLINE][NEWLINE]Los Lugares sagrados provocan un Bombardeo cultural al completarse.</Text>
 		</Replace>
 		<Row Tag="LOC_DISTRICT_HOLY_SITE_RIVER_FAITH" Language="es_ES">
 			<Text>+{1_num} [ICON_Faith] Fe del río.</Text>
@@ -847,7 +859,7 @@
 		<!-- == KUBLAI (LEADER) == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="es_ES">
-		<Text> Un espacio extra de política económica en cualquier gobierno [ICON_GOVERNMENT].+1 [ICON_SCIENCE] Ciencia y +1 [ICON_CULTURE] Cultura por cada ruta comercial internacional y +1 [ICON_SCIENCE] Ciencia y +1 [ICON_CULTURE] Cultura por cada 25 casillas recorridas en todas las rutas comerciales.Recibe una Eureka [ICON_TechBoosted] aleatoria y una Inspiración [ICON_CivicBoosted] cuando se establezca un [ICON_TRADINGPOST] Puesto de Comercio por primera vez en la ciudad de otra Civilización.</Text>
+		<Text>Un espacio de política [COLOR:235,184,35,255]Económica[ENDCOLOR] adicional en cualquier gobierno [ICON_GOVERNMENT].[NEWLINE][NEWLINE]+1 a Ciencia [ICON_SCIENCE] y +1 a Cultura [ICON_CULTURE] por cada ruta comercial [ICON_TRADEROUTE] internacional (+1 adicional por cada 25 casillas recorridas en todas las rutas comerciales).[NEWLINE]Recibe una Eureka [ICON_TECHBOOSTED] y una Inspiración [ICON_CIVICBOOSTED] aleatorias al establecer por primera vez un Puesto comercial [ICON_TRADINGPOST] en la ciudad de otra civilización.[NEWLINE][NEWLINE]Solo China: recibe una Eureka y una Inspiración aleatorias tras reclutar un Gran mercader [ICON_GreatMerchant] o un Gran almirante [ICON_GreatAdmiral].[NEWLINE][NEWLINE]Las casillas de Gran Muralla adyacentes a otra casilla de Gran Muralla reciben +1 a Cultura [ICON_CULTURE].</Text>
 		</Replace>
 		
 
@@ -877,6 +889,9 @@
 		<Replace Tag="LOC_UNIT_MACEDONIAN_HETAIROI_DESCRIPTION" Language="es_ES">
 			<Text>Unidad de Caballería pesada exclusiva de Macedonia que sustituye al Jinete. +5 a la Fuerza de combate [ICON_Strength] adicional cuando está adyacente a un Gran general [ICON_GREATGENERAL] de cualquier era. +5 puntos de Gran general [ICON_GREATGENERAL] al acabar con una unidad enemiga. Comienza con un ascenso gratis.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_JFD_CABEIRI_MYSTERIES_DESCRIPTION" Language="es_ES">
+			<Text>+1 a Ciencia [ICON_SCIENCE] por cada [ICON_CITIZEN] ciudadano en las ciudades con un Basilikoi Paides y un Lugar sagrado.[NEWLINE]+1 Enviado [ICON_ENVOY] cuando una ciudad tiene por primera vez un Basilikoi Paides y un Lugar sagrado.[NEWLINE][NEWLINE]+2 a la Fuerza de combate [ICON_STRENGTH] al atacar para las unidades cuerpo a cuerpo y de caballería pesada por cada Ciudad-estado de la que seas suzerano.</Text>
+		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_BASILIKOI_PAIDES_DESCRIPTION" Language="es_ES">
 			<Text>Un edificio exclusivo de Macedonia. +25 % de experiencia de combate para todas las unidades terrestres cuerpo a cuerpo, a distancia y Hetairoi entrenadas en esta ciudad. Obtiene [ICON_SCIENCE] Ciencia equivalente al 25 % del costo de Producción de [ICON_PRODUCTION] de la unidad cuando se entrena una unidad no civil en esta ciudad.[NEWLINE][NEWLINE]No se puede construir en un distrito de Campamento que ya tenga un Establo.</Text>
@@ -896,7 +911,7 @@
 		</Replace>
 		<!-- = leader ability (Sundiata) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="es_ES">
-		    <Text>Cuesta un 30% menos de Oro [ICON_GOLD] contratar Grandes Personajes [ICON_GREATPERSON].[NEWLINE][NEWLINE]Los Teatros otorgan adyacencia al distrito Suguba. Ciudades con un Suguba y un Teatro reciben +1 puntos de Gran Escritor. Los Mercados ganan 2 espacios para Grandes Obras de la Literatura [ICON_GREATWORK_WRITING] en ciudades fundadas por Mali. Las Grandes obras de la Literatura otorgan +4 Oro [ICON_GOLD] y +2 Cultura [ICON_CULTURE].</Text>
+		    <Text>Cuesta un 30% menos de Oro [ICON_GOLD] contratar Grandes personajes [ICON_GREATPERSON].[NEWLINE]Las ciudades con un Suguba y un Teatro reciben +1 punto de Gran escritor [ICON_GREATWRITER].[NEWLINE][NEWLINE]Los Mercados obtienen 1 espacio para Grandes obras de la literatura [ICON_GREATWORK_WRITING] en las ciudades fundadas por Sundiata.[NEWLINE]Las Grandes obras de la literatura [ICON_GREATWORK_WRITING] otorgan +3 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE].[NEWLINE][NEWLINE]Los Teatros otorgan una gran bonificación de adyacencia a los Sugubas.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SUGUBA_THEATER_SUNDIATA" Language="es_ES">
 		    <Text>Adyacencia del Teatro: +{1_num} Oro [ICON_GOLD] (Sogolon).</Text>
@@ -964,7 +979,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION" Language="es_ES">
-			<Text>El cívico Artesanía desbloquea la habilidad Constructor para construir un Chemamull, exclusivo de Mapuche.[NEWLINE][NEWLINE]+1 [Icon_Production] Producción. Proporciona [ICON_CULTURE] Cultura equivalente al 75 % del atractivo de la casilla.[NEWLINE][NEWLINE]+1 adicional [Icon_Production] Producción con el Servicio Civil cívico. Proporciona [ICON_TOURISM] Turismo después de investigar Vuelo.[NEWLINE][NEWLINE]Atractivo mínimo de Impresionante.</Text>
+			<Text>Mejora exclusiva de los mapuches, desbloqueada con [COLOR:212,115,212,255]Artesanía[ENDCOLOR].[NEWLINE][NEWLINE]+1 a la Producción [ICON_PRODUCTION].[NEWLINE]+1 a la Producción [ICON_PRODUCTION] con [COLOR:212,115,212,255]Administración pública[ENDCOLOR].[NEWLINE]+1 a Alimentos [ICON_FOOD] con [COLOR:212,115,212,255]Cuerpo diplomático[ENDCOLOR].[NEWLINE]Proporciona Cultura [ICON_CULTURE] equivalente al 75 % del Atractivo de la casilla.[NEWLINE]Proporciona Turismo [ICON_TOURISM] por Cultura [ICON_CULTURE] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].[NEWLINE][NEWLINE]Requiere un Atractivo mínimo Impresionante (+4 de Atractivo).</Text>
 		</Replace>
 
 		<!-- == MAYA == -->
@@ -974,7 +989,7 @@
 		</Replace>
 		<!-- = unique district = -->
 		<Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION" Language="es_ES">
-			<Text>Un distrito exclusivo de los mayas y destinado a fines científicos. Sustituye al distrito de Campus y es más barato de construir.[NEWLINE][NEWLINE]+1 Ciencia [ICON_Science] por cada Plantación adyacente. +1 [ICON_Science] por cada dos Grangas o casillas de destrito adyacentes.</Text>
+			<Text>Un distrito exclusivo de los mayas que sustituye al Campus y tiene adyacencias exclusivas.[NEWLINE][NEWLINE]+1 a Ciencia [ICON_SCIENCE] por cada Plantación adyacente.[NEWLINE]+1 a Ciencia [ICON_SCIENCE] por cada Montaña adyacente.[NEWLINE]+1 a Ciencia [ICON_SCIENCE] por cada dos casillas de Granja o de distrito [ICON_DISTRICT] adyacentes.[NEWLINE]+2 a Ciencia [ICON_SCIENCE] por cada Fisura geotérmica adyacente.[NEWLINE]+1 a Alojamiento [ICON_HOUSING].[NEWLINE][NEWLINE]Se puede colocar en Selva tropical sin eliminarla.</Text>
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MUTAL_DESCRIPTION" Language="es_ES">
@@ -988,6 +1003,9 @@
 		<!-- = civilization ability = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MONGOLIAN_ORTOO_DESCRIPTION" Language="es_ES">
 			<Text>Todas las unidades mongolas duplican la bonificación normal al Combate [ICON_Strength] si tienen más nivel de Visibilidad diplomática [ICON_VisLimited] que su oponente. Iniciar una Ruta comercial [ICON_TradeRoute] crea de inmediato un Puesto comercial [ICON_TradingPost] en la ciudad de destino.[NEWLINE][ICON_BULLET]Sesgo: T4 Caballos.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_DESCRIPTION" Language="es_ES">
+			<Text>Las unidades de caballería ligera y los Keshig obtienen +1 a la Fuerza de combate [ICON_STRENGTH] (+2 a partir de la Época Medieval, +3 a partir de la Era Industrial).[NEWLINE]Tienen la posibilidad de capturar a las unidades enemigas de clase caballería derrotadas.</Text>
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_ORDU_DESCRIPTION" Language="es_ES">
@@ -1044,7 +1062,7 @@
 
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="es_ES">
-			<Text>El principio Artesanía desbloquea la habilidad del Constructor de construir Pirámide Nubia, único de Nubia. +2 a Fe [ICON_Faith] y +1 a Alimentos [ICON_Food].[NEWLINE][NEWLINE]Recibe rendimientos adicionales por los distritos adyacentes:[NEWLINE]+2 a Alimentos [ICON_Food] por el Centro urbano.[NEWLINE]+2 a Ciencia [ICON_SCIENCE] por Campus.[NEWLINE]+2 a Producción [ICON_PRODUCTION] por Zona industrial.[NEWLINE]+2 a Cultura [ICON_CULTURE] por Teatro.[NEWLINE]+2 a Fe [ICON_FAITH] por Lugar sagrado.[NEWLINE]+2 a Oro [ICON_GOLD] por Centro comercial y Puerto.[NEWLINE][NEWLINE]Debe construirse sobre Desierto, Colinas del desierto, Terrenos de aluvión, Llanuras o Praderas. No se puede construir junto a otra Pirámide.</Text>
+			<Text>Mejora exclusiva de Nubia, desbloqueada con [COLOR:212,115,212,255]Artesanía[ENDCOLOR].[NEWLINE][NEWLINE]+2 a Alimentos [ICON_FOOD] y +2 a Fe [ICON_FAITH].[NEWLINE][NEWLINE]Rendimientos adicionales según los distritos [ICON_DISTRICT] adyacentes:[NEWLINE] • +1 a Alimentos [ICON_FOOD] si está adyacente a un Centro urbano.[NEWLINE] • +1 a la Producción [ICON_PRODUCTION] por cada Zona industrial, Campamento y Aeródromo.[NEWLINE] • +1 de Oro [ICON_GOLD] por cada Centro comercial y Puerto.[NEWLINE] • +2 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE] por cada Plaza de gobierno y Barrio diplomático.[NEWLINE] • +1 a Ciencia [ICON_SCIENCE] por cada Campus.[NEWLINE] • +1 a Cultura [ICON_CULTURE] por cada Teatro.[NEWLINE] • +1 a Fe [ICON_FAITH] por cada Lugar sagrado.[NEWLINE][NEWLINE]Los distritos [ICON_DISTRICT] nubios adyacentes reciben una bonificación de adyacencia normal (+1).[NEWLINE][NEWLINE]Se puede construir en cualquier casilla llana o en Colinas. Una por ciudad. No se puede construir junto a otra Pirámide nubia.</Text>
 		</Replace>
 
 
@@ -1081,7 +1099,7 @@
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION" Language="es_ES">
-			<Text>Un edificio exclusivo de los otomanos. Acumula 1 recurso estratégico adicional por cada tipo de recurso estratégico mejorado en esta ciudad. Recibe 1 Servicio [ICON_AMENITIES] por cada recurso de lujo mejorado en la ciudad.[NEWLINE]+2 de Oro [ICON_GOLD] por cada Ruta comercial [ICON_TRADEROUTE] desde esta ciudad. +1 de Oro [ICON_GOLD] por cada Ruta comercial [ICON_TRADEROUTE] hacia esta ciudad.[NEWLINE]+1 a la capacidad de Rutas comerciales [ICON_TRADEROUTE].</Text>
+			<Text>Un edificio exclusivo de los otomanos que sustituye al Banco. Otorga un título de gobernador al construirse por primera vez. +6 de Oro y +2 puntos de Gran mercader por turno.[NEWLINE][NEWLINE]+1 a Servicios [ICON_AMENITIES] por cada recurso de lujo mejorado en esta ciudad.[NEWLINE]+2 de Oro [ICON_GOLD] por cada Ruta comercial [ICON_TRADEROUTE] desde esta ciudad.[NEWLINE]+1 de Oro [ICON_GOLD] por cada Ruta comercial [ICON_TRADEROUTE] hacia esta ciudad.[NEWLINE][NEWLINE]+1 a la capacidad de Rutas comerciales [ICON_TRADEROUTE] con [COLOR_FLOAT_SCIENCE]Banca[ENDCOLOR].[NEWLINE][NEWLINE]Acumula 1 recurso estratégico adicional por cada tipo de recurso estratégico mejorado en esta ciudad.</Text>
 		</Replace>
 		
 		<!-- == PERSIA == -->
@@ -1108,7 +1126,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="es_ES">
-			<Text>Desbloquea la habilidad del Constructor para crear un Pairi-Daeza, exclusivo de Persia.[NEWLINE][NEWLINE]+1 a Cultura [ICON_CULTURE], +2 a Oro [ICON_GOLD], +1 Alojamiento [ICON_Housing] y +1 al Atractivo a casillas adyacentes.[NEWLINE][NEWLINE]+1 a Cultura [ICON_CULTURE] por cada Centro de Ciudad, Lugar sagrado, Campus y Teatro adyacentes. +1 de Oro [ICON_GOLD] por cada Centro de Ciudad, Centro comercial, Puerto y Zona industrial adyacentes. +1 Cultura [ICON_Culture] adicional con el principio Cuerpo Diplomatico. Otorga Turismo [ICON_Tourism] tras investigar Vuelo.[NEWLINE][NEWLINE]No puede construirse sobre Nieve, Tundra, Colinas nevadas o Colinas con tundra, ni puede estar adyacente a otro Pairi-Daeza.</Text>
+			<Text>Mejora exclusiva de Persia, desbloqueada con [COLOR:212,115,212,255]Imperio inicial[ENDCOLOR].[NEWLINE][NEWLINE]+2 de Oro [ICON_GOLD], +1 a Cultura [ICON_CULTURE] y +1 a Alojamiento [ICON_HOUSING].[NEWLINE]+1 de Oro [ICON_GOLD] por cada Centro urbano, Zona industrial, Puerto y Centro comercial adyacentes.[NEWLINE]+1 a Cultura [ICON_CULTURE] por cada Centro urbano, Campus, Teatro y Lugar sagrado adyacentes.[NEWLINE]+1 a Cultura [ICON_CULTURE] y +1 a la Producción [ICON_PRODUCTION] con [COLOR:212,115,212,255]Cuerpo diplomático[ENDCOLOR].[NEWLINE][NEWLINE]+1 de Atractivo a las casillas adyacentes.[NEWLINE][NEWLINE]Proporciona Turismo [ICON_TOURISM] por Cultura [ICON_CULTURE] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].[NEWLINE][NEWLINE]No puede construirse sobre Nieve, Tundra ni Terrenos de aluvión, ni adyacente a otro Pairi-Daeza.</Text>
 		</Replace>
 		
 		<!-- == PHOENICIA == -->
@@ -1198,7 +1216,7 @@
 		<!-- == SCOTLAND == -->
 		<!-- leader ability-->
 		<Replace Tag="LOC_TRAIT_LEADER_BANNOCKBURN_DESCRIPTION" Language="es_ES">
-			<Text>Las de reconocimiento reciben +50 Experiencia de Combate.[NEWLINE][ICON_BULLET]Sesgo: Ninguno.</Text>
+			<Text>Las unidades de reconocimiento reciben +75% de experiencia de combate.</Text>
 		</Replace>
 		<!-- unused old ability
 		<Row Tag="TRAIT_BANNOCKBURN_EXTRA_MOVEMENT_DESC" Language="es_ES">
@@ -1212,7 +1230,7 @@
 			<Text>Desbloquea la habilidad del Constructor de colocar un Campo de golf, exclusivo de Escocia.[NEWLINE][NEWLINE]+1 a Servicios [ICON_AMENITIES], +2 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE]. +1 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE] si se encuentra adyacente a un Centro urbano. +1 a Servicios [ICON_AMENITIES] y +1 a Cultura [ICON_CULTURE] si se encuentra adyacente a un Complejo de ocio. Más Cultura [ICON_CULTURE], Oro [ICON_GOLD], Turismo [ICON_TOURISM] y Alojamiento [ICON_HOUSING] al avanzar por el árbol de principios y tecnologías. No se puede colocar en Desierto ni en Colinas del desierto. Uno por ciudad. Las casillas con Campos de golf no se pueden trocar. +1 a Atractivo.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="es_ES">
-			<Text>Desbloquea la habilidad del Constructor de colocar un Campo de golf, exclusivo de Escocia.[NEWLINE][NEWLINE]+1 a Servicios [ICON_AMENITIES], +2 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE]. +1 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE] si se encuentra adyacente a un Centro urbano. +1 a Servicios [ICON_AMENITIES] y +1 a Cultura [ICON_CULTURE] si se encuentra adyacente a un Complejo de ocio. Más Cultura [ICON_CULTURE], Oro [ICON_GOLD], Turismo [ICON_TOURISM] y Alojamiento [ICON_HOUSING] al avanzar por el árbol de principios y tecnologías. No se puede colocar en Desierto ni en Colinas del desierto. Uno por ciudad. Las casillas con Campos de golf no se pueden trocar. +1 a Atractivo.</Text>
+			<Text>Mejora exclusiva de Escocia, desbloqueada con [COLOR:212,115,212,255]Juegos y actividades lúdicas[ENDCOLOR].[NEWLINE][NEWLINE]+2 de Oro [ICON_GOLD], +1 a Cultura [ICON_CULTURE] y +1 a Servicios [ICON_AMENITIES].[NEWLINE]+1 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE] si se encuentra adyacente a un Centro urbano.[NEWLINE]+1 de Oro [ICON_GOLD] y +1 a Cultura [ICON_CULTURE] con [COLOR:212,115,212,255]Ilustración[ENDCOLOR].[NEWLINE]+1 a Cultura [ICON_CULTURE] y +1 a Servicios [ICON_AMENITIES] si se encuentra adyacente a un Complejo de ocio.[NEWLINE]+1 a Servicios [ICON_AMENITIES] con [COLOR:212,115,212,255]Gremios[ENDCOLOR].[NEWLINE]+1 a Alimentos [ICON_FOOD] y +1 a la Producción [ICON_PRODUCTION] con [COLOR_FLOAT_SCIENCE]Industrialización[ENDCOLOR].[NEWLINE]+1 a Alojamiento [ICON_HOUSING] con [COLOR:212,115,212,255]Globalización[ENDCOLOR].[NEWLINE][NEWLINE]+1 de Atractivo a las casillas adyacentes.[NEWLINE][NEWLINE]No se puede colocar en Desierto ni en Colinas del desierto. Uno por ciudad. Las casillas con Campos de golf no se pueden trocar.</Text>
 		</Replace>
 
 		<!-- == SCYTHIA == -->
@@ -1289,7 +1307,7 @@
 			<Text>Puede declararle la guerra a cualquiera que esté en guerra con sus aliados sin sufrir penalizaciones por hastío bélico. Cuando estén en guerra contra un enemigo común, sus aliados y él comparten las recompensas por saqueo y la experiencia de combate si se encuentran a una distancia de 5 casillas o menos. Las alianzas de sumeria obtienen puntos de Alianza adicionales por estar en guerra con un enemigo común.[NEWLINE]Al dispersar un puesto bárbaro recibe, además del Oro [ICON_Gold], la recompensa de una aldea tribal. Reclutar las unidades de una Ciudad-estado cuesta la mitad.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>Las unidades militares reciben un bonus a la Fuerza de combate [ICON_STRENGTH] igual al nivel de Alianza activa más alto (máximo 3).[NEWLINE][NEWLINE]Cuando estén en guerra contra un enemigo común, sus aliados y él comparten las recompensas por saqueo y la experiencia de combate si se encuentran a una distancia de 5 casillas o menos. Las alianzas de sumeria obtienen puntos de Alianza adicionales por estar en guerra con un enemigo común.[NEWLINE]Al dispersar un puesto bárbaro recibe, además del Oro [ICON_Gold], la recompensa de una aldea tribal. Reclutar las unidades de una Ciudad-estado cuesta la mitad.</Text>
+			<Text>Tu nivel de Alianza más alto proporciona bonificaciones:[NEWLINE] • +1/2/3 a la Fuerza de combate [ICON_STRENGTH].[NEWLINE] • +2/4/6 Puntos de Influencia por turno [ICON_INFLUENCEPERTURN].[NEWLINE]Cuando estén en guerra contra un enemigo común, sus aliados y él comparten las recompensas por saqueo y la experiencia de combate si se encuentran a una distancia de 8 casillas o menos. Sus alianzas obtienen puntos de Alianza adicionales por estar en guerra con un enemigo común.[NEWLINE][NEWLINE]Al capturar un puesto bárbaro [ICON_BARBARIAN] recibe, además del Oro habitual, la recompensa de una aldea tribal.[NEWLINE][NEWLINE]Reclutar las unidades de una Ciudad-estado cuesta la mitad.[NEWLINE][NEWLINE]Comienza la partida con un Carro de guerra en lugar de un Guerrero (inicio en la Antigüedad).</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_SUMMER_COMBAT_ALLY_1" Language="es_ES">
 			<Text>+1 [ICON_STRENGTH] Fuerza de combate para el nivel de Alianza (Aventuas de Enkidu)</Text>
@@ -1308,7 +1326,7 @@
 		</Replace>
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_UNIT_SUMERIAN_WAR_CART_DESCRIPTION" Language="es_ES">
-			<Text>Unidad Sumeria única de la era Antigua. +4 Movimiento [ICON_Movement] si esta unidad comienza en terreno abierto. Puede transportar unidades civiles y de apoyo a su maxima Velocidad de Movimiento [ICON_Movement]. No recibe penalizaciones contra unidades antiaéreo. +4 [ICON_Strength] Fuerza de combate al luchar contra [ICON_BARBARIAN] Bárbaros.</Text>
+			<Text>Unidad exclusiva sumeria de caballería pesada de la Antigüedad.[NEWLINE][NEWLINE]No recibe penalizaciones contra unidades anticaballería.[NEWLINE]+3 a la Fuerza de combate [ICON_STRENGTH] contra unidades cuerpo a cuerpo.[NEWLINE]+4 a la Fuerza de combate [ICON_STRENGTH] al luchar contra Bárbaros [ICON_BARBARIAN].[NEWLINE]4 de Movimiento [ICON_MOVEMENT] si esta unidad comienza su turno en terreno abierto. Puede escoltar unidades civiles y de apoyo a su mayor velocidad de Movimiento.</Text>
 		</Replace>
 		<Row Tag="LOC_ABILITY_WAR_CART_COMBAT_STRENGTH_VS_BARBS_DESCRIPTION_BBG" Language="es_ES">
 			<Text>+4 a la Fuerza de combate [ICON_Strength] al luchar contra Bárbaros.</Text>
@@ -1333,6 +1351,9 @@
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_QUEENS_BIBLIOTHEQUE_DESCRIPTION" Language="es_ES">
 			<Text>Un edificio único en Suecia. +6 espacios para Grandes Obras (de cualquier tipo). Este edificio no se excluye mutuamente con otros edificios en Plaza del Gobierno.[NEWLINE]Premios +1 [Icon_Governor] Título de Gobernador.</Text>
+		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_LIME_THULE_WBH_DESCRIPTION" Language="es_ES">
+			<Text>Mejora exclusiva de Thule.[NEWLINE][NEWLINE]+1 a Alojamiento [ICON_HOUSING].[NEWLINE]+1 a Alimentos [ICON_FOOD] si se construye en una casilla de Tundra.[NEWLINE]+2 a Alimentos [ICON_FOOD] si se construye en una casilla de Nieve.[NEWLINE]+1 a Cultura [ICON_CULTURE] y +1 a Fe [ICON_FAITH] por cada casilla adyacente de recurso marítimo y de Campamento con [COLOR:212,115,212,255]Imperio inicial[ENDCOLOR].[NEWLINE]Proporciona Turismo [ICON_TOURISM] por Fe [ICON_FAITH] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].[NEWLINE][NEWLINE]Debe construirse adyacente a una casilla de recurso. Se puede colocar en Bosques. No se puede colocar junto a otra Casa del cazador.</Text>
 		</Replace>
 
 		<!-- == VIETNAM == -->
@@ -1359,7 +1380,7 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION" Language="es_ES">
-			<Text>Se pueden formar Corps (con el principio de Mercenarios) y Ejércitos (con el principio de Nacionalismo) antes. +2 Fuerza de Combate [ICON_STRENGTH] base a Corps y Ejércitos con el principio Movilización.</Text>
+			<Text>Se pueden formar Corps [ICON_CORPS] con [COLOR:212,115,212,255]Mercenarios[ENDCOLOR] y Ejércitos [ICON_ARMY] con [COLOR:212,115,212,255]Nacionalismo[ENDCOLOR].[NEWLINE][NEWLINE]+5 a la Fuerza de combate base [ICON_STRENGTH] para los Corps [ICON_CORPS] y Ejércitos [ICON_ARMY] con [COLOR:212,115,212,255]Movilización[ENDCOLOR].</Text>
 		</Replace>
 		<!-- = unique district = -->
 		<Replace Tag="LOC_DISTRICT_IKANDA_DESCRIPTION" Language="es_ES">
@@ -1405,6 +1426,9 @@
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_STRENGTH_ATTACKING_UNFRIENDLY_DESC" Language="es_ES">
 			<Text>+5 [ICON_STRENGTH] Fuerza de Combate al atacar fuera del territorio aliado.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_MACHINE_GUN_DESCRIPTION" Language="es_ES">
+			<Text>Unidad a distancia de la Era Atómica.</Text>
 		</Replace>
 		<!-- == Naval Units == -->
 		<Replace Tag="LOC_UNIT_QUADRIREME_DESCRIPTION" Language="es_ES">
@@ -1488,10 +1512,10 @@
 		</Replace>
 		<!-- == Siege Units == -->
 		<Replace Tag="LOC_PROMOTION_GRAPE_SHOT_DESCRIPTION" Language="es_ES">
-			<Text>+7 a la Fuerza de bombardeo [ICON_Bombard] al atacar unidades terrestres.</Text>
+			<Text>+5 a la Fuerza de bombardeo [ICON_BOMBARD] al atacar unidades terrestres.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_SHRAPNEL_DESCRIPTION" Language="es_ES">
-			<Text>+10 a la Fuerza de bombardeo [ICON_Bombard] al atacar unidades terrestres.</Text>
+			<Text>+7 a la Fuerza de bombardeo [ICON_BOMBARD] al atacar unidades terrestres.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_ADVANCED_RANGEFINDING_DESCRIPTION" Language="es_ES">
 			<Text>+10 a la Fuerza de bombardeo [ICON_Bombard] al atacar unidades navales.</Text>
@@ -1542,6 +1566,18 @@
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_PUPPETEER_DESCRIPTION" Language="es_ES">
 		    <Text>Mientras este establecida en una Ciudad-Estado, duplique el número de enviados que tengas allí.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL_DESC" Language="es_ES">
+			<Text>Puede asignarse a una Ciudad-estado, donde proporciona 3 Enviados [ICON_ENVOY]. Las unidades aliadas dentro de las fronteras de esta Ciudad-estado obtienen +5 a la Fuerza de combate [ICON_STRENGTH].[NEWLINE]Cuando se establece en cualquier ciudad o Ciudad-estado, los Enviados [ICON_ENVOY] mandados a una Ciudad-estado cuentan como dos si tienes una Ruta comercial [ICON_TRADEROUTE] activa con esa Ciudad-estado.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_DESC" Language="es_ES">
+			<Text>+30% a la Producción [ICON_PRODUCTION] de Centros comerciales y Puertos en tus ciudades a 20 casillas o menos.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_DESC" Language="es_ES">
+			<Text>+30% a la Producción [ICON_PRODUCTION] de los edificios de Centro comercial, Puerto y Centro urbano en tus ciudades a 20 casillas o menos.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_HEGEMONY_DESC" Language="es_ES">
+			<Text>+2 de Favor diplomático [ICON_FAVOR] y +3 Puntos de Influencia por turno [ICON_INFLUENCEPERTURN] por cada Ciudad-estado de la que seas suzerano.</Text>
 		</Replace>
 
 		<!-- = Unused
@@ -1926,7 +1962,7 @@
 		</Replace>
 
 		<Replace Tag="LOC_IMPROVEMENT_QUARRY_DESCRIPTION" Language="es_ES">
-		  <Text>Desbloquea la habilida del Constructor para construir Cantera.[NEWLINE][NEWLINE]+1 a la Producción[ICON_PRODUCTION]. +1 de Producción [ICON_PRODUCTION] tras haber investigado Ingeniería Militar, y +2 [ICON_Production] tras investigar Cohetería. -1 Atractivo a casillas adyacentes. Solo puede construirse en casillas con el recurso de lujo o bonus valida (Piedra, Mármol, Yeso).</Text>
+		  <Text>Desbloquea la habilidad del Constructor para construir una Cantera.[NEWLINE][NEWLINE]+1 a la Producción [ICON_PRODUCTION] (+1 adicional en casillas llanas). +1 a la Producción [ICON_PRODUCTION] tras investigar [COLOR_FLOAT_SCIENCE]Ingeniería militar[ENDCOLOR] y +2 tras investigar [COLOR_FLOAT_SCIENCE]Cohetería[ENDCOLOR]. -1 de Atractivo a las casillas adyacentes. Solo puede construirse en casillas con un recurso de bonificación o de lujo válido (Piedra, Mármol, Yeso).[NEWLINE][NEWLINE]Permite usar el recurso de lujo sobre el que se construye.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_LUMBER_MILL_DESCRIPTION" Language="es_ES">
 		  <Text>Desbloquea la habilidad del Constructor para construir Molinos.[NEWLINE][NEWLINE]+2 a la Producción[ICON_PRODUCTION]. +1 de Producción [ICON_PRODUCTION] tras haber investigado Balistica y +1 a la Producción [ICON_PRODUCTION] tras haber investigado Materiales Sintéticos. Solo puede colocarse en casillas de Bosque, o en casillas de Selva tras haber investigado Mercantilismo.</Text>
@@ -2193,7 +2229,7 @@
 			<Text>+20% a Ciencia [ICON_SCIENCE] y +10% a Producción [ICON_PRODUCTION] en todas las ciudades. Si hay 5 casillas de Tundra o de Colinas de Tundra en un radio de 3 casillas de una ciudad que sea propiedad del jugador, estos rendimientos se duplican.[NEWLINE][NEWLINE]Se debe construir al lado de un Campus que tenga un Laboratorio de investigación y en una casilla de Tundra o Nieve.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_JEBEL_BARKAL_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>Otorga 4 [ICON_RESOURCE_IRON] Hierro por turno. +4 [ICON_Faith] Fe en cada centro de tu ciudad dentro de 6 casillas.[NEWLINE][NEWLINE]Debe construirse en Colinas del Desierto.</Text>
+			<Text>Maravilla de la Época Clásica.[NEWLINE][NEWLINE]Otorga 6 de Hierro [ICON_RESOURCE_IRON] por turno.[NEWLINE]Los recursos estratégicos mejorados a 4 casillas o menos de esta maravilla proporcionan +1 a Servicios [ICON_AMENITIES] y +1 a la Producción [ICON_PRODUCTION].[NEWLINE][NEWLINE]Debe construirse en Colinas adyacentes a una Mina de Hierro [ICON_RESOURCE_IRON].</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_APADANA_DESCRIPTION" Language="es_ES">
 			<Text>+2 espacios para Grandes Obras (de cualquier tipo). [NEWLINE] +1 Enviado [ICON_ENVOY] al construir una maravilla, incluida la Apadana, en esta ciudad.[NEWLINE][NEWLINE]Debe construirse adyacente a la Capital [ICON_CAPITAL].</Text>
@@ -2223,7 +2259,7 @@
 			<Text>Otorga un Constructor gratis y +1 carga [ICON_Charges] para todos los Constructores existentes y nuevos.[NEWLINE][NEWLINE]Debe construirse en una loseta de Desierto plana (incluidas los Terrenos de aluvion).</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_STATUE_OF_ZEUS_DESCRIPTION" Language="es_ES">
-			<Text>Otorga 3 Arqueros, 3 Lanceros y un Ariete. +35 % [ICON_PRODUCTION] Producción para unidades anticaballería.[NEWLINE][NEWLINE]Debe construirse en un terreno llano adyacente a un distrito de Campamento con un Cuartel.</Text>
+			<Text>Maravilla de la Época Clásica.[NEWLINE][NEWLINE]Otorga 3 Arqueros, 3 Lanceros y un Ariete.[NEWLINE]+25 % a la Producción [ICON_PRODUCTION] de unidades anticaballería.[NEWLINE][NEWLINE]Debe construirse en un terreno llano adyacente a un distrito de Campamento con un Cuartel.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_ORSZAGHAZ_DESCRIPTION" Language="es_ES">
 		    <Text>+25% [ICON_InfluencePerTurn] Puntos de Influencia por turno.[NEWLINE]+3 [ICON_FAVOR] Favor Diplomático por cada Ciudad-Estado de la que seas Soberano.[NEWLINE]+2 [ICON_ENVOY] Enviados.[NEWLINE][NEWLINE]Debe construirse en un Río.</Text>
@@ -2233,6 +2269,9 @@
 		</Replace>
 		<Replace Tag="LOC_BUILDING_TAJ_MAHAL_DESCRIPTION" Language="es_ES">
 			<Text>+1 [ICON_GLORY_GOLDEN_AGE] Puntuación de la era del Momento histórico obtenido después de completar esta maravilla si ese Momento suele valer 2 o más [ICON_GLORY_GOLDEN_AGE] Puntuación de la era. Todas tus ciudades ganan +10 % [ICON_GOLD] de Oro cuando estás en [ICON_GLORY_GOLDEN_AGE] edad Dorada o [ICON_GLORY_SUPER_GOLDEN_AGE] Heroica.[NEWLINE][NEWLINE]Debe construirse junto a un Río.</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_TEMPLE_ARTEMIS_DESCRIPTION" Language="es_ES">
+			<Text>Maravilla de la Antigüedad.[NEWLINE][NEWLINE]Cada mejora de Campamento, Pastizal y Plantación que se encuentre a 3 casillas o menos de esta maravilla concede +1 a Servicios [ICON_AMENITIES].[NEWLINE][NEWLINE]Debe colocarse adyacente a una mejora de Campamento.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_CHICHEN_ITZA_DESCRIPTION" Language="es_ES">
 			<Text>+1 [ICON_Culture] Cultura y +1 [ICON_Production] Producción en todas las casillas de Selva tropical de tu imperio.[NEWLINE][NEWLINE]Debe construirse en Selva tropical.</Text>
@@ -2447,22 +2486,22 @@
 		<!-- == RELIGIOUS == -->
 		<!-- = Armagh = -->
 		<Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS" Language="es_ES">
-			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+3 [ICON_Faith] Fe. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
+			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Fe. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_ARMAGH_DESCRIPTION" Language="es_ES">
-			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+3 [ICON_Faith] Fe. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
+			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Fe. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_DESCRIPTION" Language="es_ES">
-			<Text>Desbloquea la habilidad Constructor para construir un Monasterio.[NEWLINE][NEWLINE]+3 [ICON_Faith] Fe. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
+			<Text>Desbloquea la habilidad Constructor para construir un Monasterio.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Fe. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno. Otorga Turismo [ICON_TOURISM] igual a la Fe [ICON_FAITH] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR].[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
 		</Replace>
 		<Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="es_ES">
-			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+3 [ICON_Faith] Fe y +1 [ICON_HOUSING] Alojamiento. +15 HP de curación para la unidad religiosa aliada en esta casilla que no ha atacado este turno.[NEWLINE][NEWLINE] +1 a Alimentos [ICON_FOOD] y +1 Fe[ICON_Faith] cada 2 distritos adyacentes, +1 Fe [ICON_FAITH] adicional por cada distrito adyacente al desbloquear Iglesia Reformista. [ICON_HOUSING] Alojamiento adicional con el principio Colonialismo.Otorga Turismo [ICON_TOURISM] igual a la Fe [ICON_FAITH] tras investigar Vuelo.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
+			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+1 a Alimentos [ICON_FOOD], +2 a Fe [ICON_FAITH] y +1 a Alojamiento [ICON_HOUSING]. +1 a Fe [ICON_FAITH] por cada 2 distritos [ICON_DISTRICT] adyacentes, +1 por cada distrito [ICON_DISTRICT] adyacente con [COLOR:212,115,212,255]Iglesia reformista[ENDCOLOR]. +1 a Alojamiento [ICON_HOUSING] adicional con [COLOR:212,115,212,255]Colonialismo[ENDCOLOR]. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno. Otorga Turismo [ICON_TOURISM] igual a la Fe [ICON_FAITH] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR]. No se puede construir junto a otro Monasterio.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+3 [ICON_Faith] Fe y +1 [ICON_HOUSING] Alojamiento. +15 HP de curación para la unidad religiosa aliada en esta casilla que no ha atacado este turno.[NEWLINE][NEWLINE]+1 [ICON_Faith] Fe de cada 2 distritos adyacentes. [ICON_HOUSING] Alojamiento adicional con el cívico Colonialismo.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
+			<Text>Tus Constructores ahora pueden hacer la mejora Monasterio.[NEWLINE][NEWLINE]+1 a Alimentos [ICON_FOOD], +2 a Fe [ICON_FAITH] y +1 a Alojamiento [ICON_HOUSING]. +1 a Fe [ICON_FAITH] por cada 2 distritos [ICON_DISTRICT] adyacentes, +1 por cada distrito [ICON_DISTRICT] adyacente con [COLOR:212,115,212,255]Iglesia reformista[ENDCOLOR]. +1 a Alojamiento [ICON_HOUSING] adicional con [COLOR:212,115,212,255]Colonialismo[ENDCOLOR]. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno. Otorga Turismo [ICON_TOURISM] igual a la Fe [ICON_FAITH] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR]. No se puede construir junto a otro Monasterio.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="es_ES">
-			<Text>Desbloquea la habilidad del Constructor para construir un Monasterio.[NEWLINE][NEWLINE]+3 [ICON_Faith] Fe y +1 [ICON_HOUSING] Alojamiento. +15 HP de curación para la unidad religiosa aliada en esta casilla que no ha atacado este turno.[NEWLINE][NEWLINE]+1 [ICON_Faith] Fe de cada 2 distritos adyacentes. [ICON_HOUSING] Alojamiento adicional con el cívico Colonialismo.[NEWLINE][NEWLINE]No se puede construir junto a otro Monasterio.</Text>
+			<Text>Desbloquea la habilidad del Constructor para construir un Monasterio.[NEWLINE][NEWLINE]+1 a Alimentos [ICON_FOOD], +2 a Fe [ICON_FAITH] y +1 a Alojamiento [ICON_HOUSING]. +1 a Fe [ICON_FAITH] por cada 2 distritos [ICON_DISTRICT] adyacentes, +1 por cada distrito [ICON_DISTRICT] adyacente con [COLOR:212,115,212,255]Iglesia reformista[ENDCOLOR]. +1 a Alojamiento [ICON_HOUSING] adicional con [COLOR:212,115,212,255]Colonialismo[ENDCOLOR]. +15 HP de curación para la unidad religiosa aliada en esta casilla que no haya atacado este turno. Otorga Turismo [ICON_TOURISM] igual a la Fe [ICON_FAITH] tras investigar [COLOR_FLOAT_SCIENCE]Vuelo[ENDCOLOR]. No se puede construir junto a otro Monasterio.</Text>
 		</Replace>
 		<!-- = Chinguetti = -->
 		<Replace Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS" Language="es_ES">
@@ -2592,10 +2631,10 @@
 			<Text>Desbloquea las Defensas Urbanas, otorgando a todas tus ciudades una Fuerza de Fortificación automática de 300 y la capacidad de realizar un ataque a distancia. Todas las mejoras anteriores del muro se vuelven obsoletas y las unidades de apoyo de asedio ya no son efectivas.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_DESCRIPTION" Language="es_ES">
-			<Text>Proyecto de la Carrera espacial que lanza un gran cohete para que un humano aterrice en la luna. Otorga una bonificación única a Cultura [ICON_Culture] equivalente a 5 veces tu Ciencia [ICON_Science] por turno y marca el segundo paso hacia la victoria científica.</Text>
+			<Text>Proyecto de la Carrera espacial que lanza un gran cohete para que un humano aterrice en la luna. Otorga 400 de Favor diplomático [ICON_FAVOR] y 5 Enviados [ICON_ENVOY], y marca el segundo paso hacia la victoria científica.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_POPUP" Language="es_ES">
-			<Text>¡Has enviado a una persona a la luna con éxito! Otorga una bonificación única a Cultura [ICON_Culture] equivalente a 5 veces tu Ciencia [ICON_Science] por turno y marca el segundo paso hacia la victoria científica.</Text>
+			<Text>¡Has enviado a una persona a la luna con éxito! Otorga 400 de Favor diplomático [ICON_FAVOR] y 5 Enviados [ICON_ENVOY], y marca el segundo paso hacia la victoria científica.</Text>
 		</Replace>
 		<Replace Tag="LOC_TECH_STEAM_POWER_DESCRIPTION" Language="es_ES">
 			<Text>+2 Movimiento [ICON_Movement] a unidades embarcadas. +50% Turismo [ICON_Tourism] por Grandes Obras de Arte.</Text>
@@ -2634,6 +2673,9 @@
 		</Replace>
 		<Replace Tag="LOC_CIVIC_OPERA_BALLET_DESCRIPTION" Language="es_ES">
 			<Text>Otorga 2 Enviados [ICON_Envoy]. Grandes Obras de la Literatura reciben +2 Turismo [ICON_Tourism] adicional.</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVIC_POLITICAL_PHILOSOPHY_DESCRIPTION" Language="es_ES">
+			<Text>Todas las unidades cuerpo a cuerpo terrestres, anticaballería y cuerpo a cuerpo navales, los Monjes guerreros y los Nihang obtienen +4 a la Fuerza de combate [ICON_STRENGTH].</Text>
 		</Replace>
 		<Replace Tag="LOC_BOOST_TRIGGER_NATIONALISM" Language="es_ES">
 			<Text>Posee una unidad terrestre de combate con 3 promociones.</Text>
@@ -2717,7 +2759,7 @@
 		</Replace>
 		<!-- = Discipline = -->
 		<Replace Tag="LOC_POLICY_DISCIPLINE_DESCRIPTION" Language="es_ES">
-			<Text>+10 a la Fuerza de combate [ICON_Strength] al luchar contra Bárbaros.</Text>
+			<Text>+1 a Visión para las unidades de reconocimiento (a partir del turno siguiente a colocar esta carta).[NEWLINE]+10 a la Fuerza de combate [ICON_STRENGTH] contra los Bárbaros [ICON_BARBARIAN].</Text>
 		</Replace>
 		<!-- = Drill Manuals = -->
 		<Replace Tag="LOC_POLICY_DRILL_MANUALS_DESCRIPTION" Language="es_ES">
@@ -3014,7 +3056,7 @@
 		
 		<!-- == Generals == -->
 		<Replace Tag="LOC_GREATPERSON_BOUDICA_ACTIVE" Language="es_ES">
-			<Text>Crea un Ingeniero Militar en tu Capital [ICON_Capital].</Text>
+			<Text>Crea un Ingeniero militar (2 cargas de construcción [ICON_CHARGES]) en tu Capital [ICON_CAPITAL].</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_AETHELFLAED_ACTIVE" Language="es_ES">
 			<Text>Crea instantáneamente una unidad Catapulta con un nivel de promoción.</Text>
@@ -3138,6 +3180,9 @@
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_SUPPORT_NAVAL_MELEE_DESC" Language="es_ES">
 			<Text>+2 Apoyo Bonus por cada unidad naval adyacente.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="es_ES">
+			<Text>+1 a Movimiento [ICON_MOVEMENT] para las unidades cuerpo a cuerpo, anticaballería y a distancia de la Época del Renacimiento o anteriores que comiencen su turno en un radio de una casilla.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_MEDIC_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_NAME" Language="es_ES">
 			<Text>Medico de Campo de Batalla</Text>
@@ -3542,5 +3587,107 @@
 		<Row Tag="LOC_BBG_FRONT_BBCC_SETTING_YIELD_2_DESC" Language="es_ES">
 			<Text>+3 [ICON_FOOD] +1 [ICON_PRODUCTION] garantizados para el Centro de la Ciudad plano.[NEWLINE]+2 [ICON_FOOD] +2 [ICON_PRODUCTION] garantizados para el Centro de la Ciudad con colinas.[NEWLINE]Los Centros de las ciudades obtienen el máximo entre el rendimiento garantizado y el rendimiento de casillas después de la eliminación de recursos extraíbles.</Text>
 		</Row>
+		<Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE_DESCRIPTION" Language="es_ES">
+			<Text>+1 al Movimiento [ICON_MOVEMENT] para las unidades militares terrestres que no sean de caballería a 6 casillas o menos de un Hlaiw.[NEWLINE]+1 al Movimiento [ICON_MOVEMENT] para los Colonos a 6 casillas o menos de un Templo.</Text>
+		</Replace>
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME" Language="es_ES">
+			<Text>Subotai</Text>
+		</Replace>
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN_NAME" Language="es_ES">
+			<Text>Albrecht von Wallenstein</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE" Language="es_ES">
+			<Text>Este Campamento y sus edificios generan +100% de puntos de Gran general [ICON_GREATGENERAL].</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE" Language="es_ES">
+			<Text>Construye instantáneamente un Cuartel (si la ciudad no tiene Establo) y un Arsenal en este distrito. Los Arsenales proporcionan +2 a la Producción [ICON_PRODUCTION].</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_NAME" Language="es_ES">
+			<Text>Filosofía política</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="es_ES">
+			<Text>+4 a la Fuerza de combate [ICON_STRENGTH] tras desbloquear [COLOR:212,115,212,255]Filosofía política[ENDCOLOR].</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_EARTH_SATELLITE_DESCRIPTION" Language="es_ES">
+			<Text>Proyecto de la Carrera espacial que pone un pequeño satélite en órbita. Revela la geografía de todas las partes inexploradas del mundo, otorga una bonificación única a Cultura [ICON_CULTURE] equivalente a 5 veces tu Ciencia [ICON_SCIENCE] por turno y marca el primer paso hacia la victoria científica.</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_MARS_BASE_DESCRIPTION" Language="es_ES">
+			<Text>Proyecto de la Carrera espacial que establece una pequeña base humana en la superficie de Marte. Otorga +1 nivel de Visibilidad diplomática con todas las civilizaciones y marca el tercer paso hacia la victoria científica.</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION" Language="es_ES">
+			<Text>Proyecto de la Carrera espacial que viaja por el espacio profundo a 1 año luz por turno para llevar a la humanidad a otro sistema estelar. Otorga 3000 de Oro [ICON_GOLD] al completarse. Consigue la victoria científica al llegar a su destino. Se puede acelerar con otros proyectos.</Text>
+		</Replace>
+		<Replace Tag="LOC_VIZSOURCE_BBG_MARS_BASE" Language="es_ES">
+			<Text>Proyecto de expedición a Marte</Text>
+		</Replace>
+		<Replace Tag="LOC_VIZSOURCE_ACTION_BBG_MARS_BASE" Language="es_ES">
+			<Text>Completa el proyecto de expedición a Marte.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_NAME" Language="es_ES">
+			<Text>Entrenamiento básico</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_DESCRIPTION" Language="es_ES">
+			<Text>El mantenimiento de las unidades se reduce en 1 de Oro [ICON_GOLD] por turno, por unidad.[NEWLINE]+100% de experiencia para las unidades de reconocimiento.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_NAME" Language="es_ES">
+			<Text>Disciplina</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_DESC" Language="es_ES">
+			<Text>Disciplina: +1 a Visión.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME" Language="es_ES">
+			<Text>Boadicea</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="es_ES">
+			<Text>-1 carga de construcción (otorgada por Boadicea).</Text>
+		</Replace>
+		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="es_ES">
+			<Text>Puede moverse después de atacar. Ignora la Zona de control.</Text>
+		</Replace>
+		<Replace Tag="LOC_PROMOTION_TORTOISE_DESCRIPTION" Language="es_ES">
+			<Text>+7 a la Fuerza de combate [ICON_STRENGTH] al defenderse contra ataques a distancia.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SIEGE_RANGED_DEFENSE_NAME" Language="es_ES">
+			<Text>Defensa de asedio</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="es_ES">
+			<Text>Unidad de apoyo de la Época Medieval. Al estar adyacente a una ciudad, las unidades cuerpo a cuerpo y anticaballería atacantes infligen todo su daño a las Murallas de la ciudad. No afecta a las ciudades con Murallas del Renacimiento. No es efectiva contra Defensas urbanas. +1 a Movimiento [ICON_MOVEMENT] para las unidades cuerpo a cuerpo, anticaballería y a distancia de la Época del Renacimiento o anteriores que comiencen su turno en un radio de una casilla.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_NAME" Language="es_ES">
+			<Text>Logística de asedio</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_DESCRIPTION" Language="es_ES">
+			<Text>+50% a la Producción [ICON_PRODUCTION] de unidades de apoyo de la Época Clásica y anteriores (Ariete e Ingeniero militar).</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_NAME" Language="es_ES">
+			<Text>Logística militar</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_DESCRIPTION" Language="es_ES">
+			<Text>+50% a la Producción [ICON_PRODUCTION] de unidades de apoyo de la Era Industrial y anteriores (Ariete, Ingeniero militar, Torre de asedio y Médico).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GENGHIS_KHAN_CAVALRY_BONUS_ERA_PREVIEW" Language="es_ES">
+			<Text>+{1_Amount} Horda mongola (era)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION" Language="es_ES">
+			<Text>+1 a la Fuerza de combate [ICON_STRENGTH] (+2 a partir de la Época Medieval, +3 a partir de la Era Industrial).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_BARBAROSSA_HANSA_HOLY_SITE_PROD_DESC" Language="es_ES">
+			<Text>+{1_num} a la Producción [ICON_PRODUCTION] por los Lugares sagrados adyacentes.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_NAME" Language="es_ES">
+			<Text>Caballero teutón</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION" Language="es_ES">
+			<Text>Unidad cuerpo a cuerpo exclusiva de Federico Barbarroja de la Época Medieval que sustituye al Hombre de armas. Más fuerte que el Hombre de armas.[NEWLINE]+2 a la Fuerza de combate [ICON_STRENGTH] en el territorio de una ciudad enemiga que siga tu Religión [ICON_RELIGION].</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME" Language="es_ES">
+			<Text>Celo del cruzado</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC" Language="es_ES">
+			<Text>+2 a la Fuerza de combate [ICON_STRENGTH] en el territorio de una ciudad enemiga que siga tu Religión [ICON_RELIGION].</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="es_ES">
+			<Text>Celo del cruzado: +{1_Amount}</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

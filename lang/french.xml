@@ -631,7 +631,7 @@
 			<Text>Confédération gauloise</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_CULTURE] Culture +1 pour les mines au [COLOR_FLOAT_SCIENCE]Travail du Bronze[ENDCOLOR].[NEWLINE][NEWLINE]Recruter un [ICON_GREATENGINEER] Ingénieur illustre octroie 1 [ICON_ENVOY] émissaire.[NEWLINE][ICON_INFLUENCEPERTURN] Influence par tour +1 par atelier.[NEWLINE][ICON_STRENGTH] Puissance de combat +1 par type de Cité-état vassale.</Text>
+			<Text>[ICON_CULTURE] Culture +1 pour les mines au [COLOR_FLOAT_SCIENCE]Travail du Bronze[ENDCOLOR].[NEWLINE][NEWLINE]Recruter un [ICON_GREATENGINEER] Ingénieur illustre octroie 1 [ICON_ENVOY] émissaire.[NEWLINE][ICON_INFLUENCEPERTURN] Influence par tour +1 par atelier.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION_DLC" Language="fr_FR">
 			<Text>[ICON_CULTURE] Culture +1 pour les mines au [COLOR_FLOAT_SCIENCE]Travail du Bronze[ENDCOLOR].[NEWLINE][NEWLINE][ICON_INFLUENCEPERTURN] Influence +1 par atelier.[NEWLINE]Recruter un [ICON_GREATENGINEER] Ingénieur illustre octroie 1 [ICON_ENVOY] émissaire.</Text>
@@ -750,7 +750,7 @@
 			<Text>Quartier exclusif à la Grèce, remplaçant la Place du théâtre.[NEWLINE][NEWLINE][ICON_CULTURE] Culture +2 pour chaque Complexe de loisirs, Parc aquatique et merveille mondiale adjacent.[NEWLINE][ICON_CULTURE] Culture +2 pour chaque Centre-ville adjacent.[NEWLINE][ICON_CULTURE] Culture +1 pour chaque [ICON_DISTRICT] quartier adjacent, au lieu du +0.5 habituel.[NEWLINE][NEWLINE]Ne peut être construit que sur une case de collines.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY" Language="fr_FR">
-			<Text>Proximité : Bonus de [ICON_CULTURE] Culture standard pour chaque [ICON_DISTRICT] quartier adjacent et bonus de [ICON_CULTURE] Culture majeur pour chaque Centre-ville et merveille adjacents. Ne peut être construite que sur une colline.</Text>
+			<Text>Proximité : Bonus de [ICON_CULTURE] Culture standard pour chaque [ICON_DISTRICT] quartier adjacent et bonus de [ICON_CULTURE] Culture majeur pour chaque Centre-ville, merveille, Complexe de loisirs et Parc aquatique adjacents. Ne peut être construite que sur une colline.</Text>
 		</Replace>
 
 		<!-- == GOTHS - GOTHS == --> <!-- BBG expanded -->
@@ -769,7 +769,7 @@
 			<Text>Gothorum Romanorumque</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_MOVEMENT] PM +1 pour les unités militaire terrestres hors cavalerie dans un rayon de 6 cases d'un Hlaiw.[NEWLINE][ICON_MOVEMENT] PM +1 pour les Colons dans un rayon de 6 cases d'un Temple.</Text>
+			<Text>[ICON_MOVEMENT] PM +1 pour les unités militaires terrestres hors cavalerie dans un rayon de 6 cases d'un Hlaiw.[NEWLINE][ICON_MOVEMENT] PM +1 pour les Colons dans un rayon de 6 cases d'un Temple.</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_UNIT_MER_MILITOND_NAME" Language="fr_FR">
@@ -957,7 +957,7 @@
 		</Replace>
 		<!-- = Leader - Dirigeant = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MONASTERIES_KING_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +1 et [ICON_HOUSING] Habitations +2 pour les Lieux saints adjacents à une rivière.</Text>
+			<Text>[ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +1 et [ICON_HOUSING] Habitations +2 pour les Lieux saints adjacents à une rivière.[NEWLINE][NEWLINE]Les Lieux saints déclenchent une bombe culturelle.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_HOLY_SITE_RIVER_FOOD_ADJACENCY" Language="fr_FR">
 			<Text>Rivières adjacentes : [ICON_FOOD] Nourriture +1.</Text>
@@ -1045,7 +1045,7 @@
 		<!-- == KUBLAI - KUBILAI == -->
 		<!-- = Leader - Dirigeant = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="fr_FR">
-			<Text>Tous les [ICON_GOVERNMENT] gouvernements ont un emplacement de doctrine [COLOR:235,184,35,255]Économique[ENDCOLOR] supplémentaire.[NEWLINE][NEWLINE][ICON_SCIENCE] Science +1 et [ICON_CULTURE] Culture +1 pour les [ICON_TRADEROUTE] routes commerciales internationales (+1 supplémentaire toutes les 25 cases franchies).[NEWLINE]Déclenche un [ICON_TECHBOOSTED] Eurêka et une [ICON_CIVICBOOSTED] Inspiration aléatoires lors de l'ouverture du premier [ICON_TRADINGPOST] comptoir commercial dans une ville d'une autre civilisation.[NEWLINE][NEWLINE]Chine uniquement : Eurêka et Inspiration aléatoires après le recrutement d'un [ICON_GreatMerchant] Grand Marchand ou d'un [ICON_GreatAdmiral] Grand Amiral. [ICON_CULTURE] Culture +1 pour les cases de Grande Muraille adjacentes à une autre case de Grande Muraille.</Text>
+			<Text>Tous les [ICON_GOVERNMENT] gouvernements ont un emplacement de doctrine [COLOR:235,184,35,255]Économique[ENDCOLOR] supplémentaire.[NEWLINE][NEWLINE][ICON_SCIENCE] Science +1 et [ICON_CULTURE] Culture +1 pour les [ICON_TRADEROUTE] routes commerciales internationales (+1 supplémentaire toutes les 25 cases franchies).[NEWLINE]Déclenche un [ICON_TECHBOOSTED] Eurêka et une [ICON_CIVICBOOSTED] Inspiration aléatoires lors de l'ouverture du premier [ICON_TRADINGPOST] comptoir commercial dans une ville d'une autre civilisation.[NEWLINE][NEWLINE]Chine uniquement : Eurêka et Inspiration aléatoires après le recrutement d'un [ICON_GreatMerchant] Grand Marchand ou d'un [ICON_GreatAdmiral] Grand Amiral.[NEWLINE][NEWLINE][ICON_CULTURE] Culture +1 pour les cases de Grande Muraille adjacentes à une autre case de Grande Muraille.</Text>
 		</Replace>
 
 		<!-- == MACEDON - MACÉDOINE == -->
@@ -1218,7 +1218,7 @@
 		</Replace>
 		<!-- = Unique district - Quartier unique = -->
 		<Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION" Language="fr_FR">
-			<Text>Quartier exclusif aux Mayas, remplaçant le Campus.[NEWLINE][NEWLINE][ICON_SCIENCE] Science +1 pour chaque case de plantation adjacente.[NEWLINE][ICON_SCIENCE] Science +1 pour chaque case de montagne adjacente.[NEWLINE][ICON_SCIENCE] Science +1 toutes les deux cases de ferme adjacentes.[NEWLINE][ICON_SCIENCE] Science +2 pour chaque case de fissure géothermique adjacente.[NEWLINE][ICON_HOUSING] Habitations +1.[NEWLINE][NEWLINE]Peut être construit sur une forêt tropicale sans la supprimer.</Text>
+			<Text>Quartier exclusif aux Mayas, remplaçant le Campus.[NEWLINE][NEWLINE][ICON_SCIENCE] Science +1 pour chaque case de plantation adjacente.[NEWLINE][ICON_SCIENCE] Science +1 pour chaque case de montagne adjacente.[NEWLINE][ICON_SCIENCE] Science +1 toutes les deux cases de ferme ou de [ICON_DISTRICT] quartier adjacentes.[NEWLINE][ICON_SCIENCE] Science +2 pour chaque case de fissure géothermique adjacente.[NEWLINE][ICON_HOUSING] Habitations +1.[NEWLINE][NEWLINE]Peut être construit sur une forêt tropicale sans la supprimer.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION_ADJACENCY" Language="fr_FR">
 			<Text>Proximité : Bonus majeur de [ICON_SCIENCE] Science pour chaque plantation adjacente. Bonus mineur de [ICON_SCIENCE] Science pour chaque ferme.</Text>
@@ -1307,7 +1307,7 @@
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="fr_FR">
-			<Text>Aménagement exclusif à la Nubie, débloqué à l'[COLOR:212,115,212,255]Artisanat[ENDCOLOR].[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +2 et [ICON_FAITH] Foi +2.[NEWLINE][NEWLINE]Les [ICON_DISTRICT] quartiers adjacents octroient des rendements supplémentaires selon les quartiers adjacents:[NEWLINE] • [ICON_FOOD] Nourriture +1 si adjacente à un Centre-ville.[NEWLINE] • [ICON_PRODUCTION] Production +1 par Zone industrielle, Campement et Aérodrome.[NEWLINE] • [ICON_GOLD] Or +1 par Plateforme commerciale et Port.[NEWLINE] • [ICON_GOLD] Or +2 et [ICON_CULTURE] Culture +1 par Place de la gouvernance et Quartier diplomatique.[NEWLINE] • [ICON_SCIENCE] Science +1 par Campus.[NEWLINE] • [ICON_CULTURE] Culture +1 par Place du théâtre.[NEWLINE] • [ICON_FAITH] Foi +1 par Lieu saint.[NEWLINE][NEWLINE]Bonus de proximité +1 pour les [ICON_DISTRICT] quartiers adjacents.[NEWLINE][NEWLINE]Doit être construit sur une case plate ou de colline. Un par ville. Deux pyramides nubiennes ne peuvent pas être adjacentes.</Text>
+			<Text>Aménagement exclusif à la Nubie, débloqué à l'[COLOR:212,115,212,255]Artisanat[ENDCOLOR].[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +2 et [ICON_FAITH] Foi +2.[NEWLINE][NEWLINE]Rendements supplémentaires selon les [ICON_DISTRICT] quartiers adjacents :[NEWLINE] • [ICON_FOOD] Nourriture +1 si adjacente à un Centre-ville.[NEWLINE] • [ICON_PRODUCTION] Production +1 par Zone industrielle, Campement et Aérodrome.[NEWLINE] • [ICON_GOLD] Or +1 par Plateforme commerciale et Port.[NEWLINE] • [ICON_GOLD] Or +2 et [ICON_CULTURE] Culture +1 par Place de la gouvernance et Quartier diplomatique.[NEWLINE] • [ICON_SCIENCE] Science +1 par Campus.[NEWLINE] • [ICON_CULTURE] Culture +1 par Place du théâtre.[NEWLINE] • [ICON_FAITH] Foi +1 par Lieu saint.[NEWLINE][NEWLINE]Bonus de proximité +1 pour les [ICON_DISTRICT] quartiers adjacents.[NEWLINE][NEWLINE]Doit être construit sur une case plate ou de colline. Un par ville. Deux pyramides nubiennes ne peuvent pas être adjacentes.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PYRAMID_DISTRICT_PRODUCTION_DESC" Language="fr_FR">
 			<Text>Cases de pyramide nubienne adjacentes : [ICON_PRODUCTION] Production +{1_num}.</Text>
@@ -2205,10 +2205,10 @@
 			<Text>[ICON_MOVEMENT] PM +1 pour les unités des ère antique et classique de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de soutien de l'ère médiévale. Adjacente à une ville, les unités de combat rapproché et anti-cavalerie qui attaquent infligent l'intégralité de leurs dégâts aux remparts de la ville. Sans effet contre les remparts de la Renaissance et les défenses urbaines.</Text>
+			<Text>Unité de soutien de l'ère médiévale. Adjacente à une ville, les unités de combat rapproché et anti-cavalerie qui attaquent infligent l'intégralité de leurs dégâts aux remparts de la ville. Sans effet contre les remparts de la Renaissance et les défenses urbaines. [ICON_MOVEMENT] PM +1 pour les unités des ères de la Renaissance ou antérieures de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="fr_FR">
-			<Text>[ICON_MOVEMENT] PM +1 pour les unités des ères médiévale ou antérieures de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
+			<Text>[ICON_MOVEMENT] PM +1 pour les unités des ères de la Renaissance ou antérieures de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_MEDIC_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de soutien de l'ère industrielle. Augmente le soin des unités adjacentes par 20. [ICON_MOVEMENT] PM +1 pour les unités de combat rapproché, anti-cavalerie et combat à distance qui commencent leur tour adjacentes au médecin.</Text>
@@ -2738,7 +2738,7 @@
 			<Text>[ICON_STRENGTH] Puissance de combat -4 jusqu'à la [COLOR:212,115,212,255]Philosophie Politique[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_CIVIC_POLITICAL_PHILOSOPHY_DESCRIPTION" Language="fr_FR">
-			<Text>Les unités de combat rapproché terrestres et navales, d'anti-cavalerie, les Moines guerriers et les Nihangs gagnent +4 [ICON_STRENGTH] Puissance de combat.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +4 pour les unités de combat rapproché terrestres et navales, d'anti-cavalerie, les Moines guerriers et les Nihangs.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_OLIGARCHY_UNIT_BASE_STRENGTH_REDUCER_ABILITY_NAME" Language="fr_FR">
 			<Text>Manque de philosophie</Text>
@@ -4790,13 +4790,13 @@
 		<!-- == RELIGIOUS - RELIGIEUSES == -->
 		<!-- = Armagh = -->
 		<Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="fr_FR">
-			<Text>Débloque la compétence de Bâtisseur permettant de construire un monastère.[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +2 et [ICON_HOUSING] Habitations +1. [ICON_FAITH] Foi +1 par [ICON_DISTRICT] quartier adjacent à l'[COLOR:212,115,212,255]Église Réformée[ENDCOLOR]. [ICON_HOUSING] Habitations +1 à [COLOR:212,115,212,255]Colonialisme[ENDCOLOR]. Régénération +15 pour les unités qui n'ont pas attaqué ce tour. Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_FAITH] Foi après la découverte de l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR]. Ne peut pas être construit à côté d'un autre monastère.</Text>
+			<Text>Débloque la compétence de Bâtisseur permettant de construire un monastère.[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +2 et [ICON_HOUSING] Habitations +1. [ICON_FAITH] Foi +1 pour deux [ICON_DISTRICT] quartiers adjacents, +1 par [ICON_DISTRICT] quartier adjacent à l'[COLOR:212,115,212,255]Église Réformée[ENDCOLOR]. [ICON_HOUSING] Habitations +1 à [COLOR:212,115,212,255]Colonialisme[ENDCOLOR]. Régénération +15 pour les unités qui n'ont pas attaqué ce tour. Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_FAITH] Foi après la découverte de l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR]. Ne peut pas être construit à côté d'un autre monastère.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>Débloque la compétence de Bâtisseur permettant de construire un monastère.[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +2 et [ICON_HOUSING] Habitations +1. [ICON_FAITH] Foi +1 par [ICON_DISTRICT] quartier adjacent à l'[COLOR:212,115,212,255]Église Réformée[ENDCOLOR]. [ICON_HOUSING] Habitations +1 à [COLOR:212,115,212,255]Colonialisme[ENDCOLOR]. Régénération +15 pour les unités qui n'ont pas attaqué ce tour. Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_FAITH] Foi après la découverte de l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR]. Ne peut pas être construit à côté d'un autre monastère.</Text>
+			<Text>Débloque la compétence de Bâtisseur permettant de construire un monastère.[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +2 et [ICON_HOUSING] Habitations +1. [ICON_FAITH] Foi +1 pour deux [ICON_DISTRICT] quartiers adjacents, +1 par [ICON_DISTRICT] quartier adjacent à l'[COLOR:212,115,212,255]Église Réformée[ENDCOLOR]. [ICON_HOUSING] Habitations +1 à [COLOR:212,115,212,255]Colonialisme[ENDCOLOR]. Régénération +15 pour les unités qui n'ont pas attaqué ce tour. Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_FAITH] Foi après la découverte de l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR]. Ne peut pas être construit à côté d'un autre monastère.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>Débloque la compétence de Bâtisseur permettant de construire un monastère.[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +2 et [ICON_HOUSING] Habitations +1. [ICON_FAITH] Foi +1 par [ICON_DISTRICT] quartier adjacent à l'[COLOR:212,115,212,255]Église Réformée[ENDCOLOR]. [ICON_HOUSING] Habitations +1 à [COLOR:212,115,212,255]Colonialisme[ENDCOLOR]. Régénération +15 pour les unités qui n'ont pas attaqué ce tour. Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_FAITH] Foi après la découverte de l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR]. Ne peut pas être construit à côté d'un autre monastère.</Text>
+			<Text>Débloque la compétence de Bâtisseur permettant de construire un monastère.[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +2 et [ICON_HOUSING] Habitations +1. [ICON_FAITH] Foi +1 pour deux [ICON_DISTRICT] quartiers adjacents, +1 par [ICON_DISTRICT] quartier adjacent à l'[COLOR:212,115,212,255]Église Réformée[ENDCOLOR]. [ICON_HOUSING] Habitations +1 à [COLOR:212,115,212,255]Colonialisme[ENDCOLOR]. Régénération +15 pour les unités qui n'ont pas attaqué ce tour. Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_FAITH] Foi après la découverte de l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR]. Ne peut pas être construit à côté d'un autre monastère.</Text>
 		</Replace>
 		<!-- = Chinguetti = -->
 		<Replace Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS" Language="fr_FR">
@@ -6181,7 +6181,7 @@
       		<Text>[ICON_STRENGTH] Puissance de combat +5 et [ICON_MOVEMENT] PM +1 pour les unités terrestres des ères moderne, atomique et de l'information dans un rayon de 2 cases.</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_BOUDICA_ACTIVE" Language="fr_FR">
-      		<Text>Crée un ingénieur militaire (2 charges) dans votre [ICON_CAPITAL] Capitale.</Text>
+      		<Text>Crée un ingénieur militaire (2 [ICON_CHARGES] charges) dans votre [ICON_CAPITAL] Capitale.</Text>
     	</Replace>
 		<Replace Tag="LOC_GREATPERSON_AETHELFLAED_ACTIVE" Language="fr_FR">
       		<Text>Crée un Trébuchet dans votre [ICON_CAPITAL] Capitale.</Text>
@@ -10767,13 +10767,13 @@
 			<Text>Albrecht von Wallenstein</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE" Language="fr_FR">
-			<Text>Ce campement et ses bâtiments génèrent +100 % de points de [ICON_GreatGeneral] Grand Général.</Text>
+			<Text>Ce campement et ses bâtiments génèrent +100 % de points de [ICON_GREATGENERAL] Général illustre.</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE" Language="fr_FR">
-			<Text>Construit instantanément une Caserne (si la ville n'a pas d'Écurie) et une Armurerie dans ce quartier. Les Armureries rapportent +2 [ICON_Production] production.</Text>
+			<Text>Construit instantanément une Caserne (si la ville n'a pas d'Écurie) et une Armurerie dans ce quartier. [ICON_PRODUCTION] Production +2 pour les Armureries.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_NAME" Language="fr_FR">
-			<Text>Philosophie</Text>
+			<Text>Philosophie politique</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +4 après la [COLOR:212,115,212,255]Philosophie Politique[ENDCOLOR].</Text>
@@ -10788,22 +10788,22 @@
 			<Text>Projet de la course vers l'espace : voyagez dans l'espace à 1 année-lumière par tour pour répandre l'humanité dans un autre système stellaire. Octroie 3000 [ICON_GOLD] Or une fois achevé. Remporte la victoire scientifique à son arrivée. Peut être accéléré par d'autres projets.</Text>
 		</Replace>
 		<Replace Tag="LOC_VIZSOURCE_BBG_MARS_BASE" Language="fr_FR">
-			<Text>Projet de base martienne</Text>
+			<Text>Projet d'expédition martienne</Text>
 		</Replace>
 		<Replace Tag="LOC_VIZSOURCE_ACTION_BBG_MARS_BASE" Language="fr_FR">
-			<Text>Achevez le projet de base martienne.</Text>
+			<Text>Achevez le projet d'expédition martienne.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_NAME" Language="fr_FR">
 			<Text>Formation de base</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_DESCRIPTION" Language="fr_FR">
-			<Text>Coût d'entretien des unités réduit de 1 [ICON_GOLD] Or par tour et par unité.[NEWLINE]+100% d'expérience pour les unités de reconnaissance.</Text>
+			<Text>[ICON_GOLD] Coût d'entretien -1 pour les unités militaires.[NEWLINE]Expérience +100% pour les unités de reconnaissance.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_NAME" Language="fr_FR">
 			<Text>Discipline</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_DESC" Language="fr_FR">
-			<Text>Vision +1 grâce à la carte Discipline.</Text>
+			<Text>Discipline : Vision +1.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME" Language="fr_FR">
 			<Text>Boudica</Text>
@@ -10818,13 +10818,13 @@
 			<Text>Logistique de siège</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_DESCRIPTION" Language="fr_FR">
-			<Text>+50 % de [ICON_PRODUCTION] production pour les unités de soutien de l'ère classique et antérieures (Bélier et Ingénieur militaire).</Text>
+			<Text>[ICON_PRODUCTION] Production +50% pour les unités de soutien des ères classique et antérieures (Bélier et Ingénieur militaire).</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_NAME" Language="fr_FR">
 			<Text>Logistique militaire</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_DESCRIPTION" Language="fr_FR">
-			<Text>+50 % de [ICON_PRODUCTION] production pour les unités de soutien de l'ère industrielle et antérieures (Bélier, Ingénieur militaire, Tour de siège et Infirmier).</Text>
+			<Text>[ICON_PRODUCTION] Production +50% pour les unités de soutien des ères industrielle et antérieures (Bélier, Ingénieur militaire, Tour de siège et Infirmier).</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_GENGHIS_KHAN_CAVALRY_BONUS_ERA_PREVIEW" Language="fr_FR">
 			<Text>+{1_Amount} Horde mongole (ère)</Text>
@@ -10842,16 +10842,16 @@
 			<Text>Chevalier teutonique</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de combat rapproché de l'ère médiévale exclusive à Frédéric Barberousse, remplaçant l'Homme d'armes. Plus puissante que l'Homme d'armes.[NEWLINE][ICON_STRENGTH] Puissance de combat +2 à proximité d'une ville ennemie suivant votre [ICON_RELIGION] religion.</Text>
+			<Text>Unité de combat rapproché de l'ère médiévale exclusive à Frédéric Barberousse, remplaçant l'Homme d'armes. Plus puissante que l'Homme d'armes.[NEWLINE][ICON_STRENGTH] Puissance de combat +2 dans le territoire d'une ville ennemie suivant votre [ICON_RELIGION] religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME" Language="fr_FR">
 			<Text>Zèle du croisé</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +2 à proximité d'une ville ennemie suivant votre [ICON_RELIGION] religion.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +2 dans le territoire d'une ville ennemie suivant votre [ICON_RELIGION] religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="fr_FR">
-			<Text>+{1_Amount} Zèle du croisé</Text>
+			<Text>Zèle du croisé : +{1_Amount}</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION" Language="fr_FR">
 			<Text>Octroie une croyance supplémentaire à la fondation d'une [ICON_RELIGION] religion.[NEWLINE][ICON_FAITH] Foi +5 pour chaque civilisation rencontrée (y compris l'Inde) ayant fondé une [ICON_RELIGION] religion et n'étant pas en guerre.[NEWLINE][ICON_MOVEMENT] PM +1 pour les Bâtisseurs et les Colons formés dans les villes possédant un Lieu saint.[NEWLINE][NEWLINE]Usure de la guerre +50% pour les civilisations qui combattent Gandhi.[NEWLINE][NEWLINE][ICON_FAITH] Foi +2 dans le Centre-ville pour chaque [ICON_RELIGION] religion présente dans la ville.</Text>

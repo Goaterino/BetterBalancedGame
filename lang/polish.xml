@@ -5,10 +5,10 @@
 			<Text>Ukończenie projektu daje premię +40 do [ICON_CULTURE] kultury i +40 do [ICON_TOURISM] turystyki (przy standardowej prędkości), uzależnioną od liczby dodatkowych kopii zasobów luksusowych posiadanych przez Francję.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_DESCRIPTION" Language="pl_PL">
-			<Text>Projekt wyścigu kosmicznego, który wystrzeliwuje dużą rakietę z załogową misją na księżyc. Daje jednorazową premię do [ICON_CULTURE] kultury równą pięciokrotności [ICON_SCIENCE] nauki generowanej na turę. To drugi krok do zwycięstwa naukowego.</Text>
+			<Text>Projekt wyścigu kosmicznego, który wystrzeliwuje dużą rakietę z załogową misją na księżyc. Daje 400 [ICON_FAVOR] względów dyplomatycznych i 5 [ICON_ENVOY] emisariuszy. To drugi krok do zwycięstwa naukowego.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_POPUP" Language="pl_PL">
-			<Text>Człowiek wylądował na księżycu! Otrzymujesz jednorazową premię do [ICON_CULTURE] kultury równą pięciokrotności [ICON_SCIENCE] nauki generowanej na turę. To drugi krok do zwycięstwa naukowego.</Text>
+			<Text>Człowiek wylądował na księżycu! Otrzymujesz 400 [ICON_FAVOR] względów dyplomatycznych i 5 [ICON_ENVOY] emisariuszy. To drugi krok do zwycięstwa naukowego.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_NGAZARGAMU_DESCRIPTION" Language="pl_PL">
 			<Text>Lądowe jednostki bojowe i wsparcia kosztują o 10% mniej [ICON_GOLD] złota i [ICON_FAITH] wiwry za każdą budowlę w dzielnicy wojskowej w mieście.</Text>
@@ -16,8 +16,14 @@
 		<Replace Tag="LOC_CIVIC_ENVIRONMENTALISM_DESCRIPTION" Language="pl_PL">
 			<Text>+50% do [ICON_Tourism] turystyki w całym imperium.</Text>
 		</Replace>
+		<Replace Tag="LOC_CIVIC_POLITICAL_PHILOSOPHY_DESCRIPTION" Language="pl_PL">
+			<Text>Wszystkie lądowe jednostki walczące w zwarciu, jednostki zwalczania kawalerii, morskie jednostki walczące w zwarciu, mnisi wojownicy i nihangowie otrzymują +4 do [ICON_Strength] siły bojowej.</Text>
+		</Replace>
 		<Replace Tag="LOC_ABILITY_MUTAL_COMBAT_STRENGTH_NEAR_CAPITAL_DESCRIPTION" Language="pl_PL">
 			<Text>+3 do [ICON_Strength] siły bojowej jednostek znajdujących się w promieniu 6 pól od [ICON_Capital] stolicy.</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION" Language="pl_PL">
+			<Text>Dostępna wyłącznie dla Majów dzielnica zastępująca kampus, posiadająca unikalne premie za sąsiedztwo.[NEWLINE][NEWLINE]+1 do [ICON_SCIENCE] nauki za każdą sąsiadującą plantację.[NEWLINE]+1 do [ICON_SCIENCE] nauki za każdą sąsiadującą górę.[NEWLINE]+1 do [ICON_SCIENCE] nauki za każde dwa sąsiadujące pola z farmą lub dzielnicą.[NEWLINE]+2 do [ICON_SCIENCE] nauki za każdą sąsiadującą szczelinę geotermalną.[NEWLINE]+1 [ICON_HOUSING] obszar mieszkalny.[NEWLINE][NEWLINE]Można umieścić w lesie deszczowym bez jego usuwania.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_AMBIORIX_DESCRIPTION" Language="pl_PL">
 			<Text>Jednostki walczące w zwarci i zwalczające kawalerię  zyskują +1 do [ICON_Strength] siły bojowej za każdą sąsiadującą jednostkę bojową.</Text>
@@ -43,6 +49,9 @@
 		<Replace Tag="LOC_TRAIT_LEADER_ROOSEVELT_COROLLARY_ROUGH_RIDER_DESCRIPTION" Language="pl_PL">
 			<Text>Jednostki otrzymują +5 do [ICON_Strength] siły bojowej podczas obrony na ojczystym kontynencie oraz podczas ataku na obcym kontynencie. Emisariusze wysłani do miast-państw, z którymi łączą cię [ICON_TradeRoute] szlaki handlowe, liczą się podwójnie. Po odkryciu technologii nauk militarnych otrzymujesz unikalną jednostkę rough ridera.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_LINCOLN_EXPANSION_DESCRIPTION" Language="pl_PL">
+			<Text>+100% do [ICON_PRODUCTION] produkcji dzielnic przemysłowych i dzielnic z akweduktem. Dzielnice przemysłowe dają +2 [ICON_AMENITIES] udogodnienia i +3 do lojalności na turę. Budowle w dzielnicach przemysłowych dają +2 do [ICON_CULTURE] kultury. Plantacje dają -2 do lojalności na turę.[NEWLINE][NEWLINE]Otrzymujesz darmową jednostkę walczącą w zwarciu po wzniesieniu dzielnicy przemysłowej i jej budowli. Stworzenie oraz utrzymanie tej jednostki nie wymaga zasobów strategicznych.[NEWLINE][NEWLINE]Koszt utrzymania wszystkich jednostek zmniejszony o 1 [ICON_GOLD] złota.</Text>
+		</Replace>
 		<Replace Tag="LOC_UNIT_AMERICAN_ROUGH_RIDER_DESCRIPTION" Language="pl_PL">
 			<Text>Jednostka epoki przemysłowej dostępna wyłącznie dla Ameryki, gdy przywódcą jest Teddy Roosevelt. Zyskują premie do [ICON_CULTURE] kultury za likwidowanie wroga na kontynencie z ich [ICON_CAPITAL] stolicą. +5 do [ICON_STRENGTH] siły bojowej podczas walki na wzgórzach. Niższy koszt utrzymania.</Text>
 		</Replace>
@@ -64,6 +73,9 @@
 		<Replace Tag="LOC_ABILITY_BYZANTIUM_RELIGIOUS_UNITS_DESCRIPTION" Language="pl_PL">
 			<Text>Zapewnia +2 do [ICON_RELIGION] siły religijnej za każde święte miasto nawrócone na twoją religię.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="pl_PL">
+			<Text>Po odkryciu idei [COLOR:212,115,212,255]filozofii politycznej[ENDCOLOR] dzielnice świątynne zapewniają +1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę (+2 po odkryciu idei [COLOR:212,115,212,255]inżynierii cywilnej[ENDCOLOR]). Farmy zapewniają premię +1 do [ICON_FAITH] wiary za sąsiedztwo hipodromom i dzielnicom świątynnym.</Text>
+		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_BYZANTIUM_DESCRIPTION" Language="pl_PL">
 			<Text>Jednostki zyskują +2 do [ICON_Strength] siły bojowej lub [ICON_Religion] siły religijnej za każde święte miasto nawrócone na religię Bizancjum (w tym również święte miasta należące do Bizancjum). Pokonanie jednostki wrogiej cywilizacji lub miasta-państwa powoduje rozprzestrzenienie się religii Bizancjum na pobliskie miasta. +1 punkt [ICON_GreatProphet] wielkiego proroka za miasta z dzielnicą świątynną.</Text>
 		</Replace>
@@ -72,6 +84,9 @@
 		</Replace>
 		<Replace Tag="LOC_OWNER_PARK_COMBAT_BONUS_DESCRIPTION" Language="pl_PL">
 			<Text>+{1_Amount} do siły bojowej w promieniu 4 pól od parku narodowego należącego do tego gracza</Text>
+		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION" Language="pl_PL">
+			<Text>Odblokowuje zdolność budowniczych pozwalającą tworzyć unikalne dla Kanady lodowiska hokejowe po odkryciu idei [COLOR:212,115,212,255]służby dyplomatycznej[ENDCOLOR]. Można zbudować na polu z tundrą, wzgórzach z tundrą, śniegiem i wzgórzach ze śniegiem. Jedno lodowisko na miasto.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury za każde sąsiadujące pole z tundrą, tundrą ze wzgórzami, śniegiem oraz ze wzgórzami ze śniegiem.[NEWLINE]+1 [ICON_AMENITIES] udogodnienie i +2 do atrakcyjności sąsiednich pól.[NEWLINE]+2 do [ICON_FOOD] żywności i [ICON_PRODUCTION] produkcji po odkryciu idei [COLOR:212,115,212,255]sportu zawodowego[ENDCOLOR].[NEWLINE]+4 do [ICON_CULTURE] kultury, jeśli sąsiaduje ze stadionem.[NEWLINE]+2 do [ICON_CULTURE] kultury, jeśli sąsiaduje z dzielnicą rozrywkową, po odkryciu idei [COLOR:212,115,212,255]urbanizacji[ENDCOLOR].[NEWLINE][NEWLINE]Zapewnia [ICON_TOURISM] turystykę z kultury po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_LAST_BEST_WEST_DESCRIPTION" Language="pl_PL">
 			<Text>Miasta założone na tundrze otrzymują +1 [ICON_Food] żywności.[NEWLINE][NEWLINE] Farmy mogą być zakładane na tundrze. Po odblokowaniu inżynierii cywilnej, farmy mogą być zakładane na wzgórach tundry. Ulepszenia w tundrze i na śniegu otrzymują podane bonusy: Kopalnie i Tartaki otrzymują +2 [ICON_PRODUCTION] produkcji, Farmy i obozy otrzymują +2 [ICON_FOOD] żywności. Podwaja wydobycie strategicznych zasobów w tundrze i śniegu. Koszt zakupu pól na tundrze i śniegu zmniejszony o 50%.  </Text>
@@ -101,7 +116,7 @@
 			<Text>Odblokowuje zdolność budowniczych pozwalającą wznosić misje, dostępne tylko dla Hiszpanii.[NEWLINE][NEWLINE]+2 do [ICON_FAITH] wiary. +2 do [ICON_FAITH] wiary, +1 do [ICON_PRODUCTION] produkcji i +1 do [ICON_FOOD] żywności, jeśli znajduje się na innym kontynencie niż twoja [ICON_CAPITAL] stolica. +1 [ICON_HOUSING] obszarów mieszkalnych jeśli znajduje się na domowym kontynencie.[NEWLINE][NEWLINE] +1 do [ICON_SCIENCE] nauki za każdy sąsiadujący kampus i dzielnicę świątynną. +2 do [ICON_SCIENCE] nauki po opracowaniu idei oświecenia. Nie może być wzniesiona obok innej misji.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION" Language="pl_PL">
-			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść sfinksa, dostępnego tylko dla Egiptu.[NEWLINE][NEWLINE]+1 do [ICON_FAITH] wiary i +1 do [ICON_CULTURE] kultury. +2 do atrakcyjności. +1 do [ICON_FAITH] wiary i +1 do [ICON_CULTURE], jeśli znajduje się obok cudu. +1 do [ICON_FOOD] żywności i +1 do [ICON_PRODUCTION] produkcji jesli znajduje się na pustyni oraz +1 do [ICON_CULTURE] kultury, jeśli znajduje się na równinach zalewowych. Zapewnia dodatkową [ICON_CULTURE] kulturę po odkryciu historii naturalnej. Zapewnia [ICON_TOURISM] turystykę po opracowaniu technologii lotu. Nie można zbudować obok innego sfinksa. Nie można zbudować na śniegu i wzgórzach ze śniegiem.</Text>
+			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść sfinksa, dostępnego tylko dla Egiptu, po odkryciu idei [COLOR:212,115,212,255]rzemiosła[ENDCOLOR]. Nie można zbudować obok innego sfinksa. Nie można zbudować na polach ze śniegiem.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury i +1 do [ICON_FAITH] wiary.[NEWLINE]+1 do [ICON_FOOD] żywności na równinach. +1 do [ICON_PRODUCTION] produkcji na łąkach.[NEWLINE]+1 do [ICON_CULTURE] kultury, jeśli znajduje się na równinie zalewowej.[NEWLINE]+1 do [ICON_FAITH] wiary po odkryciu idei [COLOR:212,115,212,255]boskiego prawa[ENDCOLOR].[NEWLINE]+1 do [ICON_CULTURE] kultury po odkryciu idei [COLOR:212,115,212,255]służby dyplomatycznej[ENDCOLOR].[NEWLINE]+1 do [ICON_FAITH] wiary i +1 do [ICON_CULTURE] kultury, jeśli znajduje się obok cudu.[NEWLINE]+1 do [ICON_FOOD] żywności i +1 do [ICON_PRODUCTION] produkcji, jeśli znajduje się na pustyni (nie na równinie zalewowej) lub na pustynnych wzgórzach.[NEWLINE]+2 do atrakcyjności sąsiednich pól.[NEWLINE][NEWLINE]Zapewnia [ICON_TOURISM] turystykę po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION" Language="pl_PL">
 			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść sfinksa, dostępnego tylko dla Egiptu.[NEWLINE][NEWLINE]+2 do [ICON_FAITH] wiary i +1 do [ICON_CULTURE] kultury. +2 do atrakcyjności. +1 do [ICON_FAITH] wiary i +1 do [ICON_CULTURE], jeśli znajduje się obok cudu. +1 do [ICON_FOOD] żywności i +1 do [ICON_PRODUCTION] produkcji jesli znajduje się na pustyni oraz +1 do [ICON_CULTURE] kultury, jeśli znajduje się na równinach zalewowych. Zapewnia dodatkową [ICON_CULTURE] kulturę po odkryciu historii naturalnej. Zapewnia [ICON_TOURISM] turystykę po opracowaniu technologii lotu. Nie można zbudować obok innego sfinksa. Nie można zbudować na śniegu i wzgórzach ze śniegiem.</Text>
@@ -112,6 +127,9 @@
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_ITERU_EXPANSION2_DESCRIPTION" Language="pl_PL">
 			<Text>+25% do [ICON_PRODUCTION] produkcji dzielnic i cudów w sąsiedztwie rzeki. Odporność na uszkodzenia zadawane przez powodzie.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="pl_PL">
+			<Text>Po ukończeniu wznoszenia budowli zapewnia [ICON_CULTURE] kulturę równą 10% kosztu budowy (podwojoną w miastach z cudem) oraz 20% [ICON_CULTURE] kultury po ukończeniu cudów. Dzielnice świątynne otrzymują +1 do [ICON_PRODUCTION] produkcji, jeśli sąsiadują z rzeką.[NEWLINE][NEWLINE]+15% do produkcji dzielnic świątynnych i przemysłowych, jeśli miasto założono nad rzeką.</Text>
+		</Replace>
 		<Replace Tag="LOC_UNIT_EGYPTIAN_CHARIOT_ARCHER_DESCRIPTION" Language="pl_PL">
 			<Text>Starożytna jednostka dystansowa dostępna wyłącznie dla Egiptu. Zastępuje ciężkie rydwany. 4 punkty [ICON_MOVEMENT] ruchu, gdy rozpoczyna na otwartym terenie.</Text>
 		</Replace>
@@ -119,10 +137,10 @@
 			<Text>Brak kary do ruchu podczas przemieszczania się na wzgórzach oraz zyskuje +4 do [ICON_STRENGTH] siły bojowej kiedy walczy na wzgórzach.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_DESCRIPTION" Language="pl_PL">
-			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść kościół skalny, dostępny tylko dla Etiopii.[NEWLINE][NEWLINE]+1 do [ICON_Faith] wiary za każde sąsiadujące pole z górą lub wzgórzami. Po opracowaniu technologii lotu zapewnia [ICON_TOURISM] turystykę dzięki [ICON_FAITH] wierze. +1 do atrakcyjności. Można wznieść tylko na wzgórzach, które nie sąsiadują z innym kościołem skalnym.</Text>
+			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść kościół skalny, dostępny tylko dla Etiopii, po odkryciu idei [COLOR:212,115,212,255]dramatu i poezji[ENDCOLOR]. Można wznieść tylko na polach ze wzgórzami lub wulkaniczną glebą, które nie sąsiadują z innym kościołem skalnym.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności i +3 do [ICON_FAITH] wiary.[NEWLINE]+1 do [ICON_FAITH] wiary po odkryciu idei [COLOR:212,115,212,255]feudalizmu[ENDCOLOR].[NEWLINE]+1 do [ICON_FAITH] wiary po odkryciu idei [COLOR:212,115,212,255]zreformowanego Kościoła[ENDCOLOR].[NEWLINE]+1 do atrakcyjności sąsiednich pól.[NEWLINE][NEWLINE]Po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR] zapewnia [ICON_TOURISM] turystykę dzięki [ICON_FAITH] wierze.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="pl_PL">
-			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść kościół skalny, dostępny tylko dla Etiopii.[NEWLINE][NEWLINE]+1 do [ICON_Faith] wiary za każde sąsiadujące pole z górą lub wzgórzami. Po opracowaniu technologii lotu zapewnia [ICON_TOURISM] turystykę dzięki [ICON_FAITH] wierze. +1 do atrakcyjności. Może być jedynie splądrowany (nigdy zniszczony) przez katastrofy naturalne. Można wznieść tylko na polach ze wzgórzami lub wulkaniczną glebą, które nie sąsiadują z innym kościołem skalnym.</Text>
+			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść kościół skalny, dostępny tylko dla Etiopii, po odkryciu idei [COLOR:212,115,212,255]dramatu i poezji[ENDCOLOR]. Można wznieść tylko na polach ze wzgórzami lub wulkaniczną glebą, które nie sąsiadują z innym kościołem skalnym. Może być jedynie splądrowany (nigdy zniszczony) przez katastrofy naturalne.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności i +3 do [ICON_FAITH] wiary.[NEWLINE]+1 do [ICON_FAITH] wiary po odkryciu idei [COLOR:212,115,212,255]feudalizmu[ENDCOLOR].[NEWLINE]+1 do [ICON_FAITH] wiary po odkryciu idei [COLOR:212,115,212,255]zreformowanego Kościoła[ENDCOLOR].[NEWLINE]+1 do atrakcyjności sąsiednich pól.[NEWLINE][NEWLINE]Po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR] zapewnia [ICON_TOURISM] turystykę dzięki [ICON_FAITH] wierze.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_ETHIOPIA_DESCRIPTION" Language="pl_PL">
 			<Text>Międzynarodowe szlaki handlowe Etiopii zapewniają +0,5 do [ICON_Faith] wiary za każdy zasób w mieście startu. Zasoby dają +1 do [ICON_Faith] wiary za każdą kopię należącą do miasta. Etiopia może nabywać muzea archeologiczne i archeologów za [ICON_Faith] wiarę.</Text>
@@ -142,11 +160,20 @@
 		<Replace Tag="LOC_TRAIT_LEADER_ELEANOR_LOYALTY_DESCRIPTION" Language="pl_PL">
 			<Text>+100% [ICON_PRODUCTION] produkcji przy budowie w dzielnicy kulturowej. Każde z wielkich dzieł w miastach Eleonory powoduje spadek lojalności w obcych miastach znajdujących się w promieniu 9 pól o 1 na turę. Miasto odłączające się od innej cywilizacji z powodu utraty lojalności, w którym największy wpływ lojalnościowy na turę ma cywilizacja Eleonory, pomija etap wolnego miasta i od razu się do niej przyłącza. Wielkie dzieła zapewniają dodatkowe zasoby w zależności od wybudowanych dzielnic w danym mieście.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="pl_PL">
+			<Text>+5% do [ICON_PRODUCTION] produkcji w miastach za każdą fabrykę i elektrownię w danym mieście. Dzielnice przemysłowe otrzymują standardową premię za sąsiedztwo ze stoczniami Marynarki Królewskiej. +20% do [ICON_PRODUCTION] produkcji budowli w dzielnicach przemysłowych.[NEWLINE]+1 do [ICON_PRODUCTION] produkcji wszystkich ulepszonych zasobów strategicznych po odkryciu idei [COLOR:212,115,212,255]wczesnego imperium[ENDCOLOR].[NEWLINE]Latarnia morska zapewnia +1 punkt [ICON_GREATENGINEER] wielkiego inżyniera na turę.</Text>
+		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_FLYING_SQUADRON_DESCRIPTION" Language="pl_PL">
 			<Text>Posiada 1 poziom [ICON_VisLimited] widoczności dyplomatycznej ponad standardowy u każdej poznanej cywilizacji.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_AMBIORIX_NEIGHBOR_COMBAT_BONUS_DESCRIPTION" Language="pl_PL">
 			<Text>Zapewnia +1 do [ICON_Strength] siły bojowej za każdą sąsiadującą jednostkę. (Król Eburonów)</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION" Language="pl_PL">
+			<Text>+1 do [ICON_CULTURE] kultury z kopalni po opracowaniu technologii [COLOR_FLOAT_SCIENCE]obróbki brązu[ENDCOLOR].[NEWLINE][NEWLINE]Warsztaty zapewniają +1 [ICON_INFLUENCEPERTURN] punkt wpływu na turę. Zwerbowanie [ICON_GREATENGINEER] wielkiego inżyniera zapewnia 1 [ICON_ENVOY] emisariusza.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION_DLC" Language="pl_PL">
+			<Text>+1 do [ICON_CULTURE] kultury z kopalni po opracowaniu technologii obróbki brązu.[NEWLINE][NEWLINE]+1 [ICON_INFLUENCEPERTURN] punkt wpływu na turę za każdy warsztat, a zwerbowanie [ICON_GREATENGINEER] wielkiego inżyniera zapewnia 1 [ICON_ENVOY] emisariusza.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_TSIKHE_DESCRIPTION" Language="pl_PL">
 			<Text>Unikalna budowla Gruzji, zastępująca starożytne mury. Zapewnia +3 do [ICON_TOURISM] turystyki po opracowaniu idei ochrony przyrody. Zapewnia +3 do [ICON_Faith] wiary.</Text>
@@ -159,6 +186,15 @@
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_IMPERIAL_FREE_CITIES_DESCRIPTION" Language="pl_PL">
 			<Text>Po odblokowaniu idei gildii, każde miasto może budować o jedną dzielnicę więcej niż zwykle (powyżej zwykłego limitu wynikającego z wielkości [ICON_Citizen] populacji).</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION" Language="pl_PL">
+			<Text>Jedno dodatkowe miejsce na doktrynę wojskową w dowolnym [ICON_GOVERNMENT] ustroju.[NEWLINE]+7 do [ICON_STRENGTH] siły bojowej podczas walki z miastami-państwami i jednostkami unikalnymi.[NEWLINE]Dzielnice hanzy otrzymują dużą premię za sąsiedztwo z dzielnicami świątynnymi.[NEWLINE]Dzielnice świątynne zapewniają +1 do [ICON_FAITH] wiary w centrum miasta za każdy sąsiadujący zasób (pola z zasobami nie muszą być eksploatowane).[NEWLINE]Otrzymujesz unikalną jednostkę: Krzyżaków.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_GERMAN_PANZER_DESCRIPTION" Language="pl_PL">
+			<Text>Dostępna wyłącznie dla Niemiec jednostka epoki współczesnej zastępująca czołg. Ma +3 do [ICON_Strength] siły bojowej oraz +3 do [ICON_Strength] siły bojowej, gdy nie sąsiaduje z innym Tigerem I.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="pl_PL">
+			<Text>Cuda (ukończone i nieukończone) otrzymują +1 do [ICON_CULTURE] kultury za każdą sąsiadującą [ICON_DISTRICT] dzielnicę jako premię za sąsiedztwo (+2 po odkryciu idei [COLOR:212,115,212,255]służby dyplomatycznej[ENDCOLOR]). Wszystkie premie za sąsiedztwo do [ICON_CULTURE] kultury zapewniają [ICON_TOURISM] turystykę po opracowaniu technologii zamków. Dzielnice biznesowe uruchamiają bombę kulturową.[NEWLINE]Dzielnice hanzy otrzymują dużą premię za sąsiedztwo z dzielnicami biznesowymi.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_EJERCITO_PATRIOTA_EXTRA_MOVEMENT_DESCRIPTION" Language="pl_PL">
 			<Text>+1 do zasięgu widzenia wszystkich jednostek (Ejército Patriota)</Text>
@@ -176,16 +212,16 @@
 			<Text>Odblokowuje zdolność budowniczych do wznoszenia Hacjend, unikalne dla Gran Colombia.[NEWLINE][NEWLINE]+2 do [ICON_GOLD] złota, +1 do [ICON_PRODUCTION] produkcji i +1 do [Icon_Housing] obszarów mieszkalnych. +1 do [ICON_Food] żywności za każde dwie sąsiadujące plantacje (za każdą plantację po opracowaniu technologii części zamiennych). Plantacje i Hacjendy otrzymują +1 do [ICON_Production] produkcji za każde dwie sąsiadujące Hacjendy (za każdą Hacjendę po opracowaniu technologii Rapid Deployment). Może być zbudowana wyłącznie na równinach i łąkach.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION" Language="pl_PL">
-			<Text>Unikalna dzielnica Grecji przeznaczona na obiekty kulturalne. Zastępuje dzielnicę kulturalną, a jej wzniesienie jest tańsze.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę i dodatkowo +1 [ICON_CULTURE] kultury za sąsiedztwo z centrum miasta. +2 [ICON_CULTURE] kultury za sąsiedztwo z cudem. Można budować jedynie na wzgórzach.</Text>
+			<Text>Unikalna dzielnica Grecji przeznaczona na obiekty kulturalne. Zastępuje dzielnicę kulturalną, a jej wzniesienie jest tańsze. Można budować jedynie na wzgórzach.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę.[NEWLINE]+2 do [ICON_CULTURE] kultury za sąsiadujące centrum miasta.[NEWLINE]+2 do [ICON_CULTURE] kultury za każdy sąsiadujący cud.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY" Language="pl_PL">
-			<Text>Sąsiedztwo: Standardowa premia do [ICON_Culture] kultury za każdą sąsiedztwo z centrym miasta. Standardowa premia do [ICON_Culture] kultury za każdą sąsiadującą dzielnicę. Dodatkowa premia do [ICON_CULTURE] za sąsiedztwo z cudem. Można budować jedynie na wzgórzach.</Text>
+			<Text>Sąsiedztwo: duża premia do [ICON_CULTURE] kultury za sąsiadujące centrum miasta. Standardowa premia do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę. Duża premia do [ICON_CULTURE] kultury za każdy sąsiadujący cud, dzielnicę rozrywkową lub park wodny. Można budować jedynie na wzgórzach.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION1_DESCRIPTION" Language="pl_PL">
-			<Text>Unikalna dzielnica Grecji przeznaczona na obiekty kulturalne. Zastępuje dzielnicę kulturalną, a jej wzniesienie jest tańsze.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę i dodatkowo +1 [ICON_CULTURE] kultury za sąsiedztwo z centrum miasta. +2 [ICON_CULTURE] kultury za sąsiedztwo z cudem świata. Można budować jedynie na wzgórzach.</Text>
+			<Text>Unikalna dzielnica Grecji przeznaczona na obiekty kulturalne. Zastępuje dzielnicę kulturalną, a jej wzniesienie jest tańsze. Można budować jedynie na wzgórzach.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę.[NEWLINE]+2 do [ICON_CULTURE] kultury za sąsiadujące centrum miasta.[NEWLINE]+2 do [ICON_CULTURE] kultury za każdy sąsiadujący cud świata.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION2_DESCRIPTION" Language="pl_PL">
-			<Text>Unikalna dzielnica Grecji przeznaczona na obiekty kulturalne. Zastępuje dzielnicę kulturalną, a jej wzniesienie jest tańsze.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę i dodatkowo +1 [ICON_CULTURE] kultury za sąsiedztwo z centrum miasta. +2 [ICON_CULTURE] kultury za sąsiedztwo z cudem świata. Można budować jedynie na wzgórzach.</Text>
+			<Text>Unikalna dzielnica Grecji przeznaczona na obiekty kulturalne. Zastępuje dzielnicę kulturalną, a jej wzniesienie jest tańsze. Można budować jedynie na wzgórzach.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę.[NEWLINE]+2 do [ICON_CULTURE] kultury za sąsiadujące centrum miasta.[NEWLINE]+2 do [ICON_CULTURE] kultury za każdy sąsiadujący cud świata, dzielnicę rozrywkową i park wodny.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_PLATOS_REPUBLIC_DESCRIPTION" Language="pl_PL">
 			<Text>Jedno dodatkowe miejsce na dziką kartę doktryny w dowolnym ustroju.[NEWLINE][NEWLINE]Emisariusz za każdy ukończony amfiteatr.</Text>
@@ -199,6 +235,9 @@
 		<Replace Tag="LOC_UNIT_HUNGARY_HUSZAR_DESCRIPTION" Language="pl_PL">
 			<Text>Unikalna jednostka węgierska epoki przemysłowej zastępująca kawalerię. +2 do [ICON_STRENGTH] siły bojowej za każde państwo-miasto którego jesteś suzerenem.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="pl_PL">
+			<Text>Krajowe [ICON_TRADEROUTE] szlaki handlowe zyskują +1 do [ICON_FOOD] żywności za każde pole gór w mieście początkowym. Międzynarodowe [ICON_TRADEROUTE] szlaki handlowe zyskują +1 do [ICON_GOLD] złota za każde pole gór w mieście początkowym. Zakup pól gór kosztuje o 50% mniej [ICON_GOLD] złota. Góry otrzymują +1 do [ICON_PRODUCTION] produkcji od epoki renesansu.[NEWLINE][NEWLINE]Odkrycie idei [COLOR:212,115,212,255]handlu zagranicznego[ENDCOLOR] umożliwia budowę ulepszenia o nazwie Qhapaq Ñan. Jednostki zwiadowcze otrzymują +1 [ICON_CHARGES] punkt potencjału do budowy Qhapaq Ñan.</Text>
+		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_STEPWELL_DESCRIPTION" Language="pl_PL">
 			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść studnię schodkową, dostępną tylko dla Indii.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności, +1 do [ICON_FAITH] wiary i +1 [ICON_HOUSING] obszar mieszkalny. +1 do [ICON_FAITH] wiary, jeśli znajduje się obok dzielnicy świątynnej. +1 do [ICON_FOOD] żywności, jeżeli sąsiaduje z farmą. Dodatkowe [ICON_HOUSING] obszary mieszkalne, [ICON_FAITH] wiara i [ICON_FOOD] żywność wraz z postępami na drzewach technologii i idei. Studni schodkowej nie można zbudować na wzgórzach ani obok innej takiej studni.</Text>
 		</Replace>
@@ -209,10 +248,10 @@
 			<Text>Wszystkie jednostki wojskowe i religijne zyskują +1 do [ICON_MOVEMENT] punktów ruchu.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION" Language="pl_PL">
-			<Text>Dodatkowe wierzenie przy zakładaniu religii. Osadnicy i budowniczowie mają +1 do [ICON_MOVEMENT] punktów ruchu. +5 do [ICON_FAITH] wiary za każdą cywilizację (wliczając Indie), którą spotka i która założyła religię oraz nie prowadzi żadnej wojny. Cywilizacje przeciwników otrzymują podwójne zmęczenie wojną, gdy walczą przeciwko Gandhiemu.</Text>
+			<Text>Dodatkowe wierzenie przy zakładaniu [ICON_RELIGION] religii. +5 do [ICON_FAITH] wiary za każdą cywilizację (wliczając Indie), którą spotka i która założyła religię oraz nie prowadzi żadnej wojny.[NEWLINE][NEWLINE]Osadnicy i budowniczowie wyprodukowani w miastach z dzielnicą świątynną mają +1 do [ICON_MOVEMENT] punktów ruchu. Cywilizacje przeciwników otrzymują +50% do zmęczenia wojną, gdy walczą przeciwko Gandhiemu.[NEWLINE][NEWLINE]+2 do [ICON_FAITH] wiary w centrum miasta za każdą [ICON_RELIGION] religię obecną w mieście.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION" Language="pl_PL">
-			<Text>Dodatkowe wierzenie przy zakładaniu religii. Osadnicy i budowniczowie mają +1 do [ICON_MOVEMENT] punktów ruchu. +5 do [ICON_FAITH] wiary i +1 do [ICON_FAVOR] względów dyplomatycznych na turę za każdą cywilizację (wliczając Indie), którą spotka i która założyła religię oraz nie prowadzi żadnej wojny. Cywilizacje przeciwników otrzymują podwójne zmęczenie wojną, gdy walczą przeciwko Gandhiemu.</Text>
+			<Text>Dodatkowe wierzenie przy zakładaniu [ICON_RELIGION] religii. +5 do [ICON_FAITH] wiary za każdą cywilizację (wliczając Indie), którą spotka i która założyła religię oraz nie prowadzi żadnej wojny.[NEWLINE][NEWLINE]Osadnicy i budowniczowie wyprodukowani w miastach z dzielnicą świątynną mają +1 do [ICON_MOVEMENT] punktów ruchu. Cywilizacje przeciwników otrzymują +50% do zmęczenia wojną, gdy walczą przeciwko Gandhiemu.[NEWLINE][NEWLINE]+2 do [ICON_FAITH] wiary w centrum miasta za każdą [ICON_RELIGION] religię obecną w mieście.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_ADJACENT_DISTRICTS_DESCRIPTION" Language="pl_PL">
 			<Text>Wszystkie dzielnice otrzymują dodatkową standardową premię za sąsiedztwo innej dzielnicy. Dzielnice handlowe nie otrzymują bonusu za sąsiedztwo rzeki.</Text>
@@ -241,6 +280,9 @@
 		<Replace Tag="LOC_ABILITY_HYPASPIST_SIEGE_BONUS_DESCRIPTION" Language="pl_PL">
 			<Text>+10 do [ICON_STRENGTH] siły bojowej podczas oblegania dzielnic</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="pl_PL">
+			<Text>Pozyskanie [ICON_GREATPERSON] wielkich ludzi kosztuje o 30% mniej [ICON_GOLD] złota.[NEWLINE][NEWLINE]Dzielnice kulturalne zapewniają sugubom dużą premię za sąsiedztwo. Miasta z dzielnicą kulturalną i sugubą otrzymują +1 punkt [ICON_GreatWriter] wielkiego pisarza. Targowiska zyskują 1 miejsce na [ICON_GREATWORK_WRITING] wielkie dzieła literackie w miastach założonych przez Sundiatę. [ICON_GREATWORK_WRITING] Wielkie dzieła literackie zapewniają +1 do [ICON_CULTURE] kultury i +3 do [ICON_GOLD] złota.</Text>
+		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_HELLENISTIC_FUSION_DESCRIPTION" Language="pl_PL">
 			<Text>Podbój miasta daje: +20% do [ICON_PRODUCTION] produkcji we wszystkich miastach przez 10 tur, [ICON_TechBoosted] eurekę za każdą dzielnicę wojskową i kampus w zdobytym mieście oraz [ICON_CivicBoosted] inspirację za każdą dzielnicę świątynną i kulturalną.</Text>
 		</Replace>
@@ -253,6 +295,9 @@
 		<Replace Tag="LOC_UNIT_MACEDONIAN_HETAIROI_DESCRIPTION" Language="pl_PL">
 			<Text>Dostępna wyłącznie dla Macedonii jednostka ciężkiej kawalerii zastępująca konnicę. +5 do [ICON_STRENGTH] siły bojowej, gdy na sąsiednim polu znajduje się wielki generał. +5 punktów wielkiego generała po zabiciu jednostki wroga. Rozpoczyna rozgrywkę z 1 darmowym awansem.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_JFD_CABEIRI_MYSTERIES_DESCRIPTION" Language="pl_PL">
+			<Text>Miasta z basilikoi paides i dzielnicą świątynną zapewniają 1 [ICON_SCIENCE] nauki za każdego [ICON_CITIZEN] mieszkańca. +1 [ICON_ENVOY] emisariusz, gdy w mieście po raz pierwszy znajdą się zarówno basilikoi paides, jak i dzielnica świątynna. +2 do [ICON_STRENGTH] siły bojowej podczas ataku dla jednostek walczących w zwarciu i ciężkiej kawalerii za każde miasto-państwo, którego jesteś suzerenem.</Text>
+		</Replace>
 		<Replace Tag="LOC_UNIT_MACEDONIAN_HYPASPIST_DESCRIPTION" Language="pl_PL">
 			<Text>Dostępna wyłącznie dla Macedonii jednostka walcząca w zwarciu zastępująca zbrojnych. +10 do [ICON_STRENGTH] siły bojowej podczas oblegania dzielnic. 50% dodatkowej premii wsparcia.</Text>
 		</Replace>
@@ -262,17 +307,23 @@
 		<Replace Tag="LOC_UNIT_MAPUCHE_MALON_RAIDER_DESCRIPTION" Language="pl_PL">
 			<Text>Unikalna renesansowa jednostka Mapuczów. +1 do [ICON_MOVEMENT] ruchu. Plądrowanie kosztuje 1 punkt [ICON_MOVEMENT] ruchu.</Text>
 		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION" Language="pl_PL">
+			<Text>Odblokowuje zdolność budowniczych pozwalającą tworzyć chemamull, dostępny wyłącznie dla Mapuczów, po odkryciu idei [COLOR:212,115,212,255]rzemiosła[ENDCOLOR]. Można umieścić wyłącznie na polach o co najmniej niesamowitym poziomie atrakcyjności (+4).[NEWLINE][NEWLINE]+1 do [ICON_PRODUCTION] produkcji.[NEWLINE][ICON_CULTURE] Kultura równa 75% atrakcyjności pola.[NEWLINE]+1 do [ICON_PRODUCTION] produkcji po odkryciu idei [COLOR:212,115,212,255]służby cywilnej[ENDCOLOR].[NEWLINE]+1 do [ICON_FOOD] żywności po odkryciu idei [COLOR:212,115,212,255]służby dyplomatycznej[ENDCOLOR].[NEWLINE][NEWLINE]Zapewnia [ICON_TOURISM] turystykę po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR].</Text>
+		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_LEGEND_FIVE_SUNS_DESCRIPTION" Language="pl_PL">
 			<Text>Używaj potencjału budowniczych, żeby pokryć 20% początkowego kosztu dzielnicy. +50% do produkcji lądowych jednostek walczących w zwarciu.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_MONGOLIAN_ORTOO_DESCRIPTION" Language="pl_PL">
 			<Text>Wszystkie mongolskie jednostki zyskują podwojenie premii do [ICON_STRENGTH] siły bojowej wynikającej z posiadania większego poziomu [ICON_VisLimited] dyplomatycznej widoczności niż ich przeciwnik. Rozpoczęcie budowy [ICON_TradeRoute] szlaku handlowego automatycznie tworzy [ICON_TradingPost] punkt handlowy w mieście docelowym.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_DESCRIPTION" Language="pl_PL">
+			<Text>Jednostki lekkiej kawalerii i keszigowie zyskują +1 do [ICON_Strength] siły bojowej (+2 od epoki średniowiecza, +3 od epoki przemysłowej) oraz szansę na pojmanie pokonanych jednostek kawalerii wroga.</Text>
+		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_POLDER_DESCRIPTION" Language="pl_PL">
 			<Text>Odblokowuje zdolność budowniczych pozwalającą tworzyć polder dostępny wyłącznie dla Holandii.[NEWLINE][NEWLINE]+1 [ICON_FOOD] żywności, +1 do [ICON_Production] produkcji i +0,5 do [ICON_Housing] obszarów mieszkalnych. +1 do [ICON_FOOD] żywności, jeśli sąsiaduje z polderem. Dodatkowa [ICON_PRODUCTION] produkcja, [ICON_GOLD] złoto i [ICON_FOOD] żywność wraz z postępami na drzewach idei i technologii. Można umieścić wyłącznie na polu wybrzeża lub jeziora sąsiadującego co najmniej z 2 polami terenu umożliwiającego ruch. Zwiększa koszt [ICON_Movement] ruchu na polu do 3.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="pl_PL">
-			<Text>Twoje wewnętrzne [ICON_TradeRoute] szlaki handlowe zapewniają +2 do lojalności na turę w miastach początkowych. Międzynarodowe [ICON_TradeRoute] szlaki handlowe zapewniają ci +2 do [ICON_Culture] kultury.</Text>
+			<Text>Twoje [ICON_TRADEROUTE] szlaki handlowe do własnych miast zapewniają +2 do lojalności na turę w miastach początkowych. [ICON_TRADEROUTE] Szlaki handlowe do obcych miast lub z obcych miast zapewniają ci +2 do [ICON_CULTURE] kultury oraz +2 do [ICON_CULTURE] kultury dla nadawcy. +3 do [ICON_STRENGTH] siły bojowej wszystkich jednostek morskich podczas obrony na polu z polderem. Holenderskie kampusy zapewniają +1 punkt [ICON_GREATADMIRAL] wielkiego admirała.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_BERSERKER_RAGE_DESCRIPTION" Language="pl_PL">
 			<Text>+15 do [ICON_STRENGTH] siły bojowej podczas ataku.</Text>
@@ -293,13 +344,13 @@
 			<Text>Unikalna średniowieczna jednostka Norwegii walcząca w zwarciu. +2 punkty [ICON_MOVEMENT] ruchu, jeśli ruch jednostki rozpoczyna się na wrogim terytorium albo jest zaokrętowana. +10 do [ICON_STRENGTH] siły bojowej podczas ataku. Może być zakupiona za [ICON_FAITH] wiarę.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="pl_PL">
-			<Text>Ulepszenie odblokowywane po odkryciu rzemiosła, mogące znajdować się na polu z pustynią, pustynią ze wzgórzami, równiną zalewową, równiną i łąką. +1 do [ICON_FOOD] żywności i  +2 do [ICON_FAITH] wiary. Otrzymuje dodatkowe dochody z sąsiadujących dzielnic. +2 do [ICON_FOOD] żywności, jeśli sąsiaduje z centrum miasta. Jeśli sąsiadująca dzielnica zapewnia premię za sąsiedztwo, +2 do dochodów związanych z tą premią.</Text>
+			<Text>Ulepszenie dostępne wyłącznie dla Nubii, odblokowywane po odkryciu idei [COLOR:212,115,212,255]rzemiosła[ENDCOLOR], maksymalnie 1 na miasto. Nubijskie dzielnice otrzymują standardową premię za sąsiedztwo z nubijskimi piramidami. Można zbudować na dowolnym płaskim polu lub na wzgórzach. Nie można zbudować obok innej nubijskiej piramidy.[NEWLINE][NEWLINE]+2 do [ICON_FOOD] żywności i +2 do [ICON_FAITH] wiary.[NEWLINE][NEWLINE]Otrzymuje dodatkowe dochody z sąsiadujących dzielnic:[NEWLINE]+1 do [ICON_FOOD] żywności za centrum miasta.[NEWLINE]+1 do [ICON_SCIENCE] nauki za każdy sąsiadujący kampus.[NEWLINE]+1 do [ICON_CULTURE] kultury za każdą sąsiadującą dzielnicę kulturalną.[NEWLINE]+1 do [ICON_FAITH] wiary za każdą sąsiadującą dzielnicę świątynną.[NEWLINE]+1 do [ICON_GOLD] złota za każdą sąsiadującą dzielnicę biznesową i portową.[NEWLINE]+1 do [ICON_PRODUCTION] produkcji za każdą sąsiadującą dzielnicę przemysłową, wojskową i z aerodromem.[NEWLINE]+1 do [ICON_CULTURE] kultury i +2 do [ICON_GOLD] złota za każdy sąsiadujący plac rządowy i dzielnicę dyplomatyczną.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_TA_SETI_DESCRIPTION" Language="pl_PL">
 			<Text>Wszystkie jednostki dystansowe otrzymują o +30% więcej doświadczenia bojowego. Kopalnie na zasobach strategicznych dają +1 do [ICON_PRODUCTION] produkcji. Kopalnie na zasobach luksusowych dają +2 do [ICON_GOLD] złota.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="pl_PL">
-			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść pairidaezę dostępną tylko dla Persji.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury i +2 do [ICON_GOLD] złota. +1 do atrakcyjności. +1 do [ICON_CULTURE] kultury za każdy sąsiadujący kampus, dzielnicę świątynną i kulturalną. +1 do [ICON_GOLD] złota za każdą sąsiadującą dzielnicę biznesową, przystań, dzilenicę przemysłową i centrum miasta. Dodatkowa [ICON_CULTURE] kultura i [ICON_Tourism] turystyka wraz z postępami na drzewach technologii i idei. Nie można budować na śniegu, w tundrze, na zaśnieżonych wzgórzach, wzgórzach pokrytych tundrą i w sąsiedztwie innej pairidaezy.</Text>
+			<Text>Odblokowuje zdolność budowniczych pozwalającą wznieść pairidaezę, dostępną tylko dla Persji, po odkryciu idei [COLOR:212,115,212,255]wczesnego imperium[ENDCOLOR]. Nie można budować na polach ze śniegiem, z tundrą ani na równinach zalewowych. Nie można budować w sąsiedztwie innej pairidaezy.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury, +2 do [ICON_GOLD] złota, +1 [ICON_HOUSING] obszar mieszkalny.[NEWLINE]+1 do [ICON_CULTURE] kultury i +1 do [ICON_PRODUCTION] produkcji po odkryciu idei [COLOR:212,115,212,255]służby dyplomatycznej[ENDCOLOR].[NEWLINE]+1 do [ICON_CULTURE] kultury za każde sąsiadujące centrum miasta, dzielnicę świątynną, kampus i dzielnicę kulturalną.[NEWLINE]+1 do [ICON_GOLD] złota za każde sąsiadujące centrum miasta, dzielnicę biznesową, dzielnicę portową i dzielnicę przemysłową.[NEWLINE]+1 do atrakcyjności sąsiednich pól.[NEWLINE]Zapewnia [ICON_TOURISM] turystykę po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SATRAPIES_DESCRIPTION" Language="pl_PL">
 			<Text>+1 [ICON_TradeRoute] do maksymalnej liczby szlaków handlowych w połączeniu z ideą filozofii politycznej. +2 [ICON_GOLD] złota i +1 [ICON_CULTURE] kultury dzięki szlakom łączącym własne miasta. Dodatkowe [ICON_GOLD] złoto i [ICON_CULTURE] kultura za krajowe szlaki handlowe wraz z postępami na drzewach idei i technologii. Drogi wybudowane na obszarze własnego terytorium są o jeden poziom bardziej zaawansowane niż domyślnie.</Text>
@@ -337,6 +388,9 @@
 		<Replace Tag="LOC_DISTRICT_LAVRA_DESCRIPTION" Language="pl_PL">
 			<Text>Unikalna dzielnica Rosji o charakterze religijnym. Zastępuje dzielnicę świątynną, a jej wzniesienie jest tańsze.[NEWLINE][NEWLINE]Zapewnia +1 punkt [ICON_GREATWRITER] Wielkiego Pisarza na turę po zbudowaniu świątynii i +1 punkt [ICON_GREATARTIST] Wielkiego artysty na turę po zbudowaniu budynku czczenia. Granice twojego miasta rozszerzają się o jedno pole, za każdym razem gdy wykorzystany zostaje w nim wielki człowiek.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_BANNOCKBURN_DESCRIPTION" Language="pl_PL">
+			<Text>Jednostki zwiadowcze otrzymują +75% doświadczenia bojowego.</Text>
+		</Replace>
 		<Replace Tag="LOC_UNIT_RUSSIAN_COSSACK_DESCRIPTION" Language="pl_PL">
 			<Text>Jednostka epoki przemysłowej dostępna wyłącznie dla Rosji. Zastępuje kawalerię i jest od niej silniejsza. Zyskuje +5 do [ICON_STRENGTH] siły bojowej podczas walki na własnym terytorium lub na polu z nim sąsiadującym. Możliwość wykonania ruchu po ataku, jeśli pozostaną dostępne punkty [ICON_MOVEMENT] ruchu.</Text>
 		</Replace>
@@ -347,7 +401,7 @@
 			<Text>Dodatkowe tereny podczas zakładania miast. +1 [ICON_Faith] Wiary dla twojego imperium. +1 [ICON_Production] produkcji dla pól tundry.[NEWLINE]Jednostki nie otrzymują obrażeń od burz śnieżnych. Cywilizacje prowadzące wojne z Rosją otrzymują +100% więcej obrażej od burz śnieżnych na terenie Rosji.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="pl_PL">
-			<Text>Budowniczy mogą budować pola golfowe, unikalne dla Szkocji.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] Atrakcyjności, +2 [ICON_GOLD] Złota i  +1 [ICON_CULTURE] Kultury. +1 [ICON_GOLD] Złota i +1 [ICON_CULTURE] Kultury jeśli sąsiaduje z miastem. +1 [ICON_AMENITIES] Atrakcyjności i +1 [ICON_CULTURE] Kultury jeśli sąsiaduje z dystryktem rozrywkowym. Dodatkowa [ICON_CULTURE] Kultura, [ICON_GOLD] Złoto, [ICON_TOURISM] Turystyka i [ICON_HOUSING] Obszary mieszkalne poznając coraz więcej technologii i idee. Nie może być zbudowane na polach pustynii i wzgórzach pustynii. Jedno na miasto. Pola z polem golfowym mogą być zamieniane. +1 Atrakcyjności.</Text>
+			<Text>Odblokowuje zdolność budowniczych pozwalającą tworzyć pole golfowe, dostępne wyłącznie dla Szkocji, po odkryciu idei [COLOR:212,115,212,255]gier i rekreacji[ENDCOLOR]. Nie można budować na pustyni ani na pustynnych wzgórzach. Jedno na miasto. Pól z polem golfowym nie można przekazywać innym miastom.[NEWLINE][NEWLINE]+1 do [ICON_CULTURE] kultury, +2 do [ICON_GOLD] złota, +1 [ICON_AMENITIES] udogodnienie.[NEWLINE]+1 do [ICON_CULTURE] kultury i +1 do [ICON_GOLD] złota, jeśli sąsiaduje z centrum miasta.[NEWLINE]+1 do [ICON_CULTURE] kultury i +1 [ICON_AMENITIES] udogodnienie, jeśli sąsiaduje z dzielnicą rozrywkową.[NEWLINE]+1 do [ICON_CULTURE] kultury i +1 do [ICON_GOLD] złota po odkryciu idei [COLOR:212,115,212,255]oświecenia[ENDCOLOR].[NEWLINE]+1 [ICON_AMENITIES] udogodnienie po odkryciu idei [COLOR:212,115,212,255]gildii[ENDCOLOR].[NEWLINE]+1 do [ICON_FOOD] żywności i +1 do [ICON_PRODUCTION] produkcji po opracowaniu technologii [COLOR_FLOAT_SCIENCE]uprzemysłowienia[ENDCOLOR].[NEWLINE]+1 [ICON_HOUSING] obszar mieszkalny po odkryciu idei [COLOR:212,115,212,255]globalizacji[ENDCOLOR].[NEWLINE]+1 do atrakcyjności sąsiednich pól.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_DESCRIPTION" Language="pl_PL">
 			<Text>Budowniczy mogą budować pola golfowe, unikalne dla Szkocji.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] Atrakcyjności, +2 [ICON_GOLD] Złota i  +1 [ICON_CULTURE] Kultury. +1 [ICON_GOLD] Złota i +1 [ICON_CULTURE] Kultury jeśli sąsiaduje z miastem. +1 [ICON_AMENITIES] Atrakcyjności i +1 [ICON_CULTURE] Kultury jeśli sąsiaduje z dystryktem rozrywkowym. Dodatkowa [ICON_CULTURE] Kultura, [ICON_GOLD] Złoto, [ICON_TOURISM] Turystyka i [ICON_HOUSING] Obszary mieszkalne poznając coraz więcej technologii i idee. Nie może być zbudowane na polach pustynii i wzgórzach pustynii. Jedno na miasto. Pola z polem golfowym mogą być zamieniane. +1 Atrakcyjności.</Text>
@@ -385,11 +439,17 @@
 		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_NAME" Language="pl_PL">
 			<Text>Przewyższający wszystkich innych królów</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION2_DESCRIPTION" Language="pl_PL">
+			<Text>Podczas wojny ze wspólnym przeciwnikiem zarówno oni, jak też ich sprzymierzeńcy dzielą się łupami z plądrowania oraz zdobytym doświadczeniem bojowym, jeśli nie znajdują się dalej niż o 8 pól od siebie. Ich sojusze zyskują dodatkowe punkty sojuszu za prowadzenie wojen ze wspólnym wrogiem. Otrzymujesz premię do [ICON_InfluencePerTurn] punktów wpływu zależną od twojego najwyższego poziomu sojuszu (2/4/6).[NEWLINE][NEWLINE]Dodatkowa nagroda w postaci wioski plemiennej (oprócz zwykłej nagrody w [ICON_GOLD] złocie) za przejęcie [ICON_BARBARIAN] obozu barbarzyńców. Płać połowę domyślnych kosztów poboru jednostek miast-państw.[NEWLINE][NEWLINE]Rozpoczyna grę z wozem bojowym zamiast wojowników (przy starcie w epoce starożytnej).</Text>
+		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_CAPSULE_BODY" Language="pl_PL">
 			<Text>Przewyższający wszystkich innych królów jest idealnym wyborem dla wczesnej ekspansji lub tworzenia wielkich miast w zależności od sytuacji.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_GILGAMESH_CHAPTER_DETAILED_BODY" Language="pl_PL">
 			<Text>Sumeria jako pierwsza cywilizacja w znanej historii świata już na początku rozgrywki cieszy się wieloma premiami. Sumerowie mogą budować wozy bojowe i zigguraty od pierwszej tury, a i specjalna umiejętność Gilgamesza (bazująca na walce we wspólnych wojnach) pojawia się w grze wcześnie, odblokowywana dzięki idei handlu zagranicznego. Gilgamesz będzie wcześnie budował wozy bojowe i atakował obozy barbarzyńców, by wykorzystać swoją umiejętność epickich zadań, a także wznosił zigguraty nad brzegami pobliskich rzek, aby jak najwcześniej rozwijać [ICON_SCIENCE] naukę i [ICON_CULTURE] kulturę. Wiele cywilizacji będzie chciało zawiązać sojusz z Gilgameszem, by zyskać premię „Przygody Enkidu” podczas walki we wspólnych wojnach. Szybki start i kilka zakończonych sukcesem wspólnych wojen powinny dać Sumerii dominującą pozycję, którą będzie w stanie utrzymać aż do końcowego zwycięstwa w grze.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_SUMERIAN_WAR_CART_DESCRIPTION" Language="pl_PL">
+			<Text>Starożytna jednostka dostępna wyłącznie dla Sumerii. 4 punkty [ICON_MOVEMENT] ruchu, jeśli ruch jednostki rozpoczyna się na otwartym terenie. Może eskortować jednostki cywilne i wsparcia z ich wyższą prędkością [ICON_MOVEMENT] ruchu. Brak kar podczas walki z jednostkami zwalczania kawalerii. +3 do [ICON_STRENGTH] siły bojowej przeciw jednostkom walczącym w zwarciu. +4 do [ICON_STRENGTH] siły bojowej podczas walki z [ICON_BARBARIAN] barbarzyńcami.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_DESCRIPTION" Language="pl_PL">
 			<text>Może wypowiedzieć wojne każdemu, kto jest w stanie wojny z ich sojusznikiem bez generowania uraz. Podczas plądrowania, doświadczenie jest przyznawane jednostkom w odległości 5 pól.[NEWLINE]Dodatkowa nagroda w postaci wioski plemiennej (oprócz standardowych punktów doświadczenia) za rozpędzenie obozu barbarzyńców. Płać połowę domyślnych kosztów poboru jednostek miast-państw.  </text>
@@ -403,8 +463,11 @@
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_NOBEL_PRIZE_DESCRIPTION" Language="pl_PL">
 			<Text>Szwecja zyskuje 50 [ICON_Favor] względów dyplomatycznych, gdy zdobywa wielką osobę. Szwecja zyskuje +1 punkt [ICON_GreatEngineer] wielkiego inżyniera dzięki fabrykom i +1 punkt [ICON_GreatScientist] wielkiego naukowca dzięki uniwersytetom. +50% do [ICON_PRODUCTION] produkcji przy wznoszeniu warsztatów, fabryk, bibliotek i uniwersytetów. Udział Szwecji w rozgrywce dodaje trzy unikalne rywalizacje Kongresu Światowego dostępne od epoki przemysłowej. +50% [ICON_PRODUCTION] produkcji podczas budowy budynków dzielnicy dyplomatycznej. </Text>
 		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_LIME_THULE_WBH_DESCRIPTION" Language="pl_PL">
+			<Text>Unikalne ulepszenie Thule.[NEWLINE]+1 [ICON_HOUSING] obszar mieszkalny[NEWLINE]+1 do [ICON_FOOD] żywności, jeśli zbudowano je na polu z tundrą (podwojone na śniegu)[NEWLINE]+1 do [ICON_CULTURE] kultury i +1 do [ICON_FAITH] wiary za każde sąsiadujące pole z zasobem morskim i z obozem po odkryciu idei [COLOR:212,115,212,255]wczesnego imperium[ENDCOLOR].[NEWLINE][NEWLINE]Musi sąsiadować z polem z zasobem. Można umieścić w lesie. Nie można umieścić obok innej chaty myśliwskiej.</Text>
+		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION" Language="pl_PL">
-			<Text>Może formować Korpusy (Idea Najemnictwa) i Armie (Idea Nacjonalizmu) wcześniej. Otrzymuje dodatkowe +3 [ICON_STRENGTH] Podstawowej siły ataku dla Korpusów i Armii przy odkryciu idei nacjonalizmu, zwiększającej się do +5 [ICON_STRENGTH] Podstawowej siły ataku przy odkryciu idei Mobilizacji.</Text>
+			<Text>Może formować [ICON_CORPS] korpusy po odkryciu idei [COLOR:212,115,212,255]najemników[ENDCOLOR] i [ICON_ARMY] armie po odkryciu idei [COLOR:212,115,212,255]nacjonalizmu[ENDCOLOR]. Korpusy i armie otrzymują +5 do podstawowej [ICON_STRENGTH] siły bojowej po odkryciu idei [COLOR:212,115,212,255]mobilizacji[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_MOMENT_CATEGORY_CULTURAL_BONUS_GOLDEN_AGE" Language="pl_PL">
 			<Text>Pióro, pędzel i głos – złota era:[NEWLINE][ICON_CivicBoosted] Inspiracje obniżają koszty idei o dodatkowe 10%. Wszystkie miasta otrzymują +2 do [ICON_CULTURE] kultury i +1 do [ICON_Gold] Złota za każdą wyspecjalizowaną dzielnicę. </Text>
@@ -463,6 +526,9 @@
 		<Replace Tag="LOC_ABILITY_FASCISM_ATTACK_BUFF_DESCRIPTION" Language="pl_PL">
 			<Text>+5 do [ICON_STRENGTH] siły bojowej podczas ataku dzięki faszyzmowi</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="pl_PL">
+			<Text>+1 punkt [ICON_MOVEMENT] ruchu dla jednostek walczących w zwarciu, zwalczających kawalerię i dystansowych z renesansu lub wcześniejszych epok, które rozpoczynają turę w promieniu jednego pola.</Text>
+		</Replace>
 		<Replace Tag="LOC_ABILITY_FASCISM_ATTACK_BUFF_MODIFIER_DESCRIPTION" Language="pl_PL">
 			<Text>+5 do [ICON_STRENGTH] siły bojowej dzięki faszyzmowi</Text>
 		</Replace>
@@ -471,6 +537,18 @@
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_AMBASSADOR_EMISSARY_DESCRIPTION" Language="pl_PL">
 			<Text>Inne miasta, które nie należą do ciebie i znajdują się w promieniu 9 pól zyskua +4 lojalności na turę w kierunku twojej cywilizacji.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL_DESC" Language="pl_PL">
+			<Text>Może zostać przydzielony do miasta-państwa, gdzie zapewnia 3 [ICON_ENVOY] emisariuszy. Przyjazne jednostki w granicach tego miasta-państwa zyskują +5 do [ICON_STRENGTH] siły bojowej.[NEWLINE]Po ustanowieniu w dowolnym mieście lub mieście-państwie [ICON_ENVOY] emisariusze wysłani do miasta-państwa liczą się podwójnie, jeśli masz aktywny [ICON_TRADEROUTE] szlak handlowy do tego miasta-państwa.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_DESC" Language="pl_PL">
+			<Text>+30% do [ICON_PRODUCTION] produkcji dzielnic biznesowych i dzielnic portowych w twoich miastach w promieniu 20 pól.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_DESC" Language="pl_PL">
+			<Text>+30% do [ICON_PRODUCTION] produkcji budowli w dzielnicach biznesowych, dzielnicach portowych i centrach miast w twoich miastach w promieniu 20 pól.</Text>
+		</Replace>
+		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_HEGEMONY_DESC" Language="pl_PL">
+			<Text>+2 [ICON_FAVOR] względów dyplomatycznych i +3 [ICON_InfluencePerTurn] punkty wpływu na turę za każde miasto-państwo, którego jesteś suzerenem.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_PARKS_RECREATION_DESCRIPTION" Language="pl_PL">
 			<Text>Po opracowaniu idei gier i rekreacji umożliwia stworzenie na płaskim terenie parku miejskiego. Jeden na miasto. +3 do [ICON_SCIENCE] nauki, +3 do [ICON_CULTURE], +3 do [ICON_GOLD], +1 [ICON_HOUSING] obszar mieszkalny, +1 [ICON_AMENITIES] udogodnienie i +2 do atrakcyjności.</Text>
@@ -523,11 +601,14 @@
 		<Replace Tag="LOC_IMPROVEMENT_FISHERY_DESCRIPTION" Language="pl_PL">
 			<Text>Odblokowuje zdolność budowniczych pozwalającą konstruować hodowle ryb.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności i dodatkowe +1, jeśli sąsiaduje z zasobem morskim. Można wybudować wyłącznie na polach wybrzeża.</Text>
 		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_QUARRY_DESCRIPTION" Language="pl_PL">
+			<Text>Odblokowuje zdolność budowniczych pozwalającą tworzyć kamieniołomy.[NEWLINE][NEWLINE]+1 do [ICON_PRODUCTION] produkcji (dodatkowe +1 do [ICON_PRODUCTION] produkcji na płaskich polach). +1 do [ICON_PRODUCTION] produkcji po opracowaniu technologii [COLOR_FLOAT_SCIENCE]inżynierii wojskowej[ENDCOLOR] i +2 do [ICON_PRODUCTION] produkcji po opracowaniu technologii [COLOR_FLOAT_SCIENCE]techniki rakietowej[ENDCOLOR]. -1 do atrakcyjności sąsiednich pól. Można budować tylko na odpowiednich zasobach podstawowych lub luksusowych (kamień, marmur, gips).</Text>
+		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_FISHING_BOATS_DESCRIPTION" Language="pl_PL">
 			<Text>Odblokowuje zdolność budowniczych pozwalającą konstruować łodzie rybackie.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności i +1 do [ICON_PRODUCTION] produkcji. Można budować je tylko na odpowiednich zasobach.[NEWLINE][NEWLINE]Jeśli powstaną na zasobie luksusowym, miasto będzie mogło korzystać z tego zasobu.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_DISCIPLINE_DESCRIPTION" Language="pl_PL">
-			<Text>+10 do [ICON_Strength] siły bojowej jednostki podczas walki z barbarzyńcami.</Text>
+			<Text>+1 do zasięgu widzenia jednostek zwiadowczych (od tury następującej po umieszczeniu tej karty).[NEWLINE]+10 do [ICON_STRENGTH] siły bojowej jednostki podczas walki z barbarzyńcami.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION_XP2" Language="pl_PL">
 			<Text>+4 do [ICON_PRODUCTION] produkcji i +4 do [ICON_FOOD] żywności dzięki krajowym [ICON_TradeRoute] szlakom handlowym.</Text>
@@ -548,10 +629,10 @@
 			<Text>+5 do [ICON_STRENGTH] siły bojowej podczas ataku jednostek dystansowych i walczących w zwarciu.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_GRAPE_SHOT_DESCRIPTION" Language="pl_PL">
-			<Text>+7 do [ICON_BOMBARD] siły bombardowania przeciw jednostkom lądowym.</Text>
+			<Text>+5 do [ICON_BOMBARD] siły bombardowania przeciw jednostkom lądowym.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_SHRAPNEL_DESCRIPTION" Language="pl_PL">
-			<Text>+10 do [ICON_BOMBARD] siły bombardowania przeciw jednostkom lądowym.</Text>
+			<Text>+7 do [ICON_BOMBARD] siły bombardowania przeciw jednostkom lądowym.</Text>
 		</Replace>
 		<Replace Tag="LOC_BELIEF_CROSS_CULTURAL_DIALOGUE_DESCRIPTION" Language="pl_PL">
 			<Text>+1 do [ICON_SCIENCE] nauki za każdych 3 wyznawców religii w innych cywilizacjach.</Text>
@@ -739,8 +820,17 @@
 		<Replace Tag="LOC_BUILDING_HUEY_TEOCALLI_DESCRIPTION" Language="pl_PL">
 			<Text>+1 [ICON_AMENITIES] udogodnienie z rozrywki za każde pole jeziora w promieniu jednego pola od Huey Teocalli. +1 do [ICON_FOOD] żywności, +1 do [ICON_PRODUCTION] produkcji i +2 do [ICON_CULTURE] kultiry za każde pole z jeziorem w twoim imperium. Można zbudować tylko na polu z jeziorem sąsiadującym z lądem.</Text>
 		</Replace>
+		<Replace Tag="LOC_BUILDING_JEBEL_BARKAL_EXPANSION2_DESCRIPTION" Language="pl_PL">
+			<Text>Daje 6 [ICON_RESOURCE_IRON] żelaza na turę. Ulepszone zasoby strategiczne w promieniu 4 pól od tego cudu zapewniają +1 [ICON_AMENITIES] udogodnienie i +1 do [ICON_PRODUCTION] produkcji.[NEWLINE][NEWLINE]Można wznieść wyłącznie na wzgórzach sąsiadujących z kopalnią żelaza.</Text>
+		</Replace>
 		<Replace Tag="LOC_BUILDING_ST_BASILS_CATHEDRAL_DESCRIPTION" Language="pl_PL">
 			<Text>Daje 1 [ICON_GreatWork_Relic] relikwię i 3 [ICON_GreatWork_Relic] miejsca na relikwie. +100% do [ICON_Tourism] turystyki religijnej z tego miasta. +1 do [ICON_FOOD] żywności, +1 do [ICON_PRODUCTION] produkcji i +1 do [ICON_CULTURE] kultury na wszystkich polach tundry należących do tego miasta. Można zbudować tylko w sąsiedztwie centrum miasta.</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_STATUE_OF_ZEUS_DESCRIPTION" Language="pl_PL">
+			<Text>Zapewnia 3 jednostki łuczników, 3 jednostki włóczników oraz taran. +25% do [ICON_PRODUCTION] produkcji jednostek zwalczania kawalerii.[NEWLINE][NEWLINE]Można wznieść wyłącznie na płaskim polu sąsiadującym z dzielnicą wojskową, w której znajdują się koszary.</Text>
+		</Replace>
+		<Replace Tag="LOC_BUILDING_TEMPLE_ARTEMIS_DESCRIPTION" Language="pl_PL">
+			<Text>Każdy obóz, pastwisko i plantacja w promieniu 3 pól od tego cudu zapewnia +1 [ICON_AMENITIES] udogodnienie. Można wznieść wyłącznie w sąsiedztwie obozu.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_VENETIAN_ARSENAL_DESCRIPTION" Language="pl_PL">
 			<Text>+100% do [ICON_PRODUCTION] produkcji jednostek morskich we wszystkich miastach. Można zbudować tylko przy wybrzeżu i w sąsiedztwie dzielnicy przemysłowej.</Text>
@@ -762,6 +852,15 @@
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_NAN_MADOL_DESCRIPTION" Language="pl_PL">
 			<Text>Dzielnice zbudowane na lub obok wybrzeża/jeziora zapewniają +1 do [ICON_CULTURE] kultury, a po odkryciu eksploracji zapewnia dodatkowe +1 [ICON_CULTURE] kultury.</Text>
+		</Replace>
+		<Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="pl_PL">
+			<Text>Twoi budowniczowie mogą wznosić teraz ulepszenie – klasztor.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności, +2 do [ICON_FAITH] wiary i +1 [ICON_HOUSING] obszar mieszkalny. +15 do leczenia PŻ dla przyjaznych jednostek religijnych znajdujących się na tym polu, które nie atakowały w tej turze.[NEWLINE][NEWLINE]+1 do [ICON_FAITH] wiary za każde 2 sąsiadujące dzielnice, zwiększone do +1 do [ICON_FAITH] wiary za każdą sąsiadującą dzielnicę po odkryciu idei [COLOR:212,115,212,255]zreformowanego Kościoła[ENDCOLOR]. Dodatkowy +1 [ICON_HOUSING] obszar mieszkalny po odkryciu idei [COLOR:212,115,212,255]kolonializmu[ENDCOLOR]. Zapewnia [ICON_TOURISM] turystykę równą [ICON_FAITH] wierze po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR].[NEWLINE][NEWLINE]Nie można zbudować obok innego klasztoru.</Text>
+		</Replace>
+		<Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="pl_PL">
+			<Text>Twoi budowniczowie mogą wznosić teraz ulepszenie – klasztor.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności, +2 do [ICON_FAITH] wiary i +1 [ICON_HOUSING] obszar mieszkalny. +15 do leczenia PŻ dla przyjaznych jednostek religijnych znajdujących się na tym polu, które nie atakowały w tej turze.[NEWLINE][NEWLINE]+1 do [ICON_FAITH] wiary za każde 2 sąsiadujące dzielnice, zwiększone do +1 do [ICON_FAITH] wiary za każdą sąsiadującą dzielnicę po odkryciu idei [COLOR:212,115,212,255]zreformowanego Kościoła[ENDCOLOR]. Dodatkowy +1 [ICON_HOUSING] obszar mieszkalny po odkryciu idei [COLOR:212,115,212,255]kolonializmu[ENDCOLOR]. Zapewnia [ICON_TOURISM] turystykę równą [ICON_FAITH] wierze po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR].[NEWLINE][NEWLINE]Nie można zbudować obok innego klasztoru.</Text>
+		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="pl_PL">
+			<Text>Twoi budowniczowie mogą wznosić teraz ulepszenie – klasztor.[NEWLINE][NEWLINE]+1 do [ICON_FOOD] żywności, +2 do [ICON_FAITH] wiary i +1 [ICON_HOUSING] obszar mieszkalny. +15 do leczenia PŻ dla przyjaznych jednostek religijnych znajdujących się na tym polu, które nie atakowały w tej turze.[NEWLINE][NEWLINE]+1 do [ICON_FAITH] wiary za każde 2 sąsiadujące dzielnice, zwiększone do +1 do [ICON_FAITH] wiary za każdą sąsiadującą dzielnicę po odkryciu idei [COLOR:212,115,212,255]zreformowanego Kościoła[ENDCOLOR]. Dodatkowy +1 [ICON_HOUSING] obszar mieszkalny po odkryciu idei [COLOR:212,115,212,255]kolonializmu[ENDCOLOR]. Zapewnia [ICON_TOURISM] turystykę równą [ICON_FAITH] wierze po opracowaniu technologii [COLOR_FLOAT_SCIENCE]lotu[ENDCOLOR].[NEWLINE][NEWLINE]Nie można zbudować obok innego klasztoru.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_LISBON_DESCRIPTION" Language="pl_PL">
 			<Text>Twoi kupcy są odporni na plądrowanie.</Text>
@@ -832,6 +931,9 @@
 		<Replace Tag="LOC_DISTRICT_IKANDA_DESCRIPTION" Language="pl_PL">
 			<Text>Unikalna dzielnica Zulusów zastępująca dzielnicę wojskową. Zapewnia +1 [ICON_Housing] obszar mieszkalny. Od razu po opracowaniu wymaganych idei lub technologii można budować korpusy i armię. Budynki w Ikandzie zapewniają +2 do [ICON_GOLD] złota i +1 do [ICON_CULTURE]. Przyśpiesza tworzenie korpusów i armii.</Text>
 		</Replace>
+		<Replace Tag="LOC_UNIT_MACHINE_GUN_DESCRIPTION" Language="pl_PL">
+			<Text>Jednostka dystansowa epoki atomu.</Text>
+		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_TREASURE_FLEET_DESCRIPTION" Language="pl_PL">
 			<Text>Możliwość budowy flot i armad wcześniej niż zwykle (najemnictwo i merkantylizm). Możliwość szybszego tworzenia flot i armad w miastach z stocznią.[NEWLINE][NEWLINE][ICON_TRADEROUTE] Szlaki handlowe otrzymują +3 do [ICON_GOLD] złota, +2 do [ICON_FAITH] wiary i +1 do [ICON_Production] produkcji. Zagraniczne szlaki handlowe biegnące przez wiele kontynentów podwajają tą premię. Miasta zakładane na obcym kontynencie zapewniaja +25% do [ICON_production] produkcji podczas budowy dzielnic i budynków dzielnicy portowej.</Text>
 		</Replace>
@@ -851,16 +953,19 @@
 			<Text>+5% do [ICON_Culture] kultury za każde miasto-państwo, którego jesteś suzerenem. Zapewnia 1 darmowego emisariusza po zbudowaniu amfiteatru.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_MONASTERIES_KING_EXPANSION2_DESCRIPTION" Language="pl_PL">
-			<Text>Dzielnice świątynne zapewniają premię do [ICON_Faith] Wiary, [ICON_Food] żywności i +2 do [ICON_Housing] obszarów mieszkalnych, jeśli zostaną umieszczone na polu z rzeką. Dzielnice świątynne uruchamiają bombę kulturową.</Text>
+			<Text>Dzielnice świątynne zapewniają +1 do [ICON_FOOD] żywności, +1 do [ICON_FAITH] wiary i +2 [ICON_HOUSING] obszary mieszkalne, jeśli zostaną umieszczone w sąsiedztwie rzeki. Dzielnice świątynne uruchamiają bombę kulturową po ukończeniu.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="pl_PL">
-			<Text>Jedno dodatkowe miejsce na doktrynę ekonomiczną w dowolnym ustroju. Założenie po raz pierwszy [ICON_TradingPost] punktu handlowego w mieście innej cywilizacji zapewnia losową [ICON_TechBoosted] eurekę i losową [ICON_CivicBoosted] inspirację.[NEWLINE]+1 do [ICON_Science] nauki o +1 do [ICON_Culture] kultury za każdy międzynarodowy szlak handlkowy</Text>
+			<Text>Jedno dodatkowe miejsce na doktrynę [COLOR:235,184,35,255]ekonomiczną[ENDCOLOR] w dowolnym [ICON_GOVERNMENT] ustroju.[NEWLINE]+1 do [ICON_SCIENCE] nauki i +1 do [ICON_CULTURE] kultury za każdy międzynarodowy szlak handlowy oraz +1 do [ICON_SCIENCE] nauki i +1 do [ICON_CULTURE] kultury za każde 25 pól przebytych na wszystkich szlakach handlowych.[NEWLINE][NEWLINE]Założenie po raz pierwszy [ICON_TRADINGPOST] punktu handlowego w mieście innej cywilizacji zapewnia losową [ICON_TechBoosted] eurekę i losową [ICON_CivicBoosted] inspirację.[NEWLINE][NEWLINE]Tylko Chiny: losowa [ICON_TechBoosted] eureka i [ICON_CivicBoosted] inspiracja po zwerbowaniu [ICON_GreatMerchant] wielkiego kupca lub [ICON_GreatAdmiral] wielkiego admirała.[NEWLINE][NEWLINE]Pola Wielkiego Muru sąsiadujące z innym polem Wielkiego Muru otrzymują +1 do [ICON_CULTURE] kultury.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_LAUTARO_ABILITY_DESCRIPTION_ALT" Language="pl_PL">
 			<Text>+3 do [ICON_Strength] siły bojowej w starciach z cywilizacjami, w których trwa złota albo heroiczna era. Jeśli jednostka Mapuczów pokona przeciwnika w granicach wrogiego miasta, lojalność tego miasta zmniejsza się o 15, w przypadku cywilizacji z złotą/heroiczną erą efekt ten jest podwajany.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_EXPANSION2_DESCRIPTION" Language="pl_PL">
-			<Text>Gdy budujesz cuda świata starożytnego i klasycznego, możesz wykorzystywać potencjał budowniczych, by pokryć 15% pierwotnego kosztu cudu.[NEWLINE]Wraz z technologią murarstwa odblokowywane są kanały.</Text>
+			<Text>Budowniczowie otrzymują dodatkowy [ICON_CHARGES] punkt potencjału. Gdy budujesz cuda świata starożytnego i klasycznego, możesz wykorzystywać [ICON_CHARGES] potencjał budowniczych, by pokryć 15% kosztu [ICON_PRODUCTION] produkcji cudu. +1 do [ICON_FOOD] żywności za każdy cud wzniesiony w danym mieście. Wraz z technologią [COLOR_FLOAT_SCIENCE]murarstwa[ENDCOLOR] odblokowywane są kanały.[NEWLINE][NEWLINE]Po ukończeniu cudu otrzymujesz losową [ICON_TechBoosted] eurekę i [ICON_CivicBoosted] inspirację z epoki tego cudu, jeśli są dostępne.[NEWLINE][NEWLINE]Pola Wielkiego Muru sąsiadujące z innym polem Wielkiego Muru otrzymują +3 do [ICON_FAITH] wiary.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="pl_PL">
+			<Text>Po odkryciu idei [COLOR:212,115,212,255]boskiego prawa[ENDCOLOR] otrzymujesz darmowego szpiega (maksymalna liczba posiadanych szpiegów również wzrasta o 1). Może nabywać szpiegów za [ICON_FAITH] wiarę. Wszyscy ofensywni szpiedzy działają, jakby mieli o 1 poziom doświadczenia więcej. Udana ofensywna operacja szpiegowska zapewnia ci 100% [ICON_SCIENCE] nauki, [ICON_CULTURE] kultury i [ICON_FAITH] wiary wygenerowanych przez zaatakowane miasto w danej turze.[NEWLINE][NEWLINE]Jednostki lądowe w promieniu 3 pól od jednostki zwiadowczej otrzymują +3 do [ICON_STRENGTH] siły bojowej.[NEWLINE][NEWLINE]Ukończenie budowli na placu rządowym lub w dzielnicy dyplomatycznej zapewnia losową [ICON_TechBoosted] eurekę i [ICON_CivicBoosted] inspirację.[NEWLINE][NEWLINE]Pola Wielkiego Muru sąsiadujące z innym polem Wielkiego Muru otrzymują +1 do [ICON_SCIENCE] nauki.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_TRAIT_MAPUCHE_DESCRIPTION" Language="pl_PL">
 			<Text>+5 do [ICON_Strength] siły bojowej w starciach z cywilizacjami, w których imperiach trwa złota era.</Text>
@@ -1192,6 +1297,108 @@
 		<Replace Tag="LOC_WORLD_RANKINGS_DOMINATION_DETAILS" Language="pl_PL">
 			<Text>By osiągnąć zwycięstwo [COLOR:ResMilitaryLabelCS]DOMINACYJNE[ENDCOLOR], musisz podbić oryginalne [ICON_Capital] stolice każdej z cywilizacji.[NEWLINE][NEWLINE]Silna armia to podstawa.</Text>
 		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE_DESCRIPTION" Language="pl_PL">
+			<Text>+1 do [ICON_MOVEMENT] ruchu lądowych jednostek wojskowych (poza kawalerią) w promieniu 6 pól od hlaiwu.[NEWLINE]+1 do [ICON_MOVEMENT] ruchu osadników w promieniu 6 pól od świątyni.</Text>
+		</Replace>
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME" Language="pl_PL">
+			<Text>Subedej</Text>
+		</Replace>
+		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN_NAME" Language="pl_PL">
+			<Text>Albrecht von Wallenstein</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE" Language="pl_PL">
+			<Text>Ta dzielnica wojskowa i jej budowle generują +100% punktów [ICON_GreatGeneral] wielkiego generała.</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE" Language="pl_PL">
+			<Text>Natychmiast wznosi w tej dzielnicy koszary (jeśli w mieście nie ma stajni) i zbrojownię. Zbrojownie zapewniają +2 do [ICON_Production] produkcji.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_NAME" Language="pl_PL">
+			<Text>Filozofia polityczna</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="pl_PL">
+			<Text>+4 do [ICON_Strength] siły bojowej po odblokowaniu idei [COLOR:212,115,212,255]filozofii politycznej[ENDCOLOR].</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_EARTH_SATELLITE_DESCRIPTION" Language="pl_PL">
+			<Text>Projekt wyścigu kosmicznego, w którym na orbitę zostaje wystrzelony niewielki satelita. Odkrywa nieznane zakątki świata, daje jednorazową premię do [ICON_CULTURE] kultury równą pięciokrotności [ICON_SCIENCE] nauki generowanej na turę i stanowi pierwszy krok do zwycięstwa naukowego.</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_MARS_BASE_DESCRIPTION" Language="pl_PL">
+			<Text>Projekt wyścigu kosmicznego, którego celem jest założenie niewielkiej bazy na powierzchni Marsa. Zapewnia +1 poziom widoczności dyplomatycznej wobec wszystkich cywilizacji i stanowi trzeci krok ku osiągnięciu zwycięstwa naukowego.</Text>
+		</Replace>
+		<Replace Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION" Language="pl_PL">
+			<Text>Projekt wyścigu kosmicznego, którego celem jest podróż przez głęboką przestrzeń, z prędkością 1 roku świetlnego na turę, by zasiedlić ludźmi inny system gwiezdny. Po ukończeniu zapewnia 3000 [ICON_GOLD] złota. Gdy dotrze do celu, zapewni swym twórcom zwycięstwo naukowe. Może być przyśpieszany przez inne projekty.</Text>
+		</Replace>
+		<Replace Tag="LOC_VIZSOURCE_BBG_MARS_BASE" Language="pl_PL">
+			<Text>Projekt ekspedycji marsjańskiej</Text>
+		</Replace>
+		<Replace Tag="LOC_VIZSOURCE_ACTION_BBG_MARS_BASE" Language="pl_PL">
+			<Text>Ukończ projekt ekspedycji marsjańskiej.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_NAME" Language="pl_PL">
+			<Text>Szkolenie podstawowe|Szkolenia podstawowego|Szkoleniu podstawowemu|Szkolenie podstawowe|Szkoleniem podstawowym|Szkoleniu podstawowym|szkolenie podstawowe|szkolenia podstawowego|szkoleniu podstawowemu|szkolenie podstawowe|szkoleniem podstawowym|szkoleniu podstawowym</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_DESCRIPTION" Language="pl_PL">
+			<Text>Koszt utrzymania jednostek zmniejszony o 1 [ICON_GOLD] złota na turę za każdą jednostkę.[NEWLINE]+100% doświadczenia dla jednostek zwiadowczych.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_NAME" Language="pl_PL">
+			<Text>Dyscyplina</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_DESC" Language="pl_PL">
+			<Text>Dyscyplina: +1 do zasięgu widzenia.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME" Language="pl_PL">
+			<Text>Budyka</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="pl_PL">
+			<Text>-1 punkt potencjału budowlanego (zapewniony przez Budykę).</Text>
+		</Replace>
+		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="pl_PL">
+			<Text>Możliwość wykonania ruchu po ataku. Ignoruje strefę kontroli.</Text>
+		</Replace>
+		<Replace Tag="LOC_PROMOTION_TORTOISE_DESCRIPTION" Language="pl_PL">
+			<Text>+7 do [ICON_Strength] siły bojowej podczas obrony przed atakami dystansowymi.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SIEGE_RANGED_DEFENSE_NAME" Language="pl_PL">
+			<Text>Obrona oblężnicza</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="pl_PL">
+			<Text>Średniowieczna jednostka wsparcia. Gdy sąsiaduje z miastem, atakujące jednostki walczące w zwarciu i zwalczające kawalerię zadają pełne obrażenia murom miasta. Nie działa na miasta z renesansowymi murami. Nieskuteczna przeciwko obronie miejskiej. +1 punkt [ICON_MOVEMENT] ruchu dla jednostek walczących w zwarciu, zwalczających kawalerię i dystansowych z renesansu lub wcześniejszych epok, które rozpoczynają turę w promieniu jednego pola.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_NAME" Language="pl_PL">
+			<Text>Logistyka oblężnicza|Logistyki oblężniczej|Logistyce oblężniczej|Logistykę oblężniczą|Logistyką oblężniczą|Logistyce oblężniczej|logistyka oblężnicza|logistyki oblężniczej|logistyce oblężniczej|logistykę oblężniczą|logistyką oblężniczą|logistyce oblężniczej</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_DESCRIPTION" Language="pl_PL">
+			<Text>+50% do [ICON_PRODUCTION] produkcji jednostek wsparcia z epoki klasycznej i wcześniejszych (taran i inżynier wojskowy).</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_NAME" Language="pl_PL">
+			<Text>Logistyka wojskowa|Logistyki wojskowej|Logistyce wojskowej|Logistykę wojskową|Logistyką wojskową|Logistyce wojskowej|logistyka wojskowa|logistyki wojskowej|logistyce wojskowej|logistykę wojskową|logistyką wojskową|logistyce wojskowej</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_DESCRIPTION" Language="pl_PL">
+			<Text>+50% do [ICON_PRODUCTION] produkcji jednostek wsparcia z epoki przemysłowej i wcześniejszych (taran, inżynier wojskowy, wieża oblężnicza i medyk).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GENGHIS_KHAN_CAVALRY_BONUS_ERA_PREVIEW" Language="pl_PL">
+			<Text>+{1_Amount} Mongolska horda (epoka)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION" Language="pl_PL">
+			<Text>+1 do [ICON_Strength] siły bojowej (+2 od epoki średniowiecza, +3 od epoki przemysłowej).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_BARBAROSSA_HANSA_HOLY_SITE_PROD_DESC" Language="pl_PL">
+			<Text>+{1_num} do [ICON_PRODUCTION] produkcji za sąsiadujące dzielnice świątynne.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_NAME" Language="pl_PL">
+			<Text>Krzyżacy|Krzyżaków|Krzyżakom|Krzyżaków|Krzyżakami|Krzyżakach|krzyżacy|krzyżaków|krzyżakom|krzyżaków|krzyżakami|krzyżakach</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION" Language="pl_PL">
+			<Text>Dostępna wyłącznie dla Fryderyka Barbarossy średniowieczna jednostka walcząca w zwarciu, zastępująca ciężką piechotę. Silniejsza niż ciężka piechota. +2 do [ICON_Strength] siły bojowej na terytorium wrogiego miasta wyznającego twoją [ICON_RELIGION] religię.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME" Language="pl_PL">
+			<Text>Zapał krzyżowca</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC" Language="pl_PL">
+			<Text>+2 do [ICON_Strength] siły bojowej na terytorium wrogiego miasta wyznającego twoją [ICON_RELIGION] religię.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="pl_PL">
+			<Text>Zapał krzyżowca: +{1_Amount}</Text>
+		</Replace>
 		<Replace Tag="LOC_UNIT_ENGLISH_REDCOAT_DESCRIPTION" Language="pl_PL">
 			<Text>Jednostka epoki przemysłowej dostępna wyłącznie dla Anglii, gdy jej przywódczynią jest Wiktoria. +5 do [ICON_Strength] siły bojowej podczas walki na kontynencie innym niż ten, na którym znajduje się twoja stolica. Brak kosztu wyokrętowania.</Text>
 		</Replace>
@@ -1226,7 +1433,7 @@
 			<Text>+2 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] szlak handlowy wychodzący z tego miasta.[NEWLINE]+1 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] szlak handlowy przychodzący do tego miasta.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION" Language="pl_PL">
-			<Text>Unikalna budowla Imperium Osmańskiego. Zapewnia 1 dodatkowy zasób strategiczny na każdy typ zasobów strategicznych ulepszonych przez to miasto, w którym się znajduje. Daje 1 [ICON_AMENITIES] udogodnienie na każdy zasób luksusowy ulepszony przez miasto, w którym się znajduje.[NEWLINE]+2 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] wychodzący z tego miasta.[NEWLINE]+1 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] szlak handlowy przychodzący do tego miasta.[NEWLINE]+1 do limitu [ICON_TRADEROUTE] szlaków handlowych.</Text>
+			<Text>Unikalna budowla Imperium Osmańskiego zastępująca bank, dostępna po odkryciu idei [COLOR:212,115,212,255]gildii[ENDCOLOR]. Zapewnia 1 dodatkowy zasób strategiczny na każdy typ zasobów strategicznych ulepszonych przez to miasto. Daje +1 [ICON_AMENITIES] udogodnienie na każdy zasób luksusowy ulepszony przez to miasto. Przy pierwszym wzniesieniu zapewnia tytuł [ICON_GOVERNOR] gubernatora.[NEWLINE]+1 do limitu [ICON_TRADEROUTE] szlaków handlowych po opracowaniu technologii [COLOR_FLOAT_SCIENCE]bankowości[ENDCOLOR].[NEWLINE]+6 do [ICON_GOLD] złota.[NEWLINE]+2 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] szlak handlowy wychodzący z tego miasta.[NEWLINE]+1 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] szlak handlowy przychodzący do tego miasta.[NEWLINE]+2 punkty [ICON_GreatMerchant] wielkiego kupca na turę.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_BUILDING_STOCK_EXCHANGE_DESCRIPTION" Language="pl_PL">
 			<Text>+4 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] szlak handlowy wychodzący z tego miasta.[NEWLINE]+2 do [ICON_GOLD] złota za każdy [ICON_TRADEROUTE] szlak handlowy przychodzący do tego miasta.</Text>
@@ -1257,6 +1464,9 @@
 		</Replace>
 		<Replace Tag="LOC_POLICY_PRAETORIUM_DESCRIPTION" Language="pl_PL">
 			<Text>[ICON_Governor] Gubernatorzy zapewniają swym miastom +4 do lojalności na turę.</Text>
+		</Replace>
+		<Replace Tag="LOC_GREATPERSON_BOUDICA_ACTIVE" Language="pl_PL">
+			<Text>Tworzy inżyniera wojskowego (2 punkty potencjału budowlanego) w twojej [ICON_CAPITAL] stolicy.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_COMMUNICATIONS_OFFICE_DESCRIPTION" Language="pl_PL">
 			<Text>[ICON_Governor] Gubernatorzy zapewniają swym miastom +2 do lojalności na turę za każdy posiadany awans.</Text>

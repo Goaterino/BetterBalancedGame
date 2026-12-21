@@ -248,7 +248,7 @@
 		</Replace>
 		<!-- = leader ability (Theodora) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="en_US">
-			<Text>After researching [COLOR:212,115,212,255]Political Philosophy[ENDCOLOR], Holy Sites provide +1 [ICON_CULTURE] Culture for each adjacent district (+2 with [COLOR:212,115,212,255]Civil Engineering[ENDCOLOR]). Farms provide a +1 [ICON_FAITH] Faith adjacency to Hippodromes and Holy Sites.</Text>
+			<Text>After unlocking [COLOR:212,115,212,255]Political Philosophy[ENDCOLOR], Holy Sites provide +1 [ICON_CULTURE] Culture for each adjacent district (+2 with [COLOR:212,115,212,255]Civil Engineering[ENDCOLOR]). Farms provide a +1 [ICON_FAITH] Faith adjacency to Hippodromes and Holy Sites.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_THEODORA_HOLYSITE_CULTURE" Language="en_US">
 			<Text>+{1_num} [ICON_CULTURE] Culture from the adjacent {1_Num : plural 1?district; other?districts;}.</Text>
@@ -337,7 +337,7 @@
 		</Replace>
 		<!-- = leader ability (Wu Zetian) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="en_US">
-			<Text>Receive a free spy (and extra spy capacity) after discovering [COLOR:212,115,212,255]Divine Right[ENDCOLOR]. Can purchase Spies with [ICON_FAITH] Faith. All offensive Spies operate at 1 level higher. Whenever an offensive spy mission is successful, you also gain 100% of the [ICON_SCIENCE] Science, [ICON_CULTURE] Culture, and [ICON_FAITH] Faith that the targeted city earned that turn.[NEWLINE][NEWLINE]Land units within 3 tiles of a Recon unit receive +3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]When completing a Government Plaza building or Diplomatic Quarter building receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration.</Text>
+			<Text>Receive a free spy (and extra spy capacity) after discovering [COLOR:212,115,212,255]Divine Right[ENDCOLOR]. Can purchase Spies with [ICON_FAITH] Faith. All offensive Spies operate at 1 level higher. Whenever an offensive spy mission is successful, you also gain 100% of the [ICON_SCIENCE] Science, [ICON_CULTURE] Culture, and [ICON_FAITH] Faith that the targeted city earned that turn.[NEWLINE][NEWLINE]Land units within 3 tiles of a Recon unit receive +3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]When completing a Government Plaza building or Diplomatic Quarter building receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration.[NEWLINE][NEWLINE]Great Wall tiles adjacent to another Great Wall tile receive +1 [ICON_SCIENCE] Science.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_RECON_ABILITY_PREVIEW" Language="en_US">
 			<Text>Nearby Recon unit: +3</Text>
@@ -515,7 +515,7 @@
 		</Row>
 		<!-- = leader ability (Victoria - Age of Steam) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="en_US">
-			<Text>+5% [ICON_PRODUCTION] Production in Cities for each Factory and Power Plant in that city.Industrial Zones receive standard adjacency from Royal Navy Dockyards. +20% [ICON_PRODUCTION] Production towards Industrial Zone buildings.[NEWLINE]+1 [ICON_PRODUCTION] Production to all improved Strategic Resources with [COLOR:212,115,212,255]Early Empire[ENDCOLOR].[NEWLINE]Lighthouse grants +1 [ICON_GREATENGINEER] Great Engineer point per turn.</Text>
+			<Text>+5% [ICON_PRODUCTION] Production in Cities for each Factory and Power Plant in that city. Industrial Zones receive standard adjacency from Royal Navy Dockyards. +20% [ICON_PRODUCTION] Production towards Industrial Zone buildings.[NEWLINE]+1 [ICON_PRODUCTION] Production to all improved Strategic Resources with [COLOR:212,115,212,255]Early Empire[ENDCOLOR].[NEWLINE]Lighthouse grants +1 [ICON_GREATENGINEER] Great Engineer point per turn.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_AOS_ADJENCY_IZ_RND_DESC" Language="en_US">
 			<Text>+{1_num} [ICON_PRODUCTION] Production per adjacent Royal Navy Dockyard.</Text>
@@ -707,7 +707,7 @@
 
 		<!-- = leader ability (Ludwig II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="en_US"> <!-- add icon -->
-			<Text>Wonders (complete and incomplete) receive +1 [ICON_CULTURE] Culture for every adjacent [ICON_DISTRICT] District as adjacency bonus (+2 after Diplomatic Service). All [ICON_CULTURE] Culture adjacencies provide [ICON_TOURISM] Tourism with Castles. Commercial Hubs trigger a Culture Bomb.[NEWLINE]Hansa receives major adjacency bonus from Commercial Hubs.</Text>
+			<Text>Wonders (complete and incomplete) receive +1 [ICON_CULTURE] Culture for every adjacent [ICON_DISTRICT] District as adjacency bonus (+2 with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR]). All [ICON_CULTURE] Culture adjacencies provide [ICON_TOURISM] Tourism with Castles. Commercial Hubs trigger a Culture Bomb.[NEWLINE]Hansa receives major adjacency bonus from Commercial Hubs.</Text>
 		</Replace>
 		<!-- = unique district (Hansa) = -->
 		<Replace Tag="LOC_DISTRICT_HANSA_EXPANSION2_DESCRIPTION" Language="en_US">
@@ -1011,7 +1011,7 @@
 		<!-- == KUBLAI (LEADER) == -->
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="en_US">
-			<Text>One extra [COLOR:235,184,35,255]Economic[ENDCOLOR] policy slot in any [ICON_GOVERNMENT] government.[NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international trade route and +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture for each 25 tiles traveled on all trade routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time.[NEWLINE][NEWLINE]China only: receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration after recruiting a [ICON_GreatMerchant] Great Merchant or a [ICON_GreatAdmiral] Great Admiral.</Text>
+			<Text>One extra [COLOR:235,184,35,255]Economic[ENDCOLOR] policy slot in any [ICON_GOVERNMENT] government.[NEWLINE]+1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture per international trade route and +1 [ICON_SCIENCE] Science and +1 [ICON_CULTURE] Culture for each 25 tiles traveled on all trade routes.[NEWLINE][NEWLINE]Receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration when establishing a [ICON_TRADINGPOST] Trading Post in another Civilization's city for the first time.[NEWLINE][NEWLINE]China only: receive a random [ICON_TechBoosted] Eureka and [ICON_CivicBoosted] Inspiration after recruiting a [ICON_GreatMerchant] Great Merchant or a [ICON_GreatAdmiral] Great Admiral.[NEWLINE][NEWLINE]Great Wall tiles adjacent to another Great Wall tile receive +1 [ICON_CULTURE] Culture.</Text>
 		</Replace>
 		
 
@@ -1334,7 +1334,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="en_US">
-			<Text>Persian unique builder improvement unlocked with [COLOR:212,115,212,255]Early Empire[ENDCOLOR]. Cannot be built on Snow tiles, Tundra tiles or Floodplains. Cannot be build next to another Pairidaeza.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_PRODUCTION] Production with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent City Center, Holy Site, Campus, and Theater Square.[NEWLINE]+1 [ICON_GOLD] Gold for each adjacent City Center, Commercial Hub, Harbor, and Industrial Zone.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE]Provides [ICON_TOURISM] Tourism after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
+			<Text>Persian unique builder improvement unlocked with [COLOR:212,115,212,255]Early Empire[ENDCOLOR]. Cannot be built on Snow tiles, Tundra tiles or Floodplains. Cannot be built next to another Pairidaeza.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_HOUSING] Housing.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_PRODUCTION] Production with [COLOR:212,115,212,255]Diplomatic Service[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] Culture for each adjacent City Center, Holy Site, Campus, and Theater Square.[NEWLINE]+1 [ICON_GOLD] Gold for each adjacent City Center, Commercial Hub, Harbor, and Industrial Zone.[NEWLINE]+1 Appeal to adjacent tiles.[NEWLINE]Provides [ICON_TOURISM] Tourism after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].</Text>
 		</Replace>
 		
 
@@ -1469,7 +1469,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="en_US">
-			<Text>Scottish unique builder improvement unlocked with [COLOR:212,115,212,255]Games and Recreation[ENDCOLOR]. Cannot be placed on Desert or Desert Hills. One per City. Tiles with Golf Courses cannot be swapped.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_AMENITIES] Amenity.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold if adjacent to a City Center.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_AMENITIES] Amenity if adjacent to an Entertainment Complex.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold with Enlightenment.[NEWLINE]+1 [ICON_AMENITIES] Amenity with [COLOR:212,115,212,255]Guilds[ENDCOLOR].[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production with [COLOR_FLOAT_SCIENCE]Industrialization[ENDCOLOR].[NEWLINE]+1 [ICON_HOUSING] Housing with [COLOR:212,115,212,255]Globalization[ENDCOLOR].[NEWLINE]+1 Appeal to adjacent tiles</Text>
+			<Text>Scottish unique builder improvement unlocked with [COLOR:212,115,212,255]Games and Recreation[ENDCOLOR]. Cannot be placed on Desert or Desert Hills. One per City. Tiles with Golf Courses cannot be swapped.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture, +2 [ICON_GOLD] Gold, +1 [ICON_AMENITIES] Amenity.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold if adjacent to a City Center.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_AMENITIES] Amenity if adjacent to an Entertainment Complex.[NEWLINE]+1 [ICON_CULTURE] Culture and +1 [ICON_GOLD] Gold with [COLOR:212,115,212,255]The Enlightenment[ENDCOLOR].[NEWLINE]+1 [ICON_AMENITIES] Amenity with [COLOR:212,115,212,255]Guilds[ENDCOLOR].[NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production with [COLOR_FLOAT_SCIENCE]Industrialization[ENDCOLOR].[NEWLINE]+1 [ICON_HOUSING] Housing with [COLOR:212,115,212,255]Globalization[ENDCOLOR].[NEWLINE]+1 Appeal to adjacent tiles.</Text>
 		</Replace>
 
 
@@ -2056,7 +2056,7 @@
 			<Text>Battlefield Medicine (Siege Tower)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="en_US">
-			<Text>+1 [ICON_MOVEMENT] Movement for the player's medieval or earlier melee, anti-cavalry, and ranged units that start their turn within a one-square radius.</Text>
+			<Text>+1 [ICON_MOVEMENT] Movement for the player's Renaissance era or earlier melee, anti-cavalry, and ranged units that start their turn within a one-square radius.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_MEDIC_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_NAME" Language="en_US">
 			<Text>Battlefield Medicine (Medic)</Text>
@@ -2130,7 +2130,7 @@
 			<Text>Arrival of Strangers</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL_DESC" Language="en_US"> <!-- M0 -->
-			<Text>May be assigned to a City-State, where it provides 3 [ICON_ENVOY] Envoys. Friendly units inside this City-State borders gain +5 [ICON_STRENGTH] Combat strength.[NEWLINE]When established in any city or City-state, envoys sent to City-states count as two if you have an active [ICON_TRADEROUTE] Traderoute to that City-state.</Text>
+			<Text>May be assigned to a City-State, where it provides 3 [ICON_ENVOY] Envoys. Friendly units inside this City-State's borders gain +5 [ICON_STRENGTH] Combat Strength.[NEWLINE]When established in any city or City-State, [ICON_ENVOY] Envoys sent to a City-State count as two if you have an active [ICON_TRADEROUTE] Trade Route to that City-State.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_NAME" Language="en_US"> <!-- L1 -->
 			<Text>Waka Outpost</Text>
@@ -3161,13 +3161,13 @@
 			<Text>Unlocks the Builder ability to construct a Monastery.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith. +15 HP healing for friendly religious unit on this tile that has not attacked this turn. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>		
 		<Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="en_US">
-			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
+			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food, +2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
+			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food, +2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food and +1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
+			<Text>Your Builders can now make Monastery improvements.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food, +2 [ICON_FAITH] Faith and +1 [ICON_HOUSING] Housing. +15 HP healing for friendly religious unit on this tile that has not attacked this turn.[NEWLINE][NEWLINE]+1 [ICON_FAITH] Faith for every 2 adjacent districts, increasing to +1 [ICON_FAITH] Faith for each adjacent district at [COLOR:212,115,212,255]Reformed Church[ENDCOLOR]. Additional +1 [ICON_HOUSING] Housing with the [COLOR:212,115,212,255]Colonialism[ENDCOLOR] civic. Provides [ICON_TOURISM] Tourism equal to [ICON_FAITH] Faith after researching [COLOR_FLOAT_SCIENCE]Flight[ENDCOLOR].[NEWLINE][NEWLINE]Cannot be built next to another Monastery.</Text>
 		</Replace>		
 		<!-- = Chinguetti = -->
 		<Replace Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS" Language="en_US">
@@ -4802,7 +4802,7 @@
 		</Replace>
 
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_MOVEMENT] Movement for non cavalry land military units in a 6 tiles radius from a Hlaiw.[NEWLINE]+1 [ICON_MOVEMENT] Movement for Settlers in a 6 tiles radius from a Temple.</Text>
+			<Text>+1 [ICON_MOVEMENT] Movement for non-cavalry land military units within 6 tiles from a Hlaiw.[NEWLINE]+1 [ICON_MOVEMENT] Movement for Settlers within 6 tiles from a Temple.</Text>
 		</Replace>
 
 		<!-- POLAND -->		
@@ -4894,7 +4894,7 @@
 			<Text>Instantly builds a Barracks (if the city has no Stable) and an Armory in this district. Armories provide +2 [ICON_Production] Production.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_NAME" Language="en_US">
-			<Text>Philosophy</Text>
+			<Text>Political Philosophy</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="en_US">
 			<Text>+4 [ICON_Strength] Combat Strength after [COLOR:212,115,212,255]Political Philosophy[ENDCOLOR] is unlocked.</Text>
@@ -4909,10 +4909,10 @@
 			<Text>Space Race project which travels through deep space at 1 Light Year per turn to spread humankind to another star system. Grants 3000 [ICON_GOLD] Gold upon completion. Wins the Science Victory once it arrives. Can be sped up by other projects.</Text>
 		</Replace>
 		<Replace Tag="LOC_VIZSOURCE_BBG_MARS_BASE" Language="en_US">
-			<Text>Mars Base project</Text>
+			<Text>Mars Expedition project</Text>
 		</Replace>
 		<Replace Tag="LOC_VIZSOURCE_ACTION_BBG_MARS_BASE" Language="en_US">
-			<Text>Complete the Mars Base project.</Text>
+			<Text>Complete the Mars Expedition project.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_NAME" Language="en_US">
 			<Text>Basic Training</Text>
@@ -4924,7 +4924,7 @@
 			<Text>Discipline</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_DESC" Language="en_US">
-			<Text>+1 Sight from the Discipline policy card.</Text>
+			<Text>Discipline: +1 Sight.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME" Language="en_US">
 			<Text>Boudica</Text>
@@ -4942,7 +4942,7 @@
 			<Text>Siege Defense</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Medieval era support unit. When adjacent to a city, attacking melee and anti-cavalry units do full damage to the city's Walls. Does not affect cities with Renaissance Walls. Ineffective against Urban Defenses.</Text>
+			<Text>Medieval era support unit. When adjacent to a city, attacking melee and anti-cavalry units do full damage to the city's Walls. Does not affect cities with Renaissance Walls. Ineffective against Urban Defenses. +1 [ICON_MOVEMENT] Movement for the player's Renaissance era or earlier melee, anti-cavalry, and ranged units that start their turn within a one-square radius.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_NAME" Language="en_US">
 			<Text>Siege Logistics</Text>
@@ -4969,16 +4969,16 @@
 			<Text>Teutonic Knight</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION" Language="en_US">
-			<Text>Frederick Barbarossa unique Medieval era melee unit that replaces the Man-At-Arms. Stronger than the Man-At-Arms. +2 [ICON_Strength] Combat Strength when near an enemy city following your [ICON_RELIGION] Religion.</Text>
+			<Text>Frederick Barbarossa unique Medieval era melee unit that replaces the Man-At-Arms. Stronger than the Man-At-Arms. +2 [ICON_Strength] Combat Strength in the territory of an enemy city following your [ICON_RELIGION] Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME" Language="en_US">
 			<Text>Crusader Zeal</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC" Language="en_US">
-			<Text>+2 [ICON_Strength] Combat Strength when near an enemy city following your [ICON_RELIGION] Religion.</Text>
+			<Text>+2 [ICON_Strength] Combat Strength in the territory of an enemy city following your [ICON_RELIGION] Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="en_US">
-			<Text>+{1_Amount} Crusader Zeal</Text>
+			<Text>Crusader Zeal: +{1_Amount}</Text>
 		</Replace>
 	</LocalizedText>
 </GameData>

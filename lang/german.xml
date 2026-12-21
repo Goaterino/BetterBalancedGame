@@ -82,7 +82,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Abraham Lincoln - Emanzipationserklärung) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_LINCOLN_EXPANSION_DESCRIPTION" Language="de_DE">
-			<Text>+100% [ICON_PRODUCTION] Produktion für den Bau von [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-Bezirken und [ICON_DISTRICT_AQUEDUCT] Aquädukt-Bezirken.[NEWLINE][NEWLINE]+2 [ICON_AMENITIES] Annehmlichkeit und +3 [ICON_PRESSUREUP] Loyalität pro [ICON_TURN] Runde durch [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-Bezirke.[NEWLINE][NEWLINE]+2 [ICON_CULTURE] Kultur für [ICON_BUILDINGS] Gebäude in [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-Bezirken.[NEWLINE][NEWLINE]Nach jedem gebauten [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-Bezirk und dessen [ICON_BUILDINGS] Gebäuden, erhälst du eine kostenlose Nahkampf-[ICON_UNIT] Einheit, deren Ausbildung und Unterhalt keine Ressourcen benötigt.[NEWLINE][NEWLINE]Plantagen verursachen -2 [ICON_PRESSUREDOWN] Loyalität pro [ICON_TURN] Runde.</Text>
+			<Text>+100% [ICON_PRODUCTION] Produktion für den Bau von Industriegebiet- und Aquädukt-Bezirken.[NEWLINE]+2 [ICON_AMENITIES] Annehmlichkeiten und +3 Loyalität pro Runde durch Industriegebiet-Bezirke, +2 [ICON_CULTURE] Kultur für Gebäude in Industriegebiet-Bezirken.[NEWLINE]Nach jedem gebauten Industriegebiet-Bezirk und dessen Gebäuden erhältst du eine kostenlose Nahkampf-Einheit, deren Ausbildung und Unterhalt keine strategischen Ressourcen benötigt.[NEWLINE]-1 [ICON_GOLD] Gold Unterhaltskosten für alle Einheiten.[NEWLINE][NEWLINE]Plantagen verursachen -2 Loyalität pro Runde.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_LINCOLN_MELEE_UNITS_COMBAT_DESCRIPTION" Language="de_DE">
 			<Text>+5 [ICON_STRENGTH] Kampfstärke (Abraham Lincoln)</Text>
@@ -297,7 +297,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Theodora - Metanoia) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="de_DE">
-			<Text>+1 [ICON_FAITH] Glauben für [ICON_DISTRICT_ENTERTAINMENT] "Hippodrom"-Bezirke und [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirke, durch jeden angrenzenden "Bauernhof".[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Kultur für [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirke, durch jeden angrenzenden [ICON_DISTRICT] Bezirk, nach Erforschung der Ausrichtung "Politische Philosophie".</Text>
+			<Text>+1 [ICON_FAITH] Glauben für "Hippodrom"-Bezirke und Heilige Stätte-Bezirke durch jeden angrenzenden "Bauernhof".[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Kultur für Heilige Stätte-Bezirke durch jeden angrenzenden [ICON_DISTRICT] Bezirk nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Politische Philosophie[ENDCOLOR] (+2 nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Bauwesen[ENDCOLOR]).</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_THEODORA_HOLYSITE_CULTURE" Language="de_DE">
 			<Text>+{1_num} [ICON_CULTURE] Kultur durch angrenzende [ICON_DISTRICT] Bezirke.</Text>
@@ -345,7 +345,7 @@
 		</Replace>
 		<!-- = Unique improvement - Einzigartige Modernisierung (Eissporthalle) = -->
 		<Replace Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION" Language="de_DE">
-			<Text>Diese Modernisierung ist einzigartig für Kanada und deine Handwerker können sie durch den Verbrauch einer [ICON_CHARGES] Ladung, nach Erforschung der Ausrichtung "Diplomatischer Dienst" bauen:[NEWLINE][NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit.[NEWLINE]• +1 [ICON_CULTURE] Kultur durch jedes angrenzende Tundra-,Tundrahügel-, Schnee- und Schneehügelfeld.[NEWLINE]• +2 [ICON_FOOD] Nahrung und +2 [ICON_PRODUCTION] Produktion nach Erforschung der Ausrichtung "Profisport".[NEWLINE]• +4 [ICON_CULTURE] Kultur durch ein angrenzendes [ICON_DISTRICT_ENTERTAINMENT] Unterhaltungskomplex-Bezirk mit einem "Stadion".[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur, nach Erforschung der Technologie "Luftfahrt".[NEWLINE]• +2 Anziehungskraft für angrenzende Felder.[NEWLINE][NEWLINE]Es kann nur eine "Eissporthalle" pro [ICON_DISTRICT_CITY_CENTER] Stadt gebaut werden.[NEWLINE][NEWLINE]Kann nur auf Tundra-, Tundrahügel-, Schnee-, oder Schneehügelfeldern gebaut werden.</Text>
+			<Text>Diese Modernisierung ist einzigartig für Kanada und deine Handwerker können sie durch den Verbrauch einer Ladung, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Diplomatischer Dienst[ENDCOLOR] bauen.[NEWLINE][NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit.[NEWLINE]• +2 [ICON_FOOD] Nahrung und +2 [ICON_PRODUCTION] Produktion nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Profisport[ENDCOLOR].[NEWLINE]• +1 [ICON_CULTURE] Kultur durch jedes angrenzende Tundra-, Tundrahügel-, Schnee- und Schneehügelfeld.[NEWLINE]• +4 [ICON_CULTURE] Kultur, wenn angrenzend an ein "Stadion".[NEWLINE]• +2 [ICON_CULTURE] Kultur, wenn angrenzend an einen Unterhaltungskomplex-Bezirk, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Urbanisierung[ENDCOLOR].[NEWLINE][NEWLINE]+2 Anziehungskraft für angrenzende Felder.[NEWLINE]Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR].[NEWLINE][NEWLINE]Kann nur auf Tundra-, Tundrahügel-, Schnee- oder Schneehügelfeldern gebaut werden. Es kann nur eine "Eissporthalle" pro Stadt gebaut werden.</Text>
 		</Replace>
 		
 		<!-- == CHINA - CHINA == -->
@@ -355,7 +355,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit(Qin Shi Huang, Mandate of Heaven - Qin, Mandat des Himmels - Der erste Kaiser) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Jede [ICON_CHARGES] Ladung des Handwerkers kann dafür genutzt werden, 15% der Grundkosten für die [ICON_PRODUCTION] Produktion eines antiken oder klassischen [ICON_DISTRICT_WONDER] Weltwunders, der benötigten [ICON_PRODUCTION] Produktion hinzuzufügen und somit die Fertigstellung des [ICON_DISTRICT_WONDER] Weltwunders zu beschleunigen.[NEWLINE][NEWLINE]Handwerker erhalten eine zusätzliche [ICON_CHARGES] Ladung.[NEWLINE][NEWLINE]Jede [ICON_DISTRICT_CITY_CENTER] Stadt erhält +1 [ICON_FOOD] Nahrung durch jedes in ihr gebaute [ICON_DISTRICT_WONDER] Weltwunder.[NEWLINE][NEWLINE]Nach dem Abschluss eines [ICON_DISTRICT_WONDER] Weltwunders, erhältst du ein zufälliges [ICON_TechBoosted] Heureka und eine zufällige [ICON_CivicBoosted] Eingebung aus dem Zeitalter des [ICON_DISTRICT_WONDER] Weltwunders, sofern verfügbar.[NEWLINE][NEWLINE][ICON_DISTRICT_CANAL] Kanal-Bezirke werden nach Erforschung der Technologie "Steinmetzkunst" freigeschaltet.[NEWLINE][NEWLINE]+1 [ICON_FAITH] Glauben und +1 [ICON_GOLD] Gold für jede "Große Mauer", wenn sie an eine andere "Große Mauer" angrenzt.</Text>
+			<Text>Handwerker erhalten eine zusätzliche [ICON_CHARGES] Ladung. Jede [ICON_CHARGES] Ladung des Handwerkers kann dafür genutzt werden, 15% der [ICON_PRODUCTION] Produktionskosten eines antiken oder klassischen Weltwunders fertigzustellen.[NEWLINE][NEWLINE]Jede Stadt erhält +1 [ICON_FOOD] Nahrung durch jedes in ihr gebaute Weltwunder.[NEWLINE]Nach dem Abschluss eines Weltwunders erhältst du ein zufälliges [ICON_TECHBOOSTED] Heureka und eine zufällige [ICON_CIVICBOOSTED] Eingebung aus dem Zeitalter des Weltwunders, sofern verfügbar.[NEWLINE][NEWLINE]Kanal-Bezirke werden nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Steinmetzkunst[ENDCOLOR] freigeschaltet.[NEWLINE][NEWLINE]+3 [ICON_FAITH] Glauben für jede "Große Mauer", wenn sie an eine andere "Große Mauer" angrenzt.</Text>
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Qin Shi Huang, Unifier - Qin, Einiger - Sechsunddreißig Strategeme) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_QIN_ALT_DESCRIPTION" Language="de_DE">
@@ -376,7 +376,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Wu Zetian - Handbuch der Fallen) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="de_DE">
-			<Text>+1 Stufe für "Spione" bei offensiven Spionagemission.[NEWLINE][NEWLINE]"Spione" können mit [ICON_FAITH] Glauben gekauft werden.[NEWLINE][NEWLINE]Erhalte einen kostenlosen "Spion" und +1 Spion-Kapazität, nach Erforschung der Ausrichtung "Öffentliche Verwaltung".[NEWLINE][NEWLINE]Wenn eine offensive Spionagemission erfolgreich war, erhältst du 100% der Erträge von [ICON_FAITH] Glauben,[ICON_CULTURE] Kultur und [ICON_SCIENCE] Wissenschaft, welche die Ziel-[ICON_DISTRICT_CITY_CENTER] Stadt in dieser [ICON_TURN] Runde verdient hat.[NEWLINE][NEWLINE]+3 [ICON_STRENGTH] Kampfstärke für Land-[ICON_UNIT] Einheiten, die sich innerhalb von 3 Feldern um eine Aufklärungs-[ICON_UNIT] Einheit befinden.[NEWLINE][NEWLINE]Beim Abschluss eines [ICON_BUILDINGS] Gebäudes im [ICON_DISTRICT_GOVERNMENT] Regierungsplatz-Bezirk oder [ICON_DISTRICT] Diplomatenviertel-Bezirks, erhältst du ein zufälliges [ICON_TechBoosted] Heureka und eine zufällige [ICON_CivicBoosted] Eingebung.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Wissenschaft für jede "Große Mauer", wenn sie an eine andere "Große Mauer" angrenzt.</Text>
+			<Text>+1 Stufe für "Spione" bei offensiven Spionagemissionen. Wenn eine offensive Spionagemission erfolgreich war, erhältst du 100% der Erträge von [ICON_SCIENCE] Wissenschaft, [ICON_CULTURE] Kultur und [ICON_FAITH] Glauben, welche die Zielstadt in dieser Runde verdient hat.[NEWLINE][NEWLINE]Erhalte einen kostenlosen "Spion" und +1 Spion-Kapazität nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Göttliches Recht[ENDCOLOR]. "Spione" können mit [ICON_FAITH] Glauben gekauft werden.[NEWLINE][NEWLINE]+3 [ICON_STRENGTH] Kampfstärke für Land-Einheiten, die sich innerhalb von 3 Feldern um eine Aufklärungs-Einheit befinden.[NEWLINE][NEWLINE]Beim Abschluss eines Gebäudes im Regierungsplatz-Bezirk oder im Diplomatenviertel-Bezirk erhältst du ein zufälliges [ICON_TECHBOOSTED] Heureka und eine zufällige [ICON_CIVICBOOSTED] Eingebung.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Wissenschaft für jede "Große Mauer", wenn sie an eine andere "Große Mauer" angrenzt.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_RECON_ABILITY_PREVIEW" Language="de_DE">
 			<Text>Aufklärungs-[ICON_UNIT] Einheit in der Nähe: +3</Text>
@@ -463,7 +463,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Wilhelmina - Radio Oranje)= -->
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="de_DE">
-			<Text>Nationale [ICON_TradeRoute] Handelswege gewähren +2 [ICON_PRESSUREUP] Loyalität pro [ICON_TURN] Runde für die Ausgangs-[ICON_DISTRICT_CITY_CENTER] Stadt.[NEWLINE][NEWLINE]Eingehende und ausgehende internationale [ICON_TradeRoute] Handelswege gewähren den Niederlanden jeweils +2 [ICON_CULTURE] Kultur.[NEWLINE][NEWLINE][ICON_TradeRoute] Handelswege anderer Zivilisationen zu den Niederlanden, gewährt diesen Zivilisationen +1 [ICON_CULTURE] Kultur.[NEWLINE][NEWLINE]+3 [ICON_STRENGTH] Kampfstärke für Marine-[ICON_UNIT] Einheiten beim Verteidigen auf einem "Koog".[NEWLINE][NEWLINE]+1 [ICON_GREATADMIRAL] Großer Admiral-Punkte pro [ICON_TURN] Runde für [ICON_DISTRICT_CAMPUS] Campus-Bezirke.</Text>
+			<Text>+2 [ICON_CULTURE] Kultur für deine internationalen [ICON_TRADEROUTE] Handelswege.[NEWLINE]Internationale [ICON_TRADEROUTE] Handelswege anderer Zivilisationen zu deinen Städten gewähren dir +2 [ICON_CULTURE] Kultur und dem Absender +2 [ICON_CULTURE] Kultur.[NEWLINE]Nationale [ICON_TRADEROUTE] Handelswege gewähren +2 Loyalität pro Runde für die Ausgangsstadt.[NEWLINE][NEWLINE]+3 [ICON_STRENGTH] Kampfstärke für Marine-Einheiten beim Verteidigen auf einem "Koog".[NEWLINE][NEWLINE]+1 [ICON_GREATADMIRAL] Großer Admiral-Punkte pro Runde für Campus-Bezirke.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLDER_DEFENSIVE_CS" Language="de_DE">
 			<Text>+3 [ICON_STRENGTH] Kampfstärk beim Verteidigen auf einem "Koog" (Radio Oranje).</Text>
@@ -491,7 +491,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Ramses II - Abu Simbel) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="de_DE">
-			<Text>+15% [ICON_PRODUCTION] Produktion für den Bau von [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirken und [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-Bezirken, wenn die [ICON_DISTRICT_CITY_CENTER] Stadt angrenzend an einen Fluss gebaut wurde.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Produktion für [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirke, wenn sie angrenzend an einen Fluss gebaut wurden.[NEWLINE][NEWLINE]Erhält [ICON_CULTURE] Kultur entsprechend 10% der [ICON_PRODUCTION] Produktions-Kosten von fertiggestellten [ICON_BUILDINGS] Gebäuden (20%, wenn die [ICON_DISTRICT_CITY_CENTER] Stadt ein [ICON_DISTRICT_WONDER] Weltwunder besitzt).[NEWLINE][NEWLINE]Erhält [ICON_CULTURE] Kultur entsprechend 25% der [ICON_PRODUCTION] Produktions-Kosten von fertiggestellten [ICON_DISTRICT_WONDER] Weltwundern.</Text>
+			<Text>+15% [ICON_PRODUCTION] Produktion für den Bau von Heilige Stätte- und Industriegebiet-Bezirken, wenn die Stadt angrenzend an einen Fluss gegründet wurde.[NEWLINE]+1 [ICON_PRODUCTION] Produktion für Heilige Stätte-Bezirke, wenn sie angrenzend an einen Fluss gebaut wurden.[NEWLINE][NEWLINE]Erhält [ICON_CULTURE] Kultur entsprechend 10% der [ICON_PRODUCTION] Produktionskosten von fertiggestellten Gebäuden (20%, wenn die Stadt ein Weltwunder besitzt).[NEWLINE]Erhält [ICON_CULTURE] Kultur entsprechend 20% der [ICON_PRODUCTION] Produktionskosten von fertiggestellten Weltwundern.</Text>
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Cleopatra Ptolemaic, Kleopatra Ptolemäisch - Ankunft Hapis) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_CLEOPATRA_ALT_DESCRIPTION" Language="de_DE">
@@ -506,6 +506,9 @@
 		</Replace>
 		<Replace Tag="LOC_ABILITY_LIGHT_CHARIOT_DESCRIPTION" Language="de_DE">
 			<Text>+2 [ICON_MOVEMENT] Bewegung, wenn sie in offenem Gelände startet.</Text>
+		</Replace>
+		<Replace Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION" Language="de_DE">
+			<Text>Diese Modernisierung ist einzigartig für Ägypten und deine Handwerker können sie durch den Verbrauch einer Ladung, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Handwerkskunst[ENDCOLOR] bauen.[NEWLINE][NEWLINE]• +1 [ICON_CULTURE] Kultur und +1 [ICON_FAITH] Glauben.[NEWLINE]• +1 [ICON_FAITH] Glauben nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Göttliches Recht[ENDCOLOR].[NEWLINE]• +1 [ICON_CULTURE] Kultur nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Diplomatischer Dienst[ENDCOLOR].[NEWLINE]• +1 [ICON_FOOD] Nahrung auf Ebenenfeldern, +1 [ICON_PRODUCTION] Produktion auf Graslandfeldern.[NEWLINE]• +1 [ICON_CULTURE] Kultur auf Schwemmlandfeldern.[NEWLINE]• +1 [ICON_FAITH] Glauben und +1 [ICON_CULTURE] Kultur durch ein angrenzendes Weltwunder.[NEWLINE]• +1 [ICON_FOOD] Nahrung und +1 [ICON_PRODUCTION] Produktion auf Wüsten- oder Wüstenhügelfeldern (nicht Schwemmlandfelder).[NEWLINE]• +2 Anziehungskraft für angrenzende Felder.[NEWLINE][NEWLINE]Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR].[NEWLINE][NEWLINE]Kann nicht angrenzend an eine andere "Sphinx" gebaut werden. Kann nicht auf Schneefeldern gebaut werden.</Text>
 		</Replace>
 		<!-- = Unique improvement - Einzigartige Modernisierung (Sphinx) = -->
 		<Replace Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION" Language="de_DE">
@@ -532,7 +535,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Victoria Age of Steam - Victoria, Zeitalter des Dampfes - Dampfzeitalter) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="de_DE">
-			<Text>+20% [ICON_PRODUCTION] Produktion für den Bau von [ICON_BUILDINGS] Gebäuden in [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-Bezirken.[NEWLINE][NEWLINE]+5% [ICON_PRODUCTION] Produktion in [ICON_DISTRICT_CITY_CENTER] Städten für jede "Fabrik" und jedes "Kraftwerk".[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Produktion für [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-Bezirke, durch jedes angrenzende [ICON_DISTRICT_HARBOR] "Royal-Navy-Werft"-Bezirk.[NEWLINE][NEWLINE]+1 [ICON_GREATENGINEER] Großer Ingenieur-Punkte pro [ICON_TURN] Runde für jeden "Leuchtturm".[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Produktion für alle modernisierten strategischen Ressourcen.</Text>
+			<Text>+20% [ICON_PRODUCTION] Produktion für den Bau von Gebäuden in Industriegebiet-Bezirken.[NEWLINE]+5% [ICON_PRODUCTION] Produktion in Städten für jede "Fabrik" und jedes "Kraftwerk".[NEWLINE]+1 [ICON_PRODUCTION] Produktion für Industriegebiet-Bezirke durch jeden angrenzenden "Royal-Navy-Werft"-Bezirk.[NEWLINE][NEWLINE]+1 [ICON_GREATENGINEER] Großer Ingenieur-Punkte pro Runde für jeden "Leuchtturm".[NEWLINE]+1 [ICON_PRODUCTION] Produktion für alle modernisierten strategischen Ressourcen nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Frühes Reich[ENDCOLOR].</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_AOS_ADJENCY_IZ_RND_DESC" Language="de_DE">
 			<Text>+{1_num} [ICON_PRODUCTION] Produktion pro angrenzendes [ICON_DISTRICT_HARBOR] "Royal-Navy-Werft"-Bezirk (Zeitalter des Dampfes).</Text>
@@ -588,7 +591,7 @@
 		</Replace>
 		<!-- = Unique improvement - Einzigartige Modernisierung (Felskirche) = -->
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Diese Modernisierung ist einzigartig für Äthiopien und deine Handwerker können sie durch den Verbrauch einer [ICON_CHARGES] Ladung, nach Erforschung der Ausrichtung "Drama und Dichtung" bauen:[NEWLINE][NEWLINE]• +1 [ICON_FAITH] Glauben durch jedes angrenzende Berg- und Hügelfeld.[NEWLINE]• +1 Anziehungskraft für angrenzende Felder.[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie "Luftfahrt".[NEWLINE][NEWLINE]Kann nur auf Hügel- oder Vulkanerdefeldern gebaut werden.[NEWLINE]Kann nicht angrenzend an eine andere "Felsenkirche" gebaut werden.[NEWLINE]Kann durch Naturkatastrophen [ICON_PILLAGED] geplündert, aber nicht [ICON_RAZED] zerstört werden.</Text>
+			<Text>Diese Modernisierung ist einzigartig für Äthiopien und deine Handwerker können sie durch den Verbrauch einer Ladung, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Drama und Dichtung[ENDCOLOR] bauen.[NEWLINE][NEWLINE]• +1 [ICON_FOOD] Nahrung und +3 [ICON_FAITH] Glauben.[NEWLINE]• +1 [ICON_FAITH] Glauben nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Feudalismus[ENDCOLOR].[NEWLINE]• +1 [ICON_FAITH] Glauben nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Reformkirche[ENDCOLOR].[NEWLINE][NEWLINE]+1 Anziehungskraft für angrenzende Felder.[NEWLINE][NEWLINE]Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR].[NEWLINE][NEWLINE]Kann nur auf Hügel- oder Vulkanerdefeldern gebaut werden. Kann nicht angrenzend an eine andere "Felsenkirche" gebaut werden. Kann durch Naturkatastrophen geplündert, aber nicht zerstört werden.</Text>
 		</Replace>
 
 		<!-- == FRANCE - FRANKREICH == -->
@@ -651,10 +654,10 @@
 			<Text>Gallische Konföderation</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION" Language="de_DE">
-			<Text>+1 [ICON_CULTURE] Kultur für "Minen", nach Erforschung der Technologie "Bronzeverarbeitung".[NEWLINE][NEWLINE]+1 [ICON_InfluencePerTurn] Einfluss-Punkte pro [ICON_TURN] Runde für jede "Werkstatt".[NEWLINE][NEWLINE]+1 [ICON_STRENGTH] Kampfstärke für alle [ICON_UNIT] Einheiten von jedem Stadtstaat-Typ dessen Suzerän du bist.</Text>
+			<Text>+1 [ICON_CULTURE] Kultur für "Minen" nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Bronzeverarbeitung[ENDCOLOR].[NEWLINE][NEWLINE]+1 [ICON_ENVOY] Gesandter für jeden rekrutierten [ICON_GREATENGINEER] Großen Ingenieur.[NEWLINE]+1 [ICON_INFLUENCEPERTURN] Einflusspunkte pro Runde für jede "Werkstatt".</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION_DLC" Language="de_DE">
-			<Text>+1 [ICON_CULTURE] Kultur für "Minen", nach Erforschung der Technologie "Bronzeverarbeitung".[NEWLINE][NEWLINE]+1 [ICON_InfluencePerTurn] Einfluss-Punkte pro [ICON_TURN] Runde für jede "Werkstatt".[NEWLINE][NEWLINE]+1 [ICON_STRENGTH] Kampfstärke für alle [ICON_UNIT] Einheiten von jedem Stadtstaat-Typ dessen Suzerän du bist.</Text>
+			<Text>+1 [ICON_CULTURE] Kultur für "Minen" nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Bronzeverarbeitung[ENDCOLOR].[NEWLINE][NEWLINE]+1 [ICON_INFLUENCEPERTURN] Einflusspunkte pro Runde für jede "Werkstatt".[NEWLINE]+1 [ICON_ENVOY] Gesandter für jeden rekrutierten [ICON_GREATENGINEER] Großen Ingenieur.</Text>
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (Gaesate) = -->
 		<Replace Tag="LOC_UNIT_GAUL_GAESATAE_DESCRIPTION" Language="de_DE">
@@ -696,14 +699,14 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Friedrich Barbarossa - Kaiser des Heiligen Römischen Reiches) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION" Language="de_DE">
-			<Text>Ein zusätzlicher Militärpolitik-Platz in jeder [ICON_GOVERNMENT] Regierung.[NEWLINE][NEWLINE]+7 [ICON_STRENGTH] Kampfstärke gegen Stadtstaaten und einzigartige [ICON_UNIT] Einheiten.[NEWLINE][NEWLINE]+2 [ICON_PRODUCTION] Produktion für [ICON_DISTRICT_INDUSTRIAL_ZONE] "Hanse"-Bezirke, durch jeden angrenzenden [ICON_DISTRICT_ENCAMPMENT] Lager-Bezirk.[NEWLINE][NEWLINE]Kann die einzigartige [ICON_UNIT] Einheit "Tiger I", nach Erforschung der Technologie "Verbrennungsmotor", rekrutieren.</Text>
+			<Text>Ein zusätzlicher Politikplatz vom Typ [COLOR:217,67,67,255]Militär[ENDCOLOR] in jeder [ICON_GOVERNMENT] Regierung.[NEWLINE][NEWLINE]+7 [ICON_STRENGTH] Kampfstärke gegen Stadtstaaten und einzigartige Einheiten.[NEWLINE][NEWLINE]+2 [ICON_PRODUCTION] Produktion für "Hanse"-Bezirke durch jeden angrenzenden Heilige Stätte-Bezirk.[NEWLINE]Heilige Stätte-Bezirke gewähren +1 [ICON_FAITH] Glauben im Stadtzentrum für jede angrenzende Ressource (die Ressourcenfelder müssen nicht bewirtschaftet werden). Erhält die einzigartige Einheit "Deutschritter".</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_COMBAT_VS_CITY_STATES_DESCRIPTION" Language="de_DE">
 			<Text>+7 [ICON_STRENGTH] Kampfstärke gegen Stadtstaaten und einzigartige [ICON_UNIT] Einheiten (Friedrich Barbarossa).</Text>
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Ludwig II - Schwanenkönig) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="de_DE">
-			<Text>Im Bau befindliche oder fertiggestellte [ICON_DISTRICT_WONDER] Weltwunder erhalten +1 [ICON_CULTURE] Kultur durch jeden angrenzenden [ICON_DISTRICT] Bezirk.[NEWLINE][NEWLINE]Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur-Nachbarschaftsboni, nach Erforschung der Technologie "Burgen".[NEWLINE][NEWLINE]+2 [ICON_PRODUCTION] Produktion für [ICON_DISTRICT_INDUSTRIAL_ZONE] "Hanse"-Bezirke, durch jeden angrenzenden [ICON_DISTRICT_COMMERCIAL_HUB] Handelszentrum-Bezirk.</Text>
+			<Text>Im Bau befindliche oder fertiggestellte Weltwunder erhalten +1 [ICON_CULTURE] Kultur als Nachbarschaftsbonus durch jeden angrenzenden [ICON_DISTRICT] Bezirk (+2 nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Diplomatischer Dienst[ENDCOLOR]). Alle [ICON_CULTURE] Kultur-Nachbarschaftsboni gewähren [ICON_TOURISM] Tourismus nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Burgen[ENDCOLOR].[NEWLINE][NEWLINE]Handelszentrum-Bezirke lösen einen Kulturschock aus.[NEWLINE][NEWLINE]+2 [ICON_PRODUCTION] Produktion für "Hanse"-Bezirke durch jeden angrenzenden Handelszentrum-Bezirk.</Text>
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (U-Boot) = -->
 		<Replace Tag="LOC_UNIT_GERMAN_UBOAT_DESCRIPTION" Language="de_DE">
@@ -714,7 +717,7 @@
 			<Text>Tiger I</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_GERMAN_PANZER_DESCRIPTION" Language="de_DE">
-			<Text>Diese Schwere-Kavallerie-[ICON_UNIT] Einheit der Moderne ist einzigartig für Friedrich Barbarossa von Deutschland, wird nach Erforschung der Technologie "Verbrennungsmotor" freigeschaltet, ersetzt den "Panzer", gewährt dessen Boni und zusätzlich:[NEWLINE][NEWLINE]• +3 Grund-[ICON_STRENGTH] Kampfstärke.[NEWLINE]• +3 Grund-[ICON_STRENGTH] Kampfstärke, wenn kein anderer "Tiger I" angrenzt. [NEWLINE]• Ignoriert die gegnerische Kontrollzone.[NEWLINE][NEWLINE]Erhöhte [ICON_GOLD] Unterhaltskosten.</Text>
+			<Text>Diese Schwere-Kavallerie-Einheit der Moderne ist einzigartig für Deutschland und ersetzt den "Panzer".[NEWLINE][NEWLINE]• +3 Grund-[ICON_STRENGTH] Kampfstärke.[NEWLINE]• +3 Grund-[ICON_STRENGTH] Kampfstärke, wenn kein anderer "Tiger I" angrenzt.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PANZER_CS_NOT_ADJACENT_PANZER_DESC" Language="de_DE">
 			<Text>+3 Grund-[ICON_STRENGTH] Kampfstärke, wenn kein anderer "Tiger I" angrenzt.</Text>
@@ -761,10 +764,10 @@
 		</Replace>
 		<!-- = Unique district - Einzigartiger Bezirk (Akropolis) = -->
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Dieser [ICON_DISTRICT_THEATER] "Akropolis"-Bezirk der Klassik ist einzigartig für Griechenland, wird nach Erforschung der Ausrichtung "Drama und Dichtung" freigeschaltet, ersetzt den [ICON_DISTRICT_THEATER] Theaterplatz-Bezirk, gewährt dessen Boni und zusätzlich:[NEWLINE][NEWLINE]• +1 [ICON_CULTURE] Kultur durch jeden angrenzenden [ICON_DISTRICT] Bezirk (auch [ICON_DISTRICT_CITY_CENTER] Stadtzentrum).[NEWLINE][NEWLINE]Kann nur auf Hügelfeldern gebaut werden.[NEWLINE][NEWLINE]Verringerte [ICON_PRODUCTION] [ICON_GOLD] Grundkosten.</Text>
+			<Text>Dieser "Akropolis"-Bezirk ist einzigartig für Griechenland, ersetzt den Theaterplatz-Bezirk und ist günstiger zu bauen.[NEWLINE][NEWLINE]• +2 [ICON_CULTURE] Kultur durch jedes angrenzende Weltwunder sowie jeden angrenzenden Unterhaltungskomplex- und Wasserpark-Bezirk.[NEWLINE]• +2 [ICON_CULTURE] Kultur durch ein angrenzendes Stadtzentrum.[NEWLINE]• +1 [ICON_CULTURE] Kultur durch jeden angrenzenden [ICON_DISTRICT] Bezirk.[NEWLINE][NEWLINE]Kann nur auf Hügelfeldern gebaut werden.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY" Language="de_DE">
-			<Text>Nachbarschaftsbonus:[NEWLINE]•[ICON_CULTURE] Kultur Standard-Nachbarschaftsbonus in [ICON_CULTURE] Kultur (+1) durch jeden angrenzenden [ICON_DISTRICT] Bezirk (auch [ICON_DISTRICT_CITY_CENTER] Stadtzentrum).[NEWLINE]• Großer-Nachbarschaftsbonus (+2) in [ICON_CULTURE] Kultur durch jedes angrenzende [ICON_DISTRICT_WONDER] Weltwunder, [ICON_DISTRICT_ENTERTAINMENT] Unterhaltungskomplex-Bezirk, [ICON_DISTRICT_WATER_ENTERTAINMENT_COMPLEX] Wasserpark-Bezirk oder "Pamukkale"-Naturwunder-Feld.[NEWLINE]• Kann nur auf Hügelfeldern gebaut werden.</Text>
+			<Text>Nachbarschaftsbonus: Standard-Nachbarschaftsbonus (+1) in [ICON_CULTURE] Kultur durch jeden angrenzenden [ICON_DISTRICT] Bezirk. Großer-Nachbarschaftsbonus (+2) in [ICON_CULTURE] Kultur durch jedes angrenzende Stadtzentrum und Weltwunder sowie jeden angrenzenden Unterhaltungskomplex- oder Wasserpark-Bezirk. Kann nur auf Hügelfeldern gebaut werden.</Text>
 		</Replace>
 		
 		<!-- == GOTHS - GOTEN == -->
@@ -783,7 +786,7 @@
 			<Text>Gothorum Romanorumque</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE_DESCRIPTION" Language="de_DE">
-			<Text>+1 [ICON_MOVEMENT] Bewegung für alle Land-[ICON_UNIT] Einheiten, außer Kavallerie-[ICON_UNIT] Einheiten, im Umkreis von 6 Feldern um einen "Hlaiw".</Text>
+			<Text>+1 [ICON_MOVEMENT] Bewegung für alle Land-Militäreinheiten außer Kavallerie-Einheiten im Umkreis von 6 Feldern um einen "Hlaiw".[NEWLINE]+1 [ICON_MOVEMENT] Bewegung für Siedler im Umkreis von 6 Feldern um einen "Tempel".</Text>
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (Militōnd) (BBG-EXP)= -->
 		<Replace Tag="LOC_UNIT_MER_MILITOND_NAME" Language="de_DE">
@@ -863,7 +866,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Pachacútec -  Qhapaq Ñan) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="de_DE">
-			<Text>Nationale [ICON_TradeRoute] Handelswege gewähren +1 [ICON_FOOD] Nahrung durch jedes Bergfeld in der Ausgangs-[ICON_DISTRICT_CITY_CENTER] Stadt.[NEWLINE][NEWLINE]Internationale [ICON_TradeRoute] Handelswege gewähren +1 [ICON_GOLD] Gold durch jedes Bergfeld in der Ausgangs-[ICON_DISTRICT_CITY_CENTER] Stadt.[NEWLINE][NEWLINE]-50% [ICON_GOLD] Goldkosten für den Kauf von Bergfeldern.</Text>
+			<Text>Nationale [ICON_TRADEROUTE] Handelswege gewähren +1 [ICON_FOOD] Nahrung durch jedes Bergfeld in der Ausgangsstadt.[NEWLINE]Internationale [ICON_TRADEROUTE] Handelswege gewähren +1 [ICON_GOLD] Gold durch jedes Bergfeld in der Ausgangsstadt. -50% Goldkosten für den Kauf von Bergfeldern.[NEWLINE]+1 [ICON_PRODUCTION] Produktion für Bergfelder ab der Renaissance.[NEWLINE][NEWLINE]Schaltet die Modernisierung "Qhapaq Ñan" nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Außenhandel[ENDCOLOR] frei. Aufklärungs-Einheiten erhalten +1 Ladung, um einen "Qhapaq Ñan" zu bauen.</Text>
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (Warak'aq) = -->
 		<Replace Tag="LOC_UNIT_INCA_WARAKAQ_DESCRIPTION" Language="de_DE">
@@ -913,7 +916,10 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Mohandas Karamchand Gandhi - Satyagraha) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION" Language="de_DE">
-			<Text> Darf beim Gründen einer [ICON_RELIGION] Religion einen "Anhänger-Glaubenssatz"(T2) und zusätzlich, zwischen einem "Anbetungs-Glaubenssatz"(T3) oder einem "Verstärker-Glaubenssatz"(T4) wählen.[NEWLINE][NEWLINE]+5 [ICON_FAITH] Glauben durch jede Zivilisation (einschließlich Indien), die eine [ICON_RELIGION] Religion gegründet hat und sich nicht im Krieg befindet.[NEWLINE][NEWLINE]+1 [ICON_MOVEMENT] Bewegung für Siedler und Handwerker, die in [ICON_DISTRICT_CITY_CENTER] Städten mit einem [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirk produziert wurden.[NEWLINE][NEWLINE]+50% Kriegsmüdigkeit für Zivilisationen die gegen dich kämpfen.</Text>
+			<Text>Darf beim Gründen einer [ICON_RELIGION] Religion einen "Anhänger-Glaubenssatz"(T2) und zusätzlich, zwischen einem "Anbetungs-Glaubenssatz"(T3) oder einem "Verstärker-Glaubenssatz"(T4) wählen.[NEWLINE]+5 [ICON_FAITH] Glauben durch jede getroffene Zivilisation (einschließlich Indien), die eine [ICON_RELIGION] Religion gegründet hat und sich nicht im Krieg befindet.[NEWLINE]+1 [ICON_MOVEMENT] Bewegung für Siedler und Handwerker, die in Städten mit einem Heilige Stätte-Bezirk produziert wurden.[NEWLINE][NEWLINE]+50% Kriegsmüdigkeit für Zivilisationen, die gegen Gandhi kämpfen.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Glauben im Stadtzentrum für jede in der Stadt vorhandene [ICON_RELIGION] Religion.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION" Language="de_DE">
+			<Text>Darf beim Gründen einer [ICON_RELIGION] Religion einen "Anhänger-Glaubenssatz"(T2) und zusätzlich, zwischen einem "Anbetungs-Glaubenssatz"(T3) oder einem "Verstärker-Glaubenssatz"(T4) wählen.[NEWLINE]+5 [ICON_FAITH] Glauben durch jede getroffene Zivilisation (einschließlich Indien), die eine [ICON_RELIGION] Religion gegründet hat und sich nicht im Krieg befindet.[NEWLINE]+1 [ICON_MOVEMENT] Bewegung für Siedler und Handwerker, die in Städten mit einem Heilige Stätte-Bezirk produziert wurden.[NEWLINE][NEWLINE]+50% Kriegsmüdigkeit für Zivilisationen, die gegen Gandhi kämpfen.[NEWLINE][NEWLINE]+2 [ICON_FAITH] Glauben im Stadtzentrum für jede in der Stadt vorhandene [ICON_RELIGION] Religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_GANDHI_SETTLER_BUILDER_MOVEMENT_DESC" Language="de_DE">
 			<Text>+1 [ICON_MOVEMENT] Bewegung vom [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirk.</Text>
@@ -989,7 +995,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Jayavarman VII. - Klöster des Königs) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_MONASTERIES_KING_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>[ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirke erhalten bei Angrenzung an einen Fluss:[NEWLINE][NEWLINE]• +1 [ICON_FOOD] Nahrung.[NEWLINE]• +2 [ICON_HOUSING] Wohnraum.[NEWLINE][NEWLINE]Kulturschock für angrenzende Felder, wenn ein [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirke fertiggestellt wurde.</Text>
+			<Text>Heilige Stätte-Bezirke erhalten bei Angrenzung an einen Fluss +1 [ICON_FOOD] Nahrung, +1 [ICON_FAITH] Glauben und +2 [ICON_HOUSING] Wohnraum.[NEWLINE][NEWLINE]Kulturschock für angrenzende Felder, wenn ein Heilige Stätte-Bezirk fertiggestellt wurde.</Text>
 		</Replace>
 		<!-- <Replace Tag="LOC_DISTRICT_HOLY_SITE_RIVER_FAITH" Language="de_DE">
 			<Text>+{1_num} [ICON_FAITH] Glauben vom angrenzenden Fluss.</Text>
@@ -1080,7 +1086,7 @@
 		<!-- == KUBLAI KHAN (FÜHRER) == -->
 		<!-- = Leader ability - Führerfähigkeit (Gerege) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="de_DE">
-			<Text>Ein zusätzlicher Wirtschaftspolitik-Platz in jeder [ICON_GOVERNMENT] Regierung.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Wissenschaft und +1 [ICON_CULTURE] Kultur von jedem ausgehenden internationalen [ICON_TradeRoute] Handelsweg (zusätzlich +1 [ICON_SCIENCE] Wissenschaft und +1 [ICON_CULTURE] Kultur durch je 25 bereiste Felder).[NEWLINE][NEWLINE]Erhalte ein zufälliges [ICON_TechBoosted] Heureka und eine zufällige [ICON_CivicBoosted] Eingebung, wenn du zum ersten Mal einen [ICON_TradingPost] Handelsposten in der [ICON_DISTRICT_CITY_CENTER] Stadt einer anderen Zivilisation errichtest.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Kultur für jede "Große Mauer", wenn sie an eine andere "Große Mauer" angrenzt.</Text>
+			<Text>Ein zusätzlicher Politikplatz vom Typ [COLOR:235,184,35,255]Wirtschaft[ENDCOLOR] in jeder [ICON_GOVERNMENT] Regierung.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] Wissenschaft und +1 [ICON_CULTURE] Kultur von jedem internationalen [ICON_TRADEROUTE] Handelsweg (zusätzlich jeweils +1 durch je 25 bereiste Felder auf allen Handelswegen).[NEWLINE]Erhalte ein zufälliges [ICON_TECHBOOSTED] Heureka und eine zufällige [ICON_CIVICBOOSTED] Eingebung, wenn du zum ersten Mal einen [ICON_TRADINGPOST] Handelsposten in der Stadt einer anderen Zivilisation errichtest.[NEWLINE][NEWLINE]Nur China: Erhalte ein zufälliges Heureka und eine zufällige Eingebung nach der Rekrutierung eines [ICON_GreatMerchant] Großen Händlers oder eines [ICON_GreatAdmiral] Großen Admirals.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Kultur für jede "Große Mauer", wenn sie an eine andere "Große Mauer" angrenzt.</Text>
 		</Replace>
 
 		<!-- == MACEDON - MAKEDONIEN == -->
@@ -1100,7 +1106,7 @@
 			<Text>Geheimnisse der Kabiren</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_JFD_CABEIRI_MYSTERIES_DESCRIPTION" Language="de_DE">
-			<Text>+0.5 [ICON_SCIENCE] Wissenschaft von jedem [ICON_CITIZEN] Bürger und zusätzlich +1 [ICON_ENVOY] Gesandte für [ICON_DISTRICT_CITY_CENTER] Städte mit einem [ICON_DISTRICT_HOLYSITE] Heilige Städte-Bezirk und einem [ICON_DISTRICT_ENCAMPMENT] Lager-Bezirk mit "Basilikoi Paides".[NEWLINE][NEWLINE]+2 [ICON_STRENGTH] Kampfstärke beim Angriff für Nahkampf-[ICON_UNIT] Einheiten und Schwere-Kavallerie-[ICON_UNIT] Einheiten, von jedem Stadtstaat dessen Suzerän du bist.</Text>
+			<Text>+1 [ICON_SCIENCE] Wissenschaft pro [ICON_CITIZEN] Bürger in Städten mit einem "Basilikoi Paides" und einem Heilige Stätte-Bezirk.[NEWLINE]+1 [ICON_ENVOY] Gesandter, wenn eine Stadt zum ersten Mal sowohl ein "Basilikoi Paides" als auch einen Heilige Stätte-Bezirk besitzt.[NEWLINE][NEWLINE]+2 [ICON_STRENGTH] Kampfstärke beim Angriff für Nahkampf- und Schwere-Kavallerie-Einheiten pro Stadtstaat, dessen Suzerän du bist.</Text>
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (Hypaspist) = -->
 		<Replace Tag="LOC_UNIT_MACEDONIAN_HYPASPIST_DESCRIPTION" Language="de_DE">
@@ -1135,7 +1141,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Sundiata Keita - Sogolon) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="de_DE">
-			<Text>-30% [ICON_GOLD] Gold-Kosten für den Kauf von [ICON_GREATPERSON] Großen Persönlichkeiten.[NEWLINE][NEWLINE]]Großer-Nachbarschaftsbonus (+2) für [ICON_DISTRICT_COMMERCIAL_HUB]"Suguba"-Bezirke, durch jeden angrenzenden [ICON_DISTRICT_THEATER] Theaterplatz-Bezirk.[NEWLINE][NEWLINE]+1 [ICON_GreatWriter] Große Schriftsteller-Punkte pro [ICON_TURN] Runde für [ICON_DISTRICT_CITY_CENTER] Städte mit einem [ICON_DISTRICT_COMMERCIAL_HUB] "Suguba"-Bezirk und einem [ICON_DISTRICT_THEATER] Theaterplatz-Bezirk.[NEWLINE][NEWLINE]+2 [ICON_GreatWork_Writing] Große Werk-Plätze der Literatur in von dir gegründeten [ICON_DISTRICT_CITY_CENTER] Städten mit einem "Markt".[NEWLINE][NEWLINE]+4 [ICON_GOLD] Gold und +2 [ICON_CULTURE] Kultur für [ICON_GreatWork_Writing] Große Werke der Literatur.</Text>
+			<Text>-30% [ICON_GOLD] Gold-Kosten für den Kauf von [ICON_GREATPERSON] Großen Persönlichkeiten.[NEWLINE]+1 [ICON_GREATWRITER] Großer Schriftsteller-Punkte pro Runde für Städte mit einem "Suguba"-Bezirk und einem Theaterplatz-Bezirk.[NEWLINE][NEWLINE]+1 Platz für [ICON_GREATWORK_WRITING] Große Werke der Literatur im "Markt" in von Sundiata gegründeten Städten.[NEWLINE]+3 [ICON_GOLD] Gold und +1 [ICON_CULTURE] Kultur für [ICON_GREATWORK_WRITING] Große Werke der Literatur.[NEWLINE][NEWLINE]Großer-Nachbarschaftsbonus (+2) für "Suguba"-Bezirke durch jeden angrenzenden Theaterplatz-Bezirk.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SUGUBA_THEATER_SUNDIATA" Language="de_DE">
 			<Text>[ICON_DISTRICT_THEATER] Theaterplatz-Bezirk Nachbarschaftsbonus: +{1_num} [ICON_GOLD] Gold (Sogolon).</Text>
@@ -1213,7 +1219,7 @@
 		</Replace>
 		<!-- = Unique improvement - Einzigartige Modernisierung (Chemamüll) = -->
 		<Replace Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION" Language="de_DE">
-			<Text>Diese Modernisierung ist einzigartig für die Mapuche und deine Handwerker können sie durch den Verbrauch einer [ICON_CHARGES] Ladung, nach Erforschung der Ausrichtung "Handwerkskunst" bauen:[NEWLINE][NEWLINE]• +1 [ICON_PRODUCTION] Produktion.[NEWLINE]• Zusätzlich +1 [ICON_PRODUCTION] Produktion nach Erforschung der Ausrichtung "Öffentliche Verwaltung".[NEWLINE]• Gewährt [ICON_CULTURE] Kultur entsprechend 75% der Anziehungskraft des Feldes.[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur, nach Erforschung der Technologie "Luftfahrt".[NEWLINE][NEWLINE]Kann nur auf einem Feld mit atemberaubender Anziehungskraft (+4) gebaut werden.</Text>
+			<Text>Diese Modernisierung ist einzigartig für die Mapuche und deine Handwerker können sie durch den Verbrauch einer Ladung, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Handwerkskunst[ENDCOLOR] bauen.[NEWLINE][NEWLINE]• +1 [ICON_PRODUCTION] Produktion.[NEWLINE]• Zusätzlich +1 [ICON_PRODUCTION] Produktion nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Öffentliche Verwaltung[ENDCOLOR].[NEWLINE]• +1 [ICON_FOOD] Nahrung nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Diplomatischer Dienst[ENDCOLOR].[NEWLINE]• Gewährt [ICON_CULTURE] Kultur entsprechend 75% der Anziehungskraft des Feldes.[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR].[NEWLINE][NEWLINE]Kann nur auf einem Feld mit atemberaubender Anziehungskraft (+4) gebaut werden.</Text>
 		</Replace>
 
 		<!-- == MAYAS - MAYAREICH == -->
@@ -1256,7 +1262,7 @@
 		</Replace>
 		<!-- = Unique district - Einzigartiger Bezirk (Observatorium) = -->
 		<Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION" Language="de_DE">
-			<Text>Dieser [ICON_DISTRICT_CAMPUS] "Observatorium"-Bezirk der Antike ist einzigartig für das Mayareich, wird nach Erforschung der Technologie "Schrift" freigeschaltet, ersetzt den [ICON_DISTRICT_CAMPUS] Campus-Bezirk, gewährt dessen Boni und zusätzlich:[NEWLINE][NEWLINE]• +1 [ICON_HOUSING] Wohnraum.[NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft durch jede angrenzende "Plantage" (+2 nach Erforschung der Technologie "Bildungswesen").[NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft durch je 2 angrenzende "Bauernhöfe".[NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft durch je 2 angrenzende [ICON_DISTRICT] Bezirke.[NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft durch jedes angrenzende [ICON_DISTRICT_GOVERNMENT] Regierungsplatz-Bezirk.[NEWLINE]• +2 [ICON_SCIENCE] Wissenschaft durch jedes angrenzende Geothermischer Riss-Feld.[NEWLINE]• +2 [ICON_SCIENCE] Wissenschaft durch jedes angrenzende "Great Barrier Reef"-Feld (Naturwunder).[NEWLINE]• +2 [ICON_SCIENCE] Wissenschaft durch jedes angrenzende "Pamukkale"-Feld (Naturwunder).[NEWLINE][NEWLINE]Keine weiteren Nachbarschaftsboni (siehe vgl. [ICON_DISTRICT_CAMPUS] Campus-Bezirk).[NEWLINE][NEWLINE]Verringerte [ICON_PRODUCTION] [ICON_GOLD] Grundkosten.</Text>
+			<Text>Dieser "Observatorium"-Bezirk ist einzigartig für das Mayareich, ersetzt den Campus-Bezirk und hat einzigartige Nachbarschaftsboni.[NEWLINE][NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft durch jede angrenzende "Plantage".[NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft durch jedes angrenzende Bergfeld.[NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft durch je 2 angrenzende "Bauernhöfe" oder [ICON_DISTRICT] Bezirke.[NEWLINE]• +2 [ICON_SCIENCE] Wissenschaft durch jedes angrenzende Geothermischer-Riss-Feld.[NEWLINE]• +1 [ICON_HOUSING] Wohnraum.[NEWLINE][NEWLINE]Kann auf Regenwaldfeldern gebaut werden, ohne den Regenwald zu entfernen.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION_ADJACENCY" Language="de_DE">
 			<Text>+1 [ICON_SCIENCE] Wissenschaft durch jede angrenzende "Plantage" (+2 nach Erforschung der Technologie "Bildungswesen").[NEWLINE]+1 [ICON_SCIENCE] Wissenschaft durch je 2 angrenzende Bauernhöfe oder [ICON_DISTRICT] Bezirke.</Text>
@@ -1269,7 +1275,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Dschingis Khan - Mongolische Horde) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_DESCRIPTION" Language="de_DE">
-			<Text>+3 [ICON_STRENGTH] Kampfstärke für Leichte- und Fernkampf-Kavallerie-[ICON_UNIT] Einheiten.[NEWLINE][NEWLINE]Militär-[ICON_UNIT] Einheiten (außer Schwere-Kavallerie-[ICON_UNIT] Einheiten) haben nach einem militärischen Sieg, eine Chance die besiegte Kavallerie-[ICON_UNIT] Einheit zu kontrollieren.</Text>
+			<Text>+1 [ICON_STRENGTH] Kampfstärke für Leichte-Kavallerie-Einheiten und "Keshig" (+2 ab dem Mittelalter, +3 ab dem Industriezeitalter).[NEWLINE]Diese Einheiten haben nach einem militärischen Sieg eine Chance, die besiegte Kavallerie-Einheit zu übernehmen.</Text>
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (Keshig) = -->
 		<Replace Tag="LOC_UNIT_MONGOLIAN_KESHIG_DESCRIPTION" Language="de_DE">
@@ -1345,7 +1351,7 @@
 		</Replace>
 		<!-- = Unique improvement - Einzigartige Modernisierung (Nubische Pyramide) = -->
 		<Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="de_DE">
-			<Text>Diese Modernisierung ist einzigartig für Nubien und deine Handwerker können sie durch den Verbrauch einer [ICON_CHARGES] Ladung, nach Erforschung der Ausrichtung "Handwerkskunst" bauen:[NEWLINE][NEWLINE]• +2 [ICON_FOOD] Nahrung.[NEWLINE]• +2 [ICON_FAITH] Glauben.[NEWLINE]• Standard-Nachbarschaftsbonus (+1) für [ICON_DISTRICT] Bezirke, durch jede angrenzende "Nubische Pyramide".[NEWLINE][NEWLINE]Erhält zusätzliche Erträge durch folgende angrenzende [ICON_DISTRICT] Bezirke:[NEWLINE]• +1 [ICON_FOOD] Nahrung pro [ICON_DISTRICT_CITY_CENTER] Stadtzentrum.[NEWLINE]• +1 [ICON_PRODUCTION] Produktion pro [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-, [ICON_DISTRICT_ENCAMPMENT] Lager- und [ICON_DISTRICT_AERODROME] Flugplatz-Bezirk.[NEWLINE]• +1 [ICON_GOLD] Gold pro [ICON_DISTRICT_COMMERCIAL_HUB] Handelszentrum- und [ICON_DISTRICT_HARBOR] Hafen-Bezirk.[NEWLINE]• +1 [ICON_CULTURE] Kultur und +2 [ICON_GOLD] Gold pro [ICON_DISTRICT_GOVERNMENT] Regierungsplatz- und [ICON_DISTRICT] Diplomatenviertel-Bezirk.[NEWLINE]• +1 [ICON_SCIENCE] Wissenschaft pro [ICON_DISTRICT_CAMPUS] Campus-Bezirk.[NEWLINE]• +1 [ICON_CULTURE] Kultur pro [ICON_DISTRICT_THEATER] Theaterplatz-Bezirk.[NEWLINE]• +1 [ICON_FAITH] Glauben pro [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirk.[NEWLINE][NEWLINE]Kann nur auf Flachlandfeldern und Wüstenhügelfeldern gebaut werden.[NEWLINE]Kann nicht angrenzende an andere "Nubische Pyramiden" gebaut werden.[NEWLINE]Kann nur einmal pro [ICON_DISTRICT_CITY_CENTER] Stadt gebaut werden.</Text>
+			<Text>Diese Modernisierung ist einzigartig für Nubien und deine Handwerker können sie durch den Verbrauch einer Ladung, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Handwerkskunst[ENDCOLOR] bauen.[NEWLINE][NEWLINE]+2 [ICON_FOOD] Nahrung und +2 [ICON_FAITH] Glauben.[NEWLINE][NEWLINE]Erhält zusätzliche Erträge durch folgende angrenzende [ICON_DISTRICT] Bezirke:[NEWLINE] • +1 [ICON_FOOD] Nahrung durch ein Stadtzentrum.[NEWLINE] • +1 [ICON_PRODUCTION] Produktion pro Industriegebiet-, Lager- und Flugplatz-Bezirk.[NEWLINE] • +1 [ICON_GOLD] Gold pro Handelszentrum- und Hafen-Bezirk.[NEWLINE] • +2 [ICON_GOLD] Gold und +1 [ICON_CULTURE] Kultur pro Regierungsplatz- und Diplomatenviertel-Bezirk.[NEWLINE] • +1 [ICON_SCIENCE] Wissenschaft pro Campus-Bezirk.[NEWLINE] • +1 [ICON_CULTURE] Kultur pro Theaterplatz-Bezirk.[NEWLINE] • +1 [ICON_FAITH] Glauben pro Heilige Stätte-Bezirk.[NEWLINE][NEWLINE]Standard-Nachbarschaftsbonus (+1) für angrenzende [ICON_DISTRICT] Bezirke.[NEWLINE][NEWLINE]Kann auf allen flachen Feldern und auf Hügelfeldern gebaut werden. Kann nur einmal pro Stadt gebaut werden. Kann nicht angrenzend an eine andere "Nubische Pyramide" gebaut werden.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PYRAMID_DISTRICT_SCIENCE_DESC" Language="de_DE">
 			<Text>+{1_num} [ICON_SCIENCE] Wissenschaft für angrenzende Nubische Pyramide.</Text>
@@ -1402,7 +1408,7 @@
 		</Replace>
 		<!-- = Unique building - Einzigartiges Gebäude (Großer Basar) = -->
 		<Replace Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION" Language="de_DE">
-			<Text>Dieses [ICON_BUILDINGS] Gebäude der Renaissance ist einzigartig für das Osmanische Reich, wird nach Erforschung der Ausrichtung "Gilden" freigeschaltet und ersetzt die "Bank":[NEWLINE][NEWLINE]• +6 [ICON_GOLD] Gold.[NEWLINE]• +1 [ICON_CITIZEN] Bürger-Platz.[NEWLINE]• +2 [ICON_GREATMERCHANT] Großer Händler-Punkte pro [ICON_TURN] Runde.[NEWLINE]• Gewährt bei erstmaliger Errichtung einen [ICON_Governor] Gouverneur-Titel.[NEWLINE]• +1 zusätzliche Strategische Ressource durch jede unterschiedliche Art von Strategischen Ressourcen, die diese [ICON_DISTRICT_CITY_CENTER] Stadt modernisiert hat.[NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit durch jede Luxus-Ressource, die diese [ICON_DISTRICT_CITY_CENTER] Stadt modernisiert hat.[NEWLINE]• +1 [ICON_TRADEROUTE] Handelswege-Kapazität.[NEWLINE]• +2 [ICON_GOLD] Gold von allen ausgehenden [ICON_TRADEROUTE] Handelswegen von dieser [ICON_DISTRICT_CITY_CENTER] Stadt.[NEWLINE]• +1 [ICON_GOLD] Gold von allen eingehenden [ICON_TRADEROUTE] Handelswegen zu dieser [ICON_DISTRICT_CITY_CENTER] Stadt.[NEWLINE][NEWLINE]Verringerte [ICON_PRODUCTION] [ICON_GOLD] Grundkosten.</Text>
+			<Text>Dieses Gebäude ist einzigartig für das Osmanische Reich und ersetzt die "Bank".[NEWLINE][NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit durch jede Luxus-Ressource, die diese Stadt modernisiert hat.[NEWLINE]• +2 [ICON_GOLD] Gold von allen ausgehenden [ICON_TRADEROUTE] Handelswegen von dieser Stadt.[NEWLINE]• +1 [ICON_GOLD] Gold von allen eingehenden [ICON_TRADEROUTE] Handelswegen zu dieser Stadt.[NEWLINE][NEWLINE]+1 [ICON_TRADEROUTE] Handelswege-Kapazität nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Bankwesen[ENDCOLOR].[NEWLINE][NEWLINE]+1 zusätzliche Strategische Ressource durch jede unterschiedliche Art von Strategischen Ressourcen, die diese Stadt modernisiert hat.</Text>
 		</Replace>
 
 		<!-- == PERSIA - PERSIEN == -->
@@ -1436,7 +1442,7 @@
 		</Replace>
 		<!-- = Unique improvement - Einzigartige Modernisierung (Pairidaeza) = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="de_DE">
-			<Text>Diese Modernisierung ist einzigartig für Persien und deine Handwerker können sie durch den Verbrauch einer [ICON_CHARGES] Ladung, nach Erforschung der Ausrichtung "Frühes Reich" bauen:[NEWLINE][NEWLINE]• +1 [ICON_CULTURE] Kultur, +2 [ICON_GOLD] Gold und +1 [ICON_HOUSING] Wohnraum.[NEWLINE]• Zusätzlich +1 [ICON_CULTURE] Kultur nach Erforschung der Ausrichtung "Diplomatischer Dienst".[NEWLINE]• +1 [ICON_GOLD] Gold durch jedes angrenzende [ICON_DISTRICT_CITY_CENTER] Stadtzentrum, [ICON_DISTRICT_INDUSTRIAL_ZONE] Industriegebiet-, [ICON_DISTRICT_HARBOR] Hafen- und [ICON_DISTRICT_COMMERCIAL_HUB] Handelszentrum-Bezirk.[NEWLINE]• +1 [ICON_CULTURE] Kultur durch jedes angrenzende [ICON_DISTRICT_CITY_CENTER] Stadtzentrum, [ICON_DISTRICT_CAMPUS] Campus-, [ICON_DISTRICT_THEATER] Theaterplatz-, und [ICON_DISTRICT_HOLYSITE] Heilige Stätte-Bezirk.[NEWLINE]• +1 Anziehungskraft für angrenzende Felder.[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur, nach Erforschung der Technologie "Luftfahrt".[NEWLINE][NEWLINE]Kann nicht auf Schnee-, Tundra- oder Schwemmlandfeldern gebaut werden.[NEWLINE]Kann nicht angrenzende an andere "Pairidaeza" gebaut werden.</Text>
+			<Text>Diese Modernisierung ist einzigartig für Persien und deine Handwerker können sie durch den Verbrauch einer Ladung, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Frühes Reich[ENDCOLOR] bauen.[NEWLINE][NEWLINE]• +2 [ICON_GOLD] Gold, +1 [ICON_CULTURE] Kultur und +1 [ICON_HOUSING] Wohnraum.[NEWLINE]• +1 [ICON_GOLD] Gold durch jedes angrenzende Stadtzentrum sowie jeden angrenzenden Industriegebiet-, Hafen- und Handelszentrum-Bezirk.[NEWLINE]• +1 [ICON_CULTURE] Kultur durch jedes angrenzende Stadtzentrum sowie jeden angrenzenden Campus-, Theaterplatz- und Heilige Stätte-Bezirk.[NEWLINE]• Zusätzlich +1 [ICON_CULTURE] Kultur und +1 [ICON_PRODUCTION] Produktion nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Diplomatischer Dienst[ENDCOLOR].[NEWLINE][NEWLINE]+1 Anziehungskraft für angrenzende Felder.[NEWLINE][NEWLINE]Gewährt [ICON_TOURISM] Tourismus entsprechend 100% der erzeugten [ICON_CULTURE] Kultur, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR].[NEWLINE][NEWLINE]Kann nicht auf Schnee-, Tundra- oder Schwemmlandfeldern gebaut werden. Kann nicht angrenzend an eine andere "Pairidaeza" gebaut werden.</Text>
 		</Replace>
 		
 		<!-- == PHOENICIA - PHÖNIZIEN == -->
@@ -1603,7 +1609,7 @@
 		</Replace>
 		<!-- Leader ability - Führerfähigkeit (Robert I. - Bannockburn)-->
 		<Replace Tag="LOC_TRAIT_LEADER_BANNOCKBURN_DESCRIPTION" Language="de_DE">
-			<Text>+50% Erfahrung für Aufklärungs-[ICON_UNIT] Einheiten.</Text>
+			<Text>+75% Erfahrung für Aufklärungs-Einheiten.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SCOTLAND_XP_RECON_MODIFIER_DESC" Language="de_DE">
 			<Text>+50% Erfahrung.</Text>
@@ -1614,7 +1620,7 @@
 		</Replace>
 		<!-- = Unique improvement - Einzigartige Modernisierung (Golfplatz) = -->
 		<Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="de_DE">
-			<Text>Diese Modernisierung ist einzigartig für Schottland und deine Handwerker können sie durch den Verbrauch einer [ICON_CHARGES] Ladung, nach Erforschung der Ausrichtung „Spiele und Erholung“ bauen:[NEWLINE][NEWLINE]• +2 [ICON_GOLD] Gold, +1 [ICON_CULTURE] Kultur, +1 [ICON_AMENITIES] Annehmlichkeit.[NEWLINE]• +1 [ICON_GOLD] Gold und +1 [ICON_CULTURE] Kultur nach Erforschung der Ausrichtung "Aufklärung".[NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit nach Erforschung der Ausrichtung "Gilden".[NEWLINE]• +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung "Globalisierung".[NEWLINE]• +1 [ICON_GOLD] Gold und +1 [ICON_CULTURE] Kultur, wenn angrenzend an ein [ICON_DISTRICT_CITY_CENTER] Stadtzentrum.[NEWLINE]• +1 [ICON_CULTURE] Kultur und +1 [ICON_AMENITIES] Annehmlichkeit, wenn angrenzend an einen [ICON_DISTRICT_ENTERTAINMENT] Unterhaltungskomplex-Bezirk.[NEWLINE]• +1 Anziehungskraft für angrenzende Felder.[NEWLINE][NEWLINE]Kann nicht auf Wüsten- oder Wüstenhügelfeldern gebaut werden.[NEWLINE]Kann nur einmal pro [ICON_DISTRICT_CITY_CENTER] Stadt gebaut werden.[NEWLINE]Felder mit einem "Golfplatz" können nicht mit anderen [ICON_DISTRICT_CITY_CENTER] Städten getauscht werden.</Text>
+			<Text>Diese Modernisierung ist einzigartig für Schottland und deine Handwerker können sie durch den Verbrauch einer Ladung, nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Spiele und Erholung[ENDCOLOR] bauen.[NEWLINE][NEWLINE]• +2 [ICON_GOLD] Gold, +1 [ICON_CULTURE] Kultur und +1 [ICON_AMENITIES] Annehmlichkeit.[NEWLINE]• +1 [ICON_GOLD] Gold und +1 [ICON_CULTURE] Kultur, wenn angrenzend an ein Stadtzentrum.[NEWLINE]• +1 [ICON_GOLD] Gold und +1 [ICON_CULTURE] Kultur nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Aufklärung[ENDCOLOR].[NEWLINE]• +1 [ICON_CULTURE] Kultur und +1 [ICON_AMENITIES] Annehmlichkeit, wenn angrenzend an einen Unterhaltungskomplex-Bezirk.[NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Gilden[ENDCOLOR].[NEWLINE]• +1 [ICON_FOOD] Nahrung und +1 [ICON_PRODUCTION] Produktion nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Industrialisierung[ENDCOLOR].[NEWLINE]• +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Globalisierung[ENDCOLOR].[NEWLINE][NEWLINE]+1 Anziehungskraft für angrenzende Felder.[NEWLINE][NEWLINE]Kann nicht auf Wüsten- oder Wüstenhügelfeldern gebaut werden. Kann nur einmal pro Stadt gebaut werden. Felder mit einem "Golfplatz" können nicht mit anderen Städten getauscht werden.</Text>
 		</Replace>
 		
 		<!-- == SCYTHIA - SKYTHIEN == -->
@@ -1681,7 +1687,7 @@
 			<Text>Abenteuer des Enkidu</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Erhalte entsprechend deiner höchsten [ICON_Team] Allianzstufe:[NEWLINE][NEWLINE]• +1/+2/+3 [ICON_STRENGTH] Kampfstärke für alle [ICON_UNIT] Einheiten.[NEWLINE]• +2/+4/+6 [ICON_INFLUENCEPERTURN] Einflusspunkte pro [ICON_TURN] Runde.[NEWLINE][NEWLINE]Wenn du und deine [ICON_Team] Alliierten mit einem gemeinsamen Feind im Krieg sind erhaltet ihr beide:[NEWLINE][NEWLINE]• Aufgeteilte[ICON_PILLAGED] Plünderungs-Erträge und Kampferfahrung, wenn sie sich im Umkreis von 5 Feldern befinden.[NEWLINE]• +2 [ICON_Team] Allianz-Punkte pro [ICON_TURN] Runde.[NEWLINE][NEWLINE]Wenn du ein [ICON_BARBARIAN] Barbarenlager [ICON_RAZED] zerstörst, erhälst du eine zufällige Belohnung eines Stammesdorfes, zusätzlich zum üblichen [ICON_GOLD] Gold.[NEWLINE][NEWLINE]-50% [ICON_GOLD] Gold-Kosten für das Ausheben der [ICON_UNIT] Einheiten von Stadtstaaten.</Text>
+			<Text>Erhalte entsprechend deiner höchsten Allianzstufe:[NEWLINE] • +1/+2/+3 [ICON_STRENGTH] Kampfstärke.[NEWLINE] • +2/+4/+6 [ICON_INFLUENCEPERTURN] Einflusspunkte pro Runde.[NEWLINE]Wenn du und deine Alliierten mit einem gemeinsamen Feind im Krieg seid, teilt ihr Plünderungs-Erträge und Kampferfahrung im Umkreis von 8 Feldern. Deine Allianzen erhalten zusätzliche Allianz-Punkte für den Krieg gegen einen gemeinsamen Feind.[NEWLINE][NEWLINE]Wenn du ein [ICON_BARBARIAN] Barbarenlager eroberst, erhältst du zusätzlich zur üblichen Gold-Belohnung die Belohnung eines Stammesdorfes.[NEWLINE][NEWLINE]-50% Kosten für das Ausheben der Einheiten von Stadtstaaten.[NEWLINE][NEWLINE]Beginnt das Spiel mit einem "Kriegswagen" anstelle eines "Kriegers" (Start in der Antike).</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SUMMER_COMBAT_ALLY_1" Language="de_DE">
 			<Text>+1 [ICON_STRENGTH] Kampfstärke für [ICON_Team] Allianz-Level 1 (Abenteuer des Enkidu)</Text>
@@ -1700,7 +1706,7 @@
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (Kriegswagen) = -->
 		<Replace Tag="LOC_UNIT_SUMERIAN_WAR_CART_DESCRIPTION" Language="de_DE">
-			<Text>Diese Schwere-Kavallerie-[ICON_UNIT] Einheit der Antike ist einzigartig für Sumer, ab der ersten [ICON_TURN] Runde rekrutierbar und ersetzt keine [ICON_UNIT] Einheit:[NEWLINE][NEWLINE]• 20 [ICON_STRENGTH] Kampfstärke.[NEWLINE]• 3 [ICON_MOVEMENT] Bewegung.[NEWLINE]• 2 [ICON_VisSecret] Sicht.[NEWLINE]• +4 [ICON_STRENGTH] Kampfstärke gegen [ICON_BARBARIAN] Barbaren.[NEWLINE]• Keine Verringerung der [ICON_STRENGTH] Kampfstärke gegen Kavallerie-Abwehr-[ICON_UNIT] Einheiten.[NEWLINE]• +1 [ICON_MOVEMENT] Bewegung, wenn sie in offenem Gelände startet.[NEWLINE]• Zivil- und Unterstützungs-[ICON_UNIT] Einheiten in [ICON_FORMATION] Formation mit "Kriegswagen" erhalten die erhöhte [ICON_MOVEMENT] Bewegung des "Kriegswagens".[NEWLINE][NEWLINE]Grundkosten:[NEWLINE]40 [ICON_PRODUCTION] Produktion und 160 [ICON_GOLD] Gold (Standart-Geschwindigkeit).</Text>
+			<Text>Diese Schwere-Kavallerie-Einheit der Antike ist einzigartig für Sumer.[NEWLINE][NEWLINE]• Keine Verringerung der Kampfstärke gegen Kavallerie-Abwehr-Einheiten.[NEWLINE]• +3 [ICON_STRENGTH] Kampfstärke gegen Nahkampf-Einheiten.[NEWLINE]• +4 [ICON_STRENGTH] Kampfstärke gegen [ICON_BARBARIAN] Barbaren.[NEWLINE]• +1 [ICON_MOVEMENT] Bewegung, wenn sie die Runde in offenem Gelände beginnt. Zivil- und Unterstützungs-Einheiten in Formation mit dem "Kriegswagen" erhalten dessen erhöhte Bewegung.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_WAR_CART_COMBAT_STRENGTH_VS_BARBS_DESCRIPTION_BBG" Language="de_DE">
 			<Text>+4 [ICON_STRENGTH] Kampfstärke gegen [ICON_BARBARIAN] Barbaren. Keine Verringerung der [ICON_STRENGTH] Kampfstärke gegen Kavallerie-Abwehr-[ICON_UNIT] Einheiten.</Text>
@@ -1919,7 +1925,7 @@
 			<Text>Jägerhaus</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_LIME_THULE_WBH_DESCRIPTION" Language="de_DE">
-			<Text>Diese Modernisierung ist einzigartig für Thule und deine Handwerker können sie durch den Verbrauch einer [ICON_CHARGES] Ladung, sofort nach dem Spielstart bauen:[NEWLINE][NEWLINE]• +1 [ICON_HOUSING] Wohnraum.[NEWLINE]• +1 [ICON_FOOD] Nahrung auf Tundrafeldern und +2 [ICON_FOOD] Nahrung auf Schneefeldern.[NEWLINE]• +1 [ICON_FAITH] Glauben und +1 [ICON_CULTURE] Kultur für jede angrenzende Ressource auf einem Küstenfeld (nach Erforschung der Ausrichtung "Außenhandel").[NEWLINE]• +1 [ICON_FAITH] Glauben und +1 [ICON_CULTURE] Kultur für jedes angrenzende "Jagdlager" (nach Erforschung der Ausrichtung "Außenhandel").[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie "Luftfahrt".[NEWLINE][NEWLINE]Kann nur angrenzend an ein Bonus- oder Luxusressourcen-Feld gebaut werden.[NEWLINE]Kann auf ein Waldfeld gebaut werden ohne es zu entfernen.[NEWLINE]Kann nicht angrenzend an ein "Jägerhaus" gebaut werden.</Text>
+			<Text>Diese Modernisierung ist einzigartig für Thule.[NEWLINE][NEWLINE]• +1 [ICON_HOUSING] Wohnraum.[NEWLINE]• +1 [ICON_FOOD] Nahrung auf Tundrafeldern.[NEWLINE]• +2 [ICON_FOOD] Nahrung auf Schneefeldern.[NEWLINE]• +1 [ICON_CULTURE] Kultur und +1 [ICON_FAITH] Glauben für jede angrenzende Meeresressource und jedes angrenzende "Jagdlager", nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Frühes Reich[ENDCOLOR].[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR].[NEWLINE][NEWLINE]Kann nur angrenzend an ein Ressourcen-Feld gebaut werden. Kann auf Waldfeldern gebaut werden. Kann nicht angrenzend an ein anderes "Jägerhaus" gebaut werden.</Text>
 		</Replace>
 		
 		<!-- == TIBET - TIBET == -->
@@ -1983,7 +1989,7 @@
 		</Replace>
 		<!-- = Leader ability - Führerfähigkeit (Shaka - Amabutho) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION" Language="de_DE">
-			<Text>Kann [ICON_Corps] Korps nach Erforschung der Ausrichtung "Söldner" und [ICON_Army] Armeen nach Erforschung der Ausrichtung "Nationalismus" bilden.[NEWLINE][NEWLINE]+2 [ICON_STRENGTH] Kampfstärke für [ICON_Corps] Korps und [ICON_Army] Armeen nach Erforschung der Ausrichtung "Mobilisierung".</Text>
+			<Text>Kann [ICON_CORPS] Korps nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Söldner[ENDCOLOR] und [ICON_ARMY] Armeen nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Nationalismus[ENDCOLOR] bilden.[NEWLINE][NEWLINE]+5 [ICON_STRENGTH] Grund-Kampfstärke für [ICON_CORPS] Korps und [ICON_ARMY] Armeen nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Mobilisierung[ENDCOLOR].</Text>
 		</Replace>
 		<!-- = Unique unit - Einzigartige Einheit (Impi) = -->
 		<Replace Tag="LOC_UNIT_ZULU_IMPI_DESCRIPTION" Language="de_DE">
@@ -2010,7 +2016,7 @@
 		
 		<!-- == LAND RANGED - LAND-FERNKAMPF == -->
 		<Replace Tag="LOC_UNIT_MACHINE_GUN_DESCRIPTION" Language="de_DE">
-			<Text>Fernkampf-[ICON_UNIT] Einheit der Moderne.</Text>
+			<Text>Fernkampf-Einheit des Atomzeitalters.</Text>
 		</Replace>
 		
 		
@@ -2158,7 +2164,43 @@
 			<Text>Unterstützungs-[ICON_UNIT] Einheit der Antike. Befindet sie sich neben einer [ICON_DISTRICT_CITY_CENTER] Stadt, können Nahkampf- und Kavallerie-Abwehr-[ICON_UNIT] Einheiten deren Stadtmauern beschädigen. Hat keine Auswirkungen auf [ICON_DISTRICT_CITY_CENTER] Städte mit "Mittelalterlichen Mauern", "Renaissance-Mauern" oder "Urbane Verteidigung".</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Unterstützungs-[ICON_UNIT] Einheit des Mittelalters. Befindet sie sich neben einer [ICON_DISTRICT_CITY_CENTER] Stadt, können Nahkampf- und Kavallerie-Abwehr-[ICON_UNIT] Einheiten deren Stadtmauern beschädigen. Hat keine Auswirkungen auf [ICON_DISTRICT_CITY_CENTER] Städte mit "Mittelalterlichen Mauern", "Renaissance-Mauern" oder "Urbane Verteidigung".</Text>
+			<Text>Unterstützungs-Einheit des Mittelalters. Befindet sie sich neben einer Stadt, fügen angreifende Nahkampf- und Kavallerie-Abwehr-Einheiten den Mauern der Stadt vollen Schaden zu. Keine Wirkung gegen Städte mit "Renaissance-Mauern" und gegen "Urbane Verteidigung". +1 [ICON_MOVEMENT] Bewegung für Nahkampf-, Kavallerie-Abwehr- und Fernkampf-Einheiten des Spielers, die ihren Zug in einem Umkreis von einem Feld beginnen (Renaissance oder früher).</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_NAME" Language="de_DE">
+			<Text>Belagerungslogistik</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_DESCRIPTION" Language="de_DE">
+			<Text>+50% [ICON_PRODUCTION] Produktion für Unterstützungs-Einheiten (Klassik, vorherige Zeitalter): "Rammbock" und "Militärpionier".</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_NAME" Language="de_DE">
+			<Text>Militärlogistik</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_DESCRIPTION" Language="de_DE">
+			<Text>+50% [ICON_PRODUCTION] Produktion für Unterstützungs-Einheiten (Industriezeitalter, vorherige Zeitalter): "Rammbock", "Militärpionier", "Belagerungsturm" und "Sanitäter".</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GENGHIS_KHAN_CAVALRY_BONUS_ERA_PREVIEW" Language="de_DE">
+			<Text>+{1_Amount} Mongolische Horde (Zeitalter)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION" Language="de_DE">
+			<Text>+1 [ICON_STRENGTH] Kampfstärke (+2 ab dem Mittelalter, +3 ab dem Industriezeitalter).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_BARBAROSSA_HANSA_HOLY_SITE_PROD_DESC" Language="de_DE">
+			<Text>+{1_num} [ICON_PRODUCTION] Produktion durch angrenzende Heilige Stätten.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_NAME" Language="de_DE">
+			<Text>Deutschritter</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION" Language="de_DE">
+			<Text>Diese Nahkampf-Einheit des Mittelalters ist einzigartig für Friedrich Barbarossa und ersetzt den "Landsknecht". Stärker als der "Landsknecht".[NEWLINE]+2 [ICON_STRENGTH] Kampfstärke im Gebiet einer feindlichen Stadt, die deiner [ICON_RELIGION] Religion folgt.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME" Language="de_DE">
+			<Text>Eifer des Kreuzritters</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC" Language="de_DE">
+			<Text>+2 [ICON_STRENGTH] Kampfstärke im Gebiet einer feindlichen Stadt, die deiner [ICON_RELIGION] Religion folgt.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="de_DE">
+			<Text>Eifer des Kreuzritters: +{1_Amount}</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_MEDIC_DESCRIPTION" Language="de_DE">
 			<Text>Unterstützungs-[ICON_UNIT] Einheit des Industriezeitalters. +20 [ICON_Damaged] Heilung pro [ICON_TURN] Runde für angrenzende [ICON_UNIT] Einheiten. +1 [ICON_MOVEMENT] Bewegung für Nahkampf-, Kavallerie-Abwehr- und Fernkampf-[ICON_UNIT] Einheiten, die ihren Zug angrenzend an den Sanitäter beginnen.</Text>
@@ -2173,7 +2215,7 @@
 			<Text>Schlachtfeldmedizin (Belagerungsturm)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="de_DE">
-			<Text>+1 [ICON_MOVEMENT] Bewegung für Nahkampf-, Kavallerie-Abwehr- und Fernkampf-[ICON_UNIT] Einheiten des Spielers, die ihren Zug in einem Umkreis von einem Feld beginnen (Mittelalter oder früher).</Text>
+			<Text>+1 [ICON_MOVEMENT] Bewegung für Nahkampf-, Kavallerie-Abwehr- und Fernkampf-Einheiten des Spielers, die ihren Zug in einem Umkreis von einem Feld beginnen (Renaissance oder früher).</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_MEDIC_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_NAME" Language="de_DE">
 			<Text>Schlachtfeldmedizin (Sanitäter)</Text>
@@ -2220,7 +2262,10 @@
 		</Replace>
 		<!-- = Tortoise - Schildkröte (R1) = -->
 		<Replace Tag="LOC_PROMOTION_TORTOISE_DESCRIPTION" Language="de_DE">
-			<Text>+10 [ICON_STRENGTH] Kampfstärke beim Verteidigen gegen [ICON_RANGE] Fernangriffe.</Text>
+			<Text>+7 [ICON_STRENGTH] Kampfstärke beim Verteidigen gegen Fernangriffe.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_SIEGE_RANGED_DEFENSE_NAME" Language="de_DE">
+			<Text>Belagerungsverteidigung</Text>
 		</Replace>
 		<!-- = Commando - Kommando (L2) = -->
 		<Replace Tag="LOC_PROMOTION_COMMANDO_DESCRIPTION" Language="de_DE">
@@ -2366,7 +2411,7 @@
 		<!-- == SIEGE - BELAGERUNG == -->
 		<!-- = Grape Shot - Kartätsche (L1) = -->
 		<Replace Tag="LOC_PROMOTION_GRAPE_SHOT_DESCRIPTION" Language="de_DE">
-			<Text>+7 [ICON_BOMBARD] Bombardierstärke beim Angriff auf Land-[ICON_UNIT] Einheiten.</Text>
+			<Text>+5 [ICON_BOMBARD] Bombardierstärke beim Angriff auf Land-Einheiten.</Text>
 		</Replace>
 		<!-- = Crew Weapons - Mannschaftswaffen (R1) = -->
 		<Replace Tag="LOC_PROMOTION_CREW_WEAPONS_DESCRIPTION" Language="de_DE">
@@ -2374,7 +2419,7 @@
 		</Replace>
 		<!-- = Shrapnel - Schrapnell (L2) = -->
 		<Replace Tag="LOC_PROMOTION_SHRAPNEL_DESCRIPTION" Language="de_DE">
-			<Text>+10 [ICON_BOMBARD] Bombardierstärke beim Angriff auf Land-[ICON_UNIT] Einheiten.</Text>
+			<Text>+7 [ICON_BOMBARD] Bombardierstärke beim Angriff auf Land-Einheiten.</Text>
 		</Replace>
 		<!-- = Shells - Projektile (R2) = -->
 		<Replace Tag="LOC_PROMOTION_SHELLS_DESCRIPTION" Language="de_DE">
@@ -2408,7 +2453,7 @@
 		</Replace>
 		<!-- = Guerrilla - Guerilla (R2) = -->
 		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="de_DE">
-			<Text>[ICON_MOVEMENT] Bewegung nach einem Angriff möglich.</Text>
+			<Text>Bewegung nach einem Angriff möglich. Ignoriert die gegnerische Kontrollzone.</Text>
 		</Replace>
 		<!-- = Endurance (Spyglass) - Ausdauer (Fernglas) (L3) = -->
 		<Replace Tag="LOC_PROMOTION_SPYGLASS_NAME" Language="de_DE">
@@ -3190,14 +3235,14 @@
 			<Text>Ankunft von Fremden</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL_DESC" Language="de_DE">
-			<Text>+2 [ICON_ENVOY] Gesandte für jenen Stadtstaat, in dem er etabliert wurde. +5 [ICON_STRENGTH] Kampfstärke für verbündete [ICON_UNIT] Einheiten im Gebiet dieser [ICON_DISTRICT_CITY_CENTER] Stadt. </Text>
+			<Text>Kann einem Stadtstaat zugewiesen werden, wo er 3 [ICON_ENVOY] Gesandte gewährt. +5 [ICON_STRENGTH] Kampfstärke für verbündete Einheiten innerhalb des Gebietes dieses Stadtstaates.[NEWLINE]Wenn er in einer beliebigen Stadt oder einem Stadtstaat etabliert ist, zählen an einen Stadtstaat gesendete [ICON_ENVOY] Gesandte doppelt, wenn du einen aktiven [ICON_TRADEROUTE] Handelsweg zu diesem Stadtstaat hast.</Text>
 		</Replace>
 		<!-- = Waka-Außenposten (L1) = -->
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_NAME" Language="de_DE">
 			<Text>Waka-Außenposten</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_DESC" Language="de_DE">
-			<Text>Deine [ICON_TRADEROUTE] Handelswege zu diesem Stadtstaat verdoppelt deine ihm zugewiesenen [ICON_ENVOY] Gesandten. Alle [ICON_DISTRICT_CITY_CENTER] Städte im Umkreis von 15 Feldern erhalten +25% [ICON_PRODUCTION] Produktion für [ICON_DISTRICT_COMMERCIAL_HUB] Handelszentrum-Bezirke und [ICON_DISTRICT_HARBOR] Hafen-Bezirke.</Text>
+			<Text>+30% [ICON_PRODUCTION] Produktion für den Bau von Handelszentrum- und Hafen-Bezirken in deinen Städten im Umkreis von 20 Feldern.</Text>
 		</Replace>
 		<!-- = Expedition nach Petén (R1) = -->
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_EXPEDITION_NAME" Language="de_DE">
@@ -3211,7 +3256,7 @@
 			<Text>Untergang von Jaguar Paw</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_DESC" Language="de_DE">
-			<Text>Alle [ICON_DISTRICT_CITY_CENTER] Städte im Umkreis von 15 Feldern erhalten +25% [ICON_PRODUCTION] Produktion für den Bau von [ICON_BUILDINGS] Gebäuden im [ICON_DISTRICT_CITY_CENTER] Stadtzentrum, [ICON_DISTRICT_COMMERCIAL_HUB] Handelszentrum- und [ICON_DISTRICT_HARBOR] Hafen-Bezirk.</Text>
+			<Text>+30% [ICON_PRODUCTION] Produktion für den Bau von Gebäuden im Handelszentrum-, Hafen- und Stadtzentrum-Bezirk in deinen Städten im Umkreis von 20 Feldern.</Text>
 		</Replace>
 		<!-- = Angriff auf Uaxactun (R2) = -->
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OVERSEER_NAME" Language="de_DE">
@@ -3231,7 +3276,7 @@
 			<Text>Aufseher der Könige</Text>
 		</Replace>
 		<Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_HEGEMONY_DESC" Language="de_DE">
-			<Text>+2 [ICON_Favor] Diplomatische Gunst-Punkte pro [ICON_TURN] Runde für jeden Stadtstaat, dessen Suzerän du bist. Betrifft alle Spieler.</Text>
+			<Text>+2 [ICON_FAVOR] Diplomatische Gunst und +3 [ICON_INFLUENCEPERTURN] Einflusspunkte pro Runde für jeden Stadtstaat, dessen Suzerän du bist.</Text>
 		</Replace>
 		
 		
@@ -3479,7 +3524,7 @@
 			<Text>Schaltet die Bauoption "Fischereiboote" für den Handwerker frei.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Nahrung und +1 [ICON_PRODUCTION] Produktion. Kann nur auf gültigen Ressourcen gebaut werden.[NEWLINE][NEWLINE]Wenn auf Luxusressourcen gebaut, erhält die [ICON_DISTRICT_CITY_CENTER] Stadt Zugriff zu dieser Ressource.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_QUARRY_DESCRIPTION" Language="de_DE">
-			<Text>Schaltet die Bauoption "Steinbrüche" für den Handwerker frei.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Produktion. +1 [ICON_PRODUCTION] Produktion nach Erforschung der Technologie "Militärtechnik" und +2 [ICON_PRODUCTION] Produktion nach Erforschung der Technologie "Raketentechnik". -1 Anziehungskraft für angrenzende Felder. Kann nur auf gültigen Bonus- oder Luxusressourcenfeldern (Stein, Marmor, Gips) gebaut werden.</Text>
+			<Text>Schaltet die Bauoption "Steinbruch" für den Handwerker frei.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Produktion (zusätzlich +1 auf flachen Feldern). +1 [ICON_PRODUCTION] Produktion nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Militärtechnik[ENDCOLOR] und +2 nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Raketentechnik[ENDCOLOR]. -1 Anziehungskraft für angrenzende Felder. Kann nur auf gültigen Bonus- oder Luxusressourcenfeldern (Stein, Marmor, Gips) gebaut werden.[NEWLINE][NEWLINE]Ermöglicht die Nutzung der Luxusressource, auf der die Modernisierung gebaut wurde.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_PLANTATION_DESCRIPTION" Language="de_DE">
 			<Text>Schaltet die Bauoption "Plantagen" für den Handwerker frei.[NEWLINE][NEWLINE]+2 [ICON_GOLD] Gold. +1 [ICON_PRODUCTION] Produktion, wenn auf flachen Feldern gebaut.[NEWLINE]Kann nur auf gültigen Ressourcen gebaut werden.[NEWLINE][NEWLINE]Wenn auf Luxusressourcen gebaut, erhält die [ICON_DISTRICT_CITY_CENTER] Stadt Zugriff zu dieser Ressource.</Text>
@@ -4193,7 +4238,7 @@
 		</Replace>
 		<!-- = Tempel der Artemis = -->
 		<Replace Tag="LOC_BUILDING_TEMPLE_ARTEMIS_DESCRIPTION" Language="de_DE">
-			<Text>Dieses [ICON_DISTRICT_WONDER] Weltwunder der Antike wird nach Erforschung der Technologie "Bogenschießen" freigeschaltet:[NEWLINE][NEWLINE]• +3 [ICON_FOOD] Nahrung.[NEWLINE]• +2 [ICON_HOUSING] Wohnraum.[NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit für jede "Jagdlager"-, "Weiden"- und "Plantagen"-Modernisierung im Umkreis von 4 Feldern in jenen [ICON_DISTRICT_CITY_CENTER] Städten, die im Besitz der jeweiligen Modernisierung sind.[NEWLINE]• +1000 [ICON_TOURISM] Tourismus durch Rockkonzerte.[NEWLINE][NEWLINE]Muss angrenzend an ein "Jagdlager" gebaut werden.[NEWLINE][NEWLINE]Grundkosten:[NEWLINE]110 [ICON_PRODUCTION] Produktion (Online-Geschwindigkeit).</Text>
+			<Text>Weltwunder der Antike.[NEWLINE][NEWLINE]• +1 [ICON_AMENITIES] Annehmlichkeit für jede "Jagdlager"-, "Weiden"- und "Plantagen"-Modernisierung im Umkreis von 3 Feldern in jenen Städten, die im Besitz der jeweiligen Modernisierung sind.[NEWLINE][NEWLINE]Muss angrenzend an ein "Jagdlager" gebaut werden.</Text>
 		</Replace>
 		<!-- = Pyramiden = -->
 		<Replace Tag="LOC_BUILDING_PYRAMIDS_DESCRIPTION" Language="de_DE">
@@ -4205,7 +4250,7 @@
 		</Replace>
 		<!-- = Gebel Barkal = -->
 		<Replace Tag="LOC_BUILDING_JEBEL_BARKAL_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Dieses [ICON_DISTRICT_WONDER] Weltwunder der Klassik wird nach Erforschung der Technologie "Eisenverarbeitung" freigeschaltet:[NEWLINE][NEWLINE]• +6 [ICON_RESOURCE_IRON] Eisen pro [ICON_TURN] Runde.[NEWLINE]• Jedes modernisierte "Strategische Ressourcen"-Feld im Umkreis von 4 Feldern gewährt jenen [ICON_DISTRICT_CITY_CENTER] Städten, die im Besitz der jeweiligen Modernisierung sind, +1 [ICON_AMENITIES] Annehmlichkeit.[NEWLINE]• +1000 [ICON_TOURISM] Tourismus durch Rockkonzerte.[NEWLINE][NEWLINE]Muss auf einem Hügelfeld, angrenzend an ein [ICON_RESOURCE_IRON] Eisen-Feld und an eine "Mine" gebaut werden.[NEWLINE][NEWLINE]Grundkosten:[NEWLINE]145 [ICON_PRODUCTION] Produktion (Online-Geschwindigkeit).</Text>
+			<Text>Weltwunder der Klassik.[NEWLINE][NEWLINE]• +6 [ICON_RESOURCE_IRON] Eisen pro Runde.[NEWLINE]• Jedes modernisierte Feld mit einer strategischen Ressource im Umkreis von 4 Feldern gewährt +1 [ICON_AMENITIES] Annehmlichkeit und +1 [ICON_PRODUCTION] Produktion.[NEWLINE][NEWLINE]Muss auf einem Hügelfeld, angrenzend an ein [ICON_RESOURCE_IRON] Eisen-Feld und an eine "Mine" gebaut werden.</Text>
 		</Replace>
 		<!-- = Koloss = -->
 		<Replace Tag="LOC_BUILDING_COLOSSUS_DESCRIPTION" Language="de_DE">
@@ -4321,7 +4366,7 @@
 		</Replace>
 		<!-- = Zeus-Statue = -->
 		<Replace Tag="LOC_BUILDING_STATUE_OF_ZEUS_DESCRIPTION" Language="de_DE">
-			<Text>Dieses [ICON_DISTRICT_WONDER] Weltwunder der Klassik wird nach Erforschung der Ausrichtung "Militärausbildung" freigeschaltet:[NEWLINE][NEWLINE]• +3 [ICON_GOLD] Gold.[NEWLINE]• Gewährt sofort 3 "Bogenschützen", 3 "Speerträger" und einen "Rammbock".[NEWLINE]• +35% [ICON_PRODUCTION] Produktion für Kavallerie-Abwehr-[ICON_UNIT] Einheiten in deinem Reich.[NEWLINE]• +1000 [ICON_TOURISM] Tourismus durch Rockkonzerte.[NEWLINE][NEWLINE]Muss auf einem flachen Landfeld, angrenzend an einen [ICON_DISTRICT_ENCAMPMENT] Lager-Bezirk mit einer "Kaserne" gebaut werden.[NEWLINE][NEWLINE]Grundkosten:[NEWLINE]200 [ICON_PRODUCTION] Produktion (Online-Geschwindigkeit).</Text>
+			<Text>Weltwunder der Klassik.[NEWLINE][NEWLINE]• Gewährt sofort 3 "Bogenschützen", 3 "Speerkämpfer" und einen "Rammbock".[NEWLINE]• +25% [ICON_PRODUCTION] Produktion für Kavallerie-Abwehr-Einheiten in deinem Reich.[NEWLINE][NEWLINE]Muss auf einem flachen Landfeld, angrenzend an einen Lager-Bezirk mit einer "Kaserne" gebaut werden.</Text>
 		</Replace>
 		<!-- = Mausoleum von Halikarnassos = -->
 		<Replace Tag="LOC_BUILDING_HALICARNASSUS_MAUSOLEUM_DESCRIPTION" Language="de_DE">
@@ -4739,13 +4784,13 @@
 		<!-- == RELIGIOUS - RELIGIÖSE == -->
 		<!-- = Armagh = -->
 		<Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="de_DE">
-			<Text>Deine Handwerker können die einzigartige Modernisierung "Kloster", durch den Verbrauch einer [ICON_CHARGES] Ladung bauen:[NEWLINE][NEWLINE]• +1 [ICON_FOOD] Nahrung.[NEWLINE]• +3 [ICON_FAITH] Glauben.[NEWLINE]• +1 [ICON_HOUSING] Wohnraum (zusätzlich +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung "Kolonialismus").[NEWLINE]• +0.5 [ICON_FAITH] Glauben für jeden angrenzenden [ICON_DISTRICT] Bezirk (zusätzlich +0.5 [ICON_FAITH] Glauben, nach Erforschung der Ausrichtung "Reformkirche".[NEWLINE]• +15 [ICON_Damaged] Heilung pro [ICON_TURN] Runde für [ICON_UNIT] Einheiten auf diesem Feld, die in dieser [ICON_TURN] Runde nicht angegriffen haben.[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie "Luftfahrt".[NEWLINE][NEWLINE]Kann nicht angrenzend an ein "Kloster" gebaut werden.</Text>
+			<Text>Deine Handwerker können die Modernisierung "Kloster" bauen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Nahrung, +2 [ICON_FAITH] Glauben und +1 [ICON_HOUSING] Wohnraum. +1 [ICON_FAITH] Glauben für je 2 angrenzende [ICON_DISTRICT] Bezirke, bzw. +1 für jeden angrenzenden [ICON_DISTRICT] Bezirk nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Reformkirche[ENDCOLOR]. Zusätzlich +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Kolonialismus[ENDCOLOR]. +15 Heilung pro Runde für verbündete religiöse Einheiten auf diesem Feld, die in dieser Runde nicht angegriffen haben. Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR]. Kann nicht angrenzend an ein anderes "Kloster" gebaut werden.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Deine Handwerker können die einzigartige Modernisierung "Kloster", durch den Verbrauch einer [ICON_CHARGES] Ladung bauen:[NEWLINE][NEWLINE]• +1 [ICON_FOOD] Nahrung.[NEWLINE]• +3 [ICON_FAITH] Glauben.[NEWLINE]• +1 [ICON_HOUSING] Wohnraum (zusätzlich +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung "Kolonialismus").[NEWLINE]• +0.5 [ICON_FAITH] Glauben für jeden angrenzenden [ICON_DISTRICT] Bezirk (zusätzlich +0.5 [ICON_FAITH] Glauben, nach Erforschung der Ausrichtung "Reformkirche".[NEWLINE]• +15 [ICON_Damaged] Heilung pro [ICON_TURN] Runde für [ICON_UNIT] Einheiten auf diesem Feld, die in dieser [ICON_TURN] Runde nicht angegriffen haben.[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie "Luftfahrt".[NEWLINE][NEWLINE]Kann nicht angrenzend an ein "Kloster" gebaut werden.</Text>
+			<Text>Deine Handwerker können die Modernisierung "Kloster" bauen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Nahrung, +2 [ICON_FAITH] Glauben und +1 [ICON_HOUSING] Wohnraum. +1 [ICON_FAITH] Glauben für je 2 angrenzende [ICON_DISTRICT] Bezirke, bzw. +1 für jeden angrenzenden [ICON_DISTRICT] Bezirk nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Reformkirche[ENDCOLOR]. Zusätzlich +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Kolonialismus[ENDCOLOR]. +15 Heilung pro Runde für verbündete religiöse Einheiten auf diesem Feld, die in dieser Runde nicht angegriffen haben. Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR]. Kann nicht angrenzend an ein anderes "Kloster" gebaut werden.</Text>
 		</Replace>
 		<Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="de_DE">
-			<Text>Deine Handwerker können die einzigartige Modernisierung "Kloster", durch den Verbrauch einer [ICON_CHARGES] Ladung bauen:[NEWLINE][NEWLINE]• +1 [ICON_FOOD] Nahrung.[NEWLINE]• +3 [ICON_FAITH] Glauben.[NEWLINE]• +1 [ICON_HOUSING] Wohnraum (zusätzlich +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung "Kolonialismus").[NEWLINE]• +0.5 [ICON_FAITH] Glauben für jeden angrenzenden [ICON_DISTRICT] Bezirk (zusätzlich +0.5 [ICON_FAITH] Glauben, nach Erforschung der Ausrichtung "Reformkirche".[NEWLINE]• +15 [ICON_Damaged] Heilung pro [ICON_TURN] Runde für [ICON_UNIT] Einheiten auf diesem Feld, die in dieser [ICON_TURN] Runde nicht angegriffen haben.[NEWLINE]• Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie "Luftfahrt".[NEWLINE][NEWLINE]Kann nicht angrenzend an ein "Kloster" gebaut werden.</Text>
+			<Text>Deine Handwerker können die Modernisierung "Kloster" bauen.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Nahrung, +2 [ICON_FAITH] Glauben und +1 [ICON_HOUSING] Wohnraum. +1 [ICON_FAITH] Glauben für je 2 angrenzende [ICON_DISTRICT] Bezirke, bzw. +1 für jeden angrenzenden [ICON_DISTRICT] Bezirk nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Reformkirche[ENDCOLOR]. Zusätzlich +1 [ICON_HOUSING] Wohnraum nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Kolonialismus[ENDCOLOR]. +15 Heilung pro Runde für verbündete religiöse Einheiten auf diesem Feld, die in dieser Runde nicht angegriffen haben. Gewährt [ICON_TOURISM] Tourismus entsprechend 100% des erzeugten [ICON_FAITH] Glaubens, nach Erforschung der Technologie [COLOR_FLOAT_SCIENCE]Luftfahrt[ENDCOLOR]. Kann nicht angrenzend an ein anderes "Kloster" gebaut werden.</Text>
 		</Replace>
 		<!-- = Chinguetti = -->
 		<Replace Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS" Language="de_DE">
@@ -5073,10 +5118,10 @@
 			<Text>Schaltet "Stadtverteidigung" frei, wodurch alle deine [ICON_DISTRICT_CITY_CENTER] Städte 300 Verteidigungsstärke und die [ICON_ABILITY] Fähigkeit erhalten [ICON_RANGE] Fernangriffe einzusetzen; ersetzt alle "Mauern"; "Rammbock" und "Belagerungsturm" sind wirkungslos.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_DESCRIPTION" Language="de_DE">
-			<Text>Wissenschaftssieg-Projekt: Schicke eine bemannte Rakete zum Mond; Bonus auf [ICON_CULTURE] Kultur, der dem 5-fachen deiner [ICON_SCIENCE] Wissenschaft pro [ICON_TURN] Runde entspricht. Dies ist die zweite Stufe des Wissenschaftssiegs.</Text>
+			<Text>Wissenschaftssieg-Projekt: Schicke eine bemannte Rakete zum Mond; gewährt 400 [ICON_FAVOR] Diplomatische Gunst und 5 [ICON_ENVOY] Gesandte. Dies ist die zweite Stufe des Wissenschaftssiegs.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_POPUP" Language="de_DE">
-			<Text>Du hast erfolgreich einen Menschen auf den Mond geschickt! Bonus auf [ICON_CULTURE] Kultur, der dem 5-fachen deiner [ICON_SCIENCE] Wissenschaft pro [ICON_TURN] Runde entspricht. Dies ist die zweite Stufe des Wissenschaftssiegs.</Text>
+			<Text>Du hast erfolgreich einen Menschen auf den Mond geschickt! Gewährt 400 [ICON_FAVOR] Diplomatische Gunst und 5 [ICON_ENVOY] Gesandte. Dies ist die zweite Stufe des Wissenschaftssiegs.</Text>
 		</Replace>
 		<Replace Tag="LOC_ROUTE_RAILROAD_DESCRIPTION" Language="de_DE">
 			<Text>Kann nur von "Militärpionieren" gebaut werden. Verbraucht keine Ladung, jedoch 1 [ICON_RESOURCE_IRON] Eisen.[NEWLINE][NEWLINE]Beschleunigt die [ICON_MOVEMENT] Bewegung von [ICON_UNIT] Einheiten, die sich von einem Schienengleis zum anderen bewegen erheblich. [ICON_TradeRoute] Handelswege, die über Schienen reisen, können das [ICON_GOLD] Gold, das sie von [ICON_DISTRICT] Bezirken am Zielort erhalten, vervielfachen.</Text>
@@ -5323,7 +5368,7 @@
 			<Text>Gewährt allen Militär-[ICON_UNIT] Einheiten den Flankierungs- und Unterstützungs-Bonus, außer Land-Fernkampf-[ICON_UNIT] Einheiten und Marine-Fernkampf-[ICON_UNIT] Einheiten.</Text>
 		</Replace>
 		<Replace Tag="LOC_CIVIC_POLITICAL_PHILOSOPHY_DESCRIPTION" Language="de_DE">
-			<Text>Alle Nahkampf-, Kavallerie-Abwehr- und Marine-Nahkampf-[ICON_UNIT] Einheiten verlieren den Malus von -4 [ICON_STRENGTH] Kampfstärke.</Text>
+			<Text>+4 [ICON_STRENGTH] Kampfstärke für alle Land-Nahkampf-, Kavallerie-Abwehr- und Marine-Nahkampf-Einheiten sowie für "Mönchskrieger" und "Nihangs".</Text>
 		</Replace>
 		<Replace Tag="LOC_CIVIC_MEDIEVAL_FAIRES_DESCRIPTION" Language="de_DE">
 			<Text>+1 [ICON_Food] Nahrung für die Modernisierung "Plantage".</Text>
@@ -5696,7 +5741,7 @@
 		<!-- == MILITARY POLICIES - MILITÄR POLITIK-PLÄTZE == -->
 		<!-- = Discipline = -->
 		<Replace Tag="LOC_POLICY_DISCIPLINE_DESCRIPTION" Language="de_DE">
-			<Text>+1 [ICON_VisSecret] Sicht für Aufklärungs-[ICON_UNIT] Einheiten; +10 [ICON_STRENGTH] Kampfstärke für [ICON_UNIT] Einheiten gegen [ICON_BARBARIAN] Barbaren.</Text>
+			<Text>+1 Sicht für Aufklärungs-Einheiten (ab der Runde nach dem Einsetzen dieser Karte).[NEWLINE]+10 [ICON_STRENGTH] Kampfstärke gegen [ICON_BARBARIAN] Barbaren.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_SURVEY_DESCRIPTION" Language="de_DE">
 			<Text>+100% Erfahrung für Aufklärungs-[ICON_UNIT] Einheiten.</Text>
@@ -6265,7 +6310,7 @@
 		
 		<!-- == GREAT GENERAL - GROßER GENERAL == -->		
 		<Replace Tag="LOC_GREATPERSON_BOUDICA_ACTIVE" Language="de_DE">
-			<Text>Erzeugt sofort einen "Militärpionier" in deiner [ICON_Capital] Hauptstadt.</Text>
+			<Text>Erzeugt sofort einen "Militärpionier" (2 [ICON_CHARGES] Ladungen) in deiner [ICON_CAPITAL] Hauptstadt.</Text>
 		</Replace>
 		<Replace Tag="LOC_GREATPERSON_AETHELFLAED_ACTIVE" Language="de_DE">
 			<Text>Erzeugt sofort ein "Trebuchet" in deiner [ICON_CAPITAL] Hauptstadt.</Text>
@@ -10572,6 +10617,57 @@
 	    <Replace Tag="LOC_NAMED_LAKE_AUSTRIA_1_NAME" Language="de_DE">
 			<Text>Neusiedler See</Text>
 		</Replace>
+	    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME" Language="de_DE">
+	    	<Text>Subutai</Text>
+	    </Replace>
+	    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN_NAME" Language="de_DE">
+	    	<Text>Albrecht von Wallenstein</Text>
+	    </Replace>
+	    <Replace Tag="LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE" Language="de_DE">
+	    	<Text>Dieser Lager-Bezirk und seine Gebäude erzeugen +100% [ICON_GREATGENERAL] Großer General-Punkte.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE" Language="de_DE">
+	    	<Text>Baut sofort eine "Kaserne" (falls die Stadt keine "Stallungen" hat) und eine "Waffenkammer" in diesem Bezirk. +2 [ICON_PRODUCTION] Produktion für "Waffenkammern".</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_NAME" Language="de_DE">
+	    	<Text>Politische Philosophie</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="de_DE">
+	    	<Text>+4 [ICON_STRENGTH] Kampfstärke nach Erforschung der Ausrichtung [COLOR:212,115,212,255]Politische Philosophie[ENDCOLOR].</Text>
+	    </Replace>
+	    <Replace Tag="LOC_PROJECT_LAUNCH_EARTH_SATELLITE_DESCRIPTION" Language="de_DE">
+	    	<Text>Projekt für Weltraumrennen, das einen kleinen Satelliten in den Orbit befördert. Deckt die Geografie unentdeckter Orte auf der Welt auf, gewährt einen [ICON_CULTURE] Kulturbonus, der dem 5-fachen deiner [ICON_SCIENCE] Wissenschaft pro Runde entspricht, und markiert den ersten Schritt in Richtung Wissenschaftssieg.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_PROJECT_LAUNCH_MARS_BASE_DESCRIPTION" Language="de_DE">
+	    	<Text>Projekt für Weltraumrennen, das eine kleine menschliche Basis auf der Marsoberfläche einrichtet. Gewährt +1 Stufe der diplomatischen Sichtbarkeit bei allen Zivilisationen und markiert den dritten Schritt in Richtung Wissenschaftssieg.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION" Language="de_DE">
+	    	<Text>Projekt für Weltraumrennen, das pro Runde 1 Lichtjahr durch die Tiefen des Alls reist, um die Menschheit auf ein anderes Sternensystem zu verbreiten. Gewährt bei Abschluss 3000 [ICON_GOLD] Gold. Führt zum Wissenschaftssieg, wenn es ankommt. Kann durch andere Projekte beschleunigt werden.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_VIZSOURCE_BBG_MARS_BASE" Language="de_DE">
+	    	<Text>Mars-Expeditionsprojekt</Text>
+	    </Replace>
+	    <Replace Tag="LOC_VIZSOURCE_ACTION_BBG_MARS_BASE" Language="de_DE">
+	    	<Text>Schließe das Mars-Expeditionsprojekt ab.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_NAME" Language="de_DE">
+	    	<Text>Grundausbildung</Text>
+	    </Replace>
+	    <Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_DESCRIPTION" Language="de_DE">
+	    	<Text>-1 [ICON_GOLD] Gold Unterhaltskosten pro Runde für jede Militär-Einheit.[NEWLINE]+100% Erfahrung für Aufklärungs-Einheiten.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_NAME" Language="de_DE">
+	    	<Text>Disziplin</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_DESC" Language="de_DE">
+	    	<Text>Disziplin: +1 Sicht.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME" Language="de_DE">
+	    	<Text>Boudicca</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="de_DE">
+	    	<Text>-1 Bau-Ladung (gewährt durch Boudicca).</Text>
+	    </Replace>
 		
 		<!-- = Diplo Text = -->
 		

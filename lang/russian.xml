@@ -59,7 +59,7 @@
             <Text>+100% к [ICON_PRODUCTION] производству промышленных зон и акведуков. Промышленные зоны дают +2 [ICON_Amenities] довольства, а здания в них +2 [icon_culture] культуры. После строительства промышленных зон и построек в них вы получаете бесплатный юнит ближнего боя, на создание и содержание этого юнита не расходуются стратегические ресурсы. Плантации дают -2 лояльности за ход.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_LINCOLN_EXPANSION_DESCRIPTION" Language="ru_RU">
-            <Text>+100% к [ICON_PRODUCTION] производству промышленных зон и акведуков. Промышленные зоны дают +2 [ICON_Amenities] довольства, а здания в них +2 [icon_culture] культуры. После строительства промышленных зон и построек в них вы получаете бесплатный юнит ближнего боя, на создание и содержание этого юнита не расходуются стратегические ресурсы. Плантации дают -2 лояльности за ход.</Text>
+            <Text>+100% к [ICON_PRODUCTION] производству промышленных зон и акведуков. Промышленные зоны дают +2 [ICON_AMENITIES] довольства и +3 лояльности за ход. Здания в промышленных зонах дают +2 [ICON_CULTURE] культуры. Плантации дают -2 лояльности за ход.[NEWLINE][NEWLINE]После строительства промышленной зоны и построек в ней вы получаете бесплатный юнит ближнего боя; на создание и содержание этого юнита не расходуются стратегические ресурсы.[NEWLINE][NEWLINE]Содержание всех юнитов снижено на 1 [ICON_GOLD] золота.</Text>
         </Replace>
         <Replace Tag="LOC_ABILITY_LINCOLN_MELEE_UNITS_COMBAT_DESCRIPTION" Language="ru_RU">
             <Text>+5 [ICON_Strength] боевой мощи (Авраам Линкольн)</Text>
@@ -341,7 +341,7 @@
         <!-- == BYZANTIUM - Византия == -->
         <!-- leader ability (Theodora)- Феодора-->
         <Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="ru_RU">
-            <Text>Священные места получают +1 [ICON_CULTURE] культуры за каждый соседний район после открытия Политической Философии. Фермы дают [Icon_Faith] веру за соседство с ипподромами и священными местами.</Text>
+            <Text>После открытия социального института [COLOR:212,115,212,255]Политическая философия[ENDCOLOR] священные места получают +1 [ICON_CULTURE] культуры за каждый соседний район (+2 после открытия социального института [COLOR:212,115,212,255]Строительная инженерия[ENDCOLOR]). Фермы дают +1 [ICON_FAITH] веры за соседство с ипподромами и священными местами.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_THEODORA_HOLYSITE_CULTURE" Language="ru_RU">
             <Text>+{1_num} [ICON_CULTURE] культуры за {1_Num : plural 1?соседний район; other?соседние районы;}.</Text>
@@ -409,6 +409,9 @@
         <Replace Tag="LOC_OWNER_PARK_COMBAT_BONUS_DESCRIPTION" Language="ru_RU">
             <Text>+{1_Amount} к боевой мощи в 4 клетках от своего Национального Парка</Text>
         </Replace>
+        <Replace Tag="LOC_IMPROVEMENT_ICE_HOCKEY_RINK_DESCRIPTION" Language="ru_RU">
+        	<Text>Уникальное улучшение Канады, доступное строителям после открытия социального института [COLOR:212,115,212,255]Дипломатическая служба[ENDCOLOR]. Можно построить на тундре, тундровых холмах, снегу и заснеженных холмах. Одно улучшение на город.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры за каждую соседнюю клетку тундры, тундровых холмов, снега и заснеженных холмов.[NEWLINE]+1 [ICON_AMENITIES] довольства и +2 престижа соседним клеткам.[NEWLINE]+2 [ICON_FOOD] пищи и [ICON_PRODUCTION] производства после открытия социального института [COLOR:212,115,212,255]Профессиональный спорт[ENDCOLOR].[NEWLINE]+4 [ICON_CULTURE] культуры, если расположено рядом со стадионом.[NEWLINE]+2 [ICON_CULTURE] культуры, если расположено рядом с развлекательным комплексом, после открытия социального института [COLOR:212,115,212,255]Урбанизация[ENDCOLOR].[NEWLINE][NEWLINE]Приносит [ICON_TOURISM] туризм от культуры после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].</Text>
+        </Replace>
 
         <!-- == CHINA - Китай == -->
         <!-- = civilization ability = -->
@@ -424,10 +427,10 @@
         </Replace>
         <!-- = leader ability (Mandate of Heaven) - Цинь (Небесный Мандат) = -->
         <Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_DESCRIPTION" Language="ru_RU">
-            <Text>При строительстве чудес Древнего Мира и Античности можно потратить [ICON_Charges] заряд рабочего для получения 15% [ICON_PRODUCTION] производства чуда.[NEWLINE]Достроенные чудеса приносят +1 [ICON_Food] пищи, а также дают случайное [ICON_TechBoosted] ускорение и [ICON_CivicBoosted] вдохновение эпохи данного чуда, если такие доступны. Строители получают дополнительный [ICON_Charges] заряд.[NEWLINE][NEWLINE]Великая Стена приносит +1 [ICON_GOLD] золота и +1 [ICON_FAITH] веры при соседстве с другой Великой стеной.</Text>
+            <Text>Строители получают дополнительный [ICON_CHARGES] заряд. При строительстве чудес Древнего мира и Античности можно потратить [ICON_CHARGES] заряд строителя для получения 15% [ICON_PRODUCTION] производства чуда. +1 [ICON_FOOD] пищи за каждое чудо света, построенное в городе. Каналы становятся доступны после изучения технологии [COLOR_FLOAT_SCIENCE]Каменная кладка[ENDCOLOR].[NEWLINE][NEWLINE]Достроенные чудеса дают случайное [ICON_TechBoosted] ускорение и [ICON_CivicBoosted] вдохновение эпохи данного чуда, если такие доступны.[NEWLINE][NEWLINE]Клетки Великой стены, соседствующие с другой клеткой Великой стены, получают +3 [ICON_FAITH] веры.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_FIRST_EMPEROR_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>При строительстве чудес Древнего Мира и Античности можно потратить [ICON_Charges] заряд рабочего для получения 15% [ICON_PRODUCTION] производства чуда.[NEWLINE]Достроенные чудеса приносят +1 [ICON_Food] пищи, а также дают случайное [ICON_TechBoosted] ускорение и [ICON_CivicBoosted] вдохновение эпохи данного чуда, если такие доступны. Строители получают дополнительный [ICON_Charges] заряд.[NEWLINE]Каналы становятся доступны после исследования каменной кладки.[NEWLINE][NEWLINE]Великая Стена приносит +1 [ICON_GOLD] золота и +1 [ICON_FAITH] веры при соседстве с другой Великой стеной.</Text>
+            <Text>Строители получают дополнительный [ICON_CHARGES] заряд. При строительстве чудес Древнего мира и Античности можно потратить [ICON_CHARGES] заряд строителя для получения 15% [ICON_PRODUCTION] производства чуда. +1 [ICON_FOOD] пищи за каждое чудо света, построенное в городе. Каналы становятся доступны после изучения технологии [COLOR_FLOAT_SCIENCE]Каменная кладка[ENDCOLOR].[NEWLINE][NEWLINE]Достроенные чудеса дают случайное [ICON_TechBoosted] ускорение и [ICON_CivicBoosted] вдохновение эпохи данного чуда, если такие доступны.[NEWLINE][NEWLINE]Клетки Великой стены, соседствующие с другой клеткой Великой стены, получают +3 [ICON_FAITH] веры.</Text>
         </Replace>
         <!-- = leader ability (Unifer) - Цинь (Освободитель) = -->
         <Replace Tag="LOC_TRAIT_LEADER_QIN_ALT_DESCRIPTION" Language="ru_RU">
@@ -448,7 +451,7 @@
         </Replace>
         <!-- = leader ability (Wu Zetian) - У Цзэтянь = -->
         <Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="ru_RU">
-            <Text>При выполнении операций против вражеских цивилизаций уровень всех шпионов увеличивается на 1. За каждую успешную шпионскую операцию вы получаете [ICON_Faith] веру, [ICON_Culture] культуру и [ICON_SCIENCE] науку в количестве 100% от произведенных указанным городом за этот ход. После исследования госслужбы вы получаете бесплатного шпиона (и дополнительную ячейку шпиона). Можно покупать шпионов за [ICON_Faith] веру. [NEWLINE]Ваши наземные боевые юниты в радиусе 3 клеток от юнитов разведки получают +3 [ICON_Strength] боевой мощи.[NEWLINE]Каждое построенное здание в правительственной площади и дипломатическом квартале приносит случайное [ICON_TechBoosted] ускорение и [ICON_CivicBoosted] вдохновение.[NEWLINE][NEWLINE]Великая Стена приносит +1 [Icon_Science] науки при соседстве с другой Великой стеной.</Text>
+            <Text>После открытия социального института [COLOR:212,115,212,255]Божественное право[ENDCOLOR] вы получаете бесплатного шпиона (и дополнительную ячейку шпиона). Можно покупать шпионов за [ICON_FAITH] веру. При выполнении наступательных операций уровень всех шпионов увеличивается на 1. За каждую успешную наступательную шпионскую операцию вы также получаете 100% [ICON_SCIENCE] науки, [ICON_CULTURE] культуры и [ICON_FAITH] веры, произведенных указанным городом за этот ход.[NEWLINE][NEWLINE]Наземные юниты в радиусе 3 клеток от юнита разведки получают +3 [ICON_STRENGTH] боевой мощи.[NEWLINE][NEWLINE]Каждое построенное здание в правительственной площади или дипломатическом квартале приносит случайное [ICON_TechBoosted] ускорение и [ICON_CivicBoosted] вдохновение.[NEWLINE][NEWLINE]Клетки Великой стены, соседствующие с другой клеткой Великой стены, получают +1 [ICON_SCIENCE] науки.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_SPY_ABILITY_PREVIEW" Language="ru_RU">
             <Text>+2 [ICON_Strength] боевой мощи в трёх клетках от шпиона.</Text>
@@ -554,7 +557,7 @@
 
         <!-- = leader ability - Вильгельмина = -->
         <Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="ru_RU">
-            <Text>Ваши [ICON_TradeRoute] торговые пути к своим городам дают исходному пункту +2 лояльности за ход. [ICON_TradeRoute] Торговые пути к иностранным городам или от них дают вам +2 [ICON_Culture] культуры вам и +1 [ICON_Culture] культуры отправителю.[NEWLINE][NEWLINE]Кампуса приносят +1 [ICON_GREATADMIRAL] очко Великого Флотоводца в ход.[NEWLINE][NEWLINE]Морские юниты получают +3 к [ICON_STRENGTH] боевой мощи на клетках с польдером.[NEWLINE][ICON_BULLET]Привязка: T2 реки, T3 побережье.</Text>
+            <Text>Ваши [ICON_TRADEROUTE] торговые пути к своим городам дают городу отправления +2 лояльности за ход. [ICON_TRADEROUTE] Торговые пути к иностранным городам или от них дают +2 [ICON_CULTURE] культуры вам и +2 [ICON_CULTURE] культуры отправителю. Морские юниты получают +3 [ICON_STRENGTH] к боевой мощи при обороне на клетках с польдером. Голландские кампусы приносят +1 очко [ICON_GREATADMIRAL] великого флотоводца.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_POLDER_DEFENSIVE_CS" Language="ru_RU">
             <Text>+3 боевой мощи при обороне на Польдере (Радио Оранье)</Text>
@@ -593,7 +596,7 @@
         </Replace>
         <!-- = leader ability (Ramses II) - Рамзес 2 = -->
         <Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="ru_RU">
-            <Text>После постройки чудес получает [ICON_CULTURE] культуру в объеме 25% от стоимости строительства; после постройки зданий - 10%, повышается до 20%, если в городе есть чудо света.[NEWLINE][NEWLINE] Священные места приносят +1 [ICON_PRODUCTION], если построены на реке.[NEWLINE]+15% к [ICON_PRODUCTION] производству священных мест и промышленных зон, если город основан на реке.</Text>
+            <Text>После постройки зданий получает [ICON_CULTURE] культуру в объеме 10% от стоимости строительства (вдвое больше, если в городе есть чудо света); после постройки чудес – 20% [ICON_CULTURE] культуры. Священные места приносят +1 [ICON_PRODUCTION] производства, если построены рядом с рекой.[NEWLINE][NEWLINE]+15% к производству священных мест и промышленных зон, если город основан на реке.</Text>
         </Replace>
         <!-- = unique unit - Лучники на колесницах Марьянну = -->
         <Replace Tag="LOC_UNIT_EGYPTIAN_CHARIOT_ARCHER_DESCRIPTION" Language="ru_RU">
@@ -607,7 +610,7 @@
         </Replace>
         <!-- = unique improvement - Сфинкс = -->
         <Replace Tag="LOC_IMPROVEMENT_SPHINX_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение Египта.[NEWLINE][NEWLINE]+2 [ICON_Faith] веры, +1 [ICON_Culture] культуры и +1 престиж. +1 [ICON_Faith] вера и +1 [ICON_CULTURE] культура рядом с чудом света. +1 [ICON_FOOD] пища и +1 [ICON_PRODUCTION] производство в пустыне или +1 [ICON_CULTURE] культура на поймах.[NEWLINE][NEWLINE]Дополнительная [ICON_CULTURE] культура после открытия Дипломатический Службы. Дает туризм после открытия авиации. Нельзя построить рядом с другим сфинском, на снегу и снежных холмах.</Text>
+            <Text>Уникальное улучшение Египта, доступное строителям после открытия социального института [COLOR:212,115,212,255]Мастерство[ENDCOLOR]. Нельзя построить рядом с другим сфинксом. Нельзя построить на снегу.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры и +1 [ICON_FAITH] веры.[NEWLINE]+1 [ICON_FOOD] пищи на равнинах. +1 [ICON_PRODUCTION] производства на лугах.[NEWLINE]+1 [ICON_CULTURE] культуры, если построено на пойме.[NEWLINE]+1 [ICON_FAITH] веры после открытия социального института [COLOR:212,115,212,255]Божественное право[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] культуры после открытия социального института [COLOR:212,115,212,255]Дипломатическая служба[ENDCOLOR].[NEWLINE]+1 [ICON_FAITH] веры и +1 [ICON_CULTURE] культуры, если построено рядом с чудом света.[NEWLINE]+1 [ICON_FOOD] пищи и +1 [ICON_PRODUCTION] производства, если построено в пустыне (не на пойме) или на пустынных холмах.[NEWLINE]+2 престижа соседним клеткам.[NEWLINE][NEWLINE]Приносит [ICON_TOURISM] туризм после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].</Text>
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_SPHINX_EXPANSION2_DESCRIPTION" Language="ru_RU">
             <Text>Уникальное улучшение Египта.[NEWLINE][NEWLINE]+2 [ICON_Faith] веры, +1 [ICON_Culture] культуры и +2 престижа соседним клеткам.[NEWLINE][NEWLINE]+1 [ICON_Faith] веры и +1 [ICON_CULTURE] культуры рядом с чудом света. +1 [ICON_FOOD] пищи и +1 [ICON_PRODUCTION] производства в пустыне (кроме пустынных пойм) или на пустынных холмах, +1 [ICON_FOOD] пищи на клетках равнин, +1 [ICON_PRODUCTION] производства на клетках лугов. +1 [ICON_CULTURE] культуры на пойме.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры при открытии Дипломатической службы. Даёт [ICON_TOURISM] туризм после изучения Полёта.[NEWLINE][NEWLINE]Нельзя построить рядом с другим сфинксом, а также на снегу.</Text>
@@ -662,7 +665,7 @@
         </Replace>
         <!-- = leader ability (Victoria (Age Of Steam) Виктория (Эпоха паровых машин) = -->
         <Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="ru_RU">
-            <Text>+1 [ICON_PRODUCTION] производства на обработанных стратегических ресурсах.[NEWLINE]+20% [ICON_PRODUCTION] к производству построек в промышленной зоне. +5% [ICON_PRODUCTION] производства в городе за каждую фабрику и электростанцию в промышленной зоне этого города. Промышленные зоны получают стандартный бонус соседства от Верфей Королевского Флота.[NEWLINE]Маяк приносит +1 [ICON_GreatEngineer] очко Великого Инженера в ход.</Text>
+            <Text>+5% [ICON_PRODUCTION] производства в городе за каждую фабрику и электростанцию в этом городе. Промышленные зоны получают стандартный бонус соседства от верфей Королевского флота. +20% [ICON_PRODUCTION] к производству построек в промышленной зоне.[NEWLINE]+1 [ICON_PRODUCTION] производства на всех обработанных стратегических ресурсах после открытия социального института [COLOR:212,115,212,255]Ранняя империя[ENDCOLOR].[NEWLINE]Маяк приносит +1 [ICON_GREATENGINEER] очко великого инженера в ход.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_AOS_ADJENCY_IZ_RND_DESC" Language="ru_RU">
             <Text>+2 производства [ICON_Production] от Верфей Королевского Флота.</Text>
@@ -700,10 +703,10 @@
         </Replace>
         <!-- = unique improvement - Скальный храм = -->
         <Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение Эфиопии.[NEWLINE][NEWLINE]+1 престижа соседним клеткам.[NEWLINE][NEWLINE]+1 [ICON_Faith] веры за каждую соседнюю клетку с холмами и горами. После исследования авиации дает [ICON_TOURISM] туризм, равный [ICON_FAITH] вере.[NEWLINE][NEWLINE]Можно построить только на холмах и вулканической почве. Нельзя построить рядом с другим Скальным храмом. Может быть только разорено, но не уничтожено стихийными бедствиями.</Text>
+            <Text>Уникальное улучшение Эфиопии, доступное строителям после открытия социального института [COLOR:212,115,212,255]Драма и поэзия[ENDCOLOR]. Можно построить только на холмах или вулканической почве, не рядом с другим скальным храмом. Может быть только разорено, но не уничтожено стихийными бедствиями.[NEWLINE][NEWLINE]+1 [ICON_FOOD] пищи и +3 [ICON_FAITH] веры.[NEWLINE]+1 [ICON_FAITH] веры после открытия социального института [COLOR:212,115,212,255]Феодализм[ENDCOLOR].[NEWLINE]+1 [ICON_FAITH] веры после открытия социального института [COLOR:212,115,212,255]Реформация[ENDCOLOR].[NEWLINE]+1 престижа соседним клеткам.[NEWLINE][NEWLINE]Приносит [ICON_TOURISM] туризм от [ICON_FAITH] веры после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].</Text>
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение Эфиопии.[NEWLINE][NEWLINE]+1 престижа соседним клеткам.[NEWLINE][NEWLINE]+1 [ICON_Faith] веры за каждую соседнюю клетку с холмами и горами. После исследования авиации дает [ICON_TOURISM] туризм, равный [ICON_FAITH] вере.[NEWLINE][NEWLINE]Можно построить только на холмах и вулканической почве. Нельзя построить рядом с другим Скальным храмом.</Text>
+            <Text>Уникальное улучшение Эфиопии, доступное строителям после открытия социального института [COLOR:212,115,212,255]Драма и поэзия[ENDCOLOR]. Можно построить только на холмах или вулканической почве, не рядом с другим скальным храмом.[NEWLINE][NEWLINE]+1 [ICON_FOOD] пищи и +3 [ICON_FAITH] веры.[NEWLINE]+1 [ICON_FAITH] веры после открытия социального института [COLOR:212,115,212,255]Феодализм[ENDCOLOR].[NEWLINE]+1 [ICON_FAITH] веры после открытия социального института [COLOR:212,115,212,255]Реформация[ENDCOLOR].[NEWLINE]+1 престижа соседним клеткам.[NEWLINE][NEWLINE]Приносит [ICON_TOURISM] туризм от [ICON_FAITH] веры после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].</Text>
         </Replace>
 
         <!-- == FRANCE - Франция == -->
@@ -764,10 +767,10 @@
             <Text>Гордый Верцингеториг, будь всегда начеку перед теми, кто угрожает Галлии. Объедини свои разрозненные племена и призови своих верных воинов. Укрепи города и поселения, пусть стены стоят несокрушимо. Храни свой народ в безопасности и достатке — и твоё имя войдёт в легенды.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION" Language="ru_RU">
-            <Text>Рудники получают +1 [ICON_CULTURE] культуры после изучения Обработки бронзы. Мастерские дают 1 [ICON_INFLUENCEPERTURN] очко влияния в ход.</Text>
+            <Text>+1 [ICON_CULTURE] культуры на рудниках после изучения технологии [COLOR_FLOAT_SCIENCE]Обработка бронзы[ENDCOLOR].[NEWLINE][NEWLINE]Мастерские дают +1 [ICON_INFLUENCEPERTURN] очко влияния в ход. Вербовка [ICON_GREATENGINEER] великого инженера дает 1 [ICON_ENVOY] посла.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_DESCRIPTION_DLC" Language="ru_RU">
-            <Text>Рудники получают +1 [ICON_CULTURE] культуры после изучения Обработки бронзы. Мастерские дают 1 [ICON_INFLUENCEPERTURN] очко влияния в ход.</Text>
+            <Text>+1 [ICON_CULTURE] культуры на рудниках после изучения технологии [COLOR_FLOAT_SCIENCE]Обработка бронзы[ENDCOLOR].[NEWLINE][NEWLINE]Мастерские дают +1 [ICON_INFLUENCEPERTURN] очко влияния в ход. Вербовка [ICON_GREATENGINEER] великого инженера дает 1 [ICON_ENVOY] посла.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_NAME" Language="ru_RU">
             <Text>Галльская конфедерация</Text>
@@ -820,21 +823,21 @@
         </Replace>
         <!-- = leader ability (Frederick Barbarossa) - Фридрих Барбаросса = -->
         <Replace Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION" Language="ru_RU"><!-- add icon -->
-            <Text>Дополнительная ячейка военного курса при любом [ICON_Government] правительстве. +7 [ICON_Strength] боевой мощи против городов-государств и уникальных юнитов других цивилизаций.[NEWLINE]Ганзы получают повышенный бонус соседства от военных лагерей.</Text>
+            <Text>Дополнительная ячейка [COLOR:217,67,67,255]военного[ENDCOLOR] курса при любом [ICON_GOVERNMENT] правительстве.[NEWLINE]+7 [ICON_STRENGTH] боевой мощи против городов-государств и уникальных юнитов.[NEWLINE]Ганзы получают повышенный бонус соседства от священных мест (+2 [ICON_PRODUCTION] производства за каждое соседнее священное место).[NEWLINE]Священные места приносят +1 [ICON_FAITH] веры в центре города за каждый соседний ресурс (клетки ресурсов не обязательно должны обрабатываться).[NEWLINE]Получает уникальный юнит «Тевтонский рыцарь».</Text>
         </Replace>
         <!-- Tiger I - Тигр 1 -->
         <Replace Tag="LOC_UNIT_GERMAN_PANZER_NAME" Language="ru_RU">
             <Text>Тигр I</Text>
         </Replace>
         <Replace Tag="LOC_UNIT_GERMAN_PANZER_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный юнит Фридриха Барбароссы. Сильнее обычного танка, которого он заменяет.[NEWLINE]Получает +3 [ICON_Strength] боевой мощи, если не находится рядом с другим Тигром.</Text>
+            <Text>Уникальный немецкий юнит Нового времени, заменяющий танк. Имеет +3 [ICON_Strength] к боевой мощи и еще +3 [ICON_Strength] к боевой мощи, если не находится рядом с другим «Тигром I».</Text>
         </Replace>
         <Replace Tag="LOC_BBG_PANZER_CS_NOT_ADJACENT_PANZER_DESC" Language="ru_RU">
             <Text>+3 [ICON_Strength] боевой мощи, если не находится рядом с другим Тигром.</Text>
         </Replace>
         <!-- = leader ability (Ludwig II) - Людвиг 2= -->
         <Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="ru_RU"><!-- add icon -->
-            <Text>Чудеса, даже не достроенные, получают +1 к [ICON_CULTURE] культуре за каждый район по соседству. Эта [ICON_CULTURE] культура отображается в доходах города. После открытия замков все бонусы [ICON_CULTURE] культуры за соседство также дают [ICON_TOURISM] туризм.[NEWLINE]Ганзы получают повышенный бонус соседства от центров коммерции.</Text>
+            <Text>Чудеса, даже недостроенные, получают +1 к [ICON_CULTURE] культуре за каждый соседний [ICON_DISTRICT] район в качестве бонуса соседства (+2 после открытия социального института [COLOR:212,115,212,255]Дипломатическая служба[ENDCOLOR]). После постройки замков все бонусы [ICON_CULTURE] культуры за соседство также дают [ICON_TOURISM] туризм. Центры коммерции активируют культурный захват.[NEWLINE]Ганзы получают повышенный бонус соседства от центров коммерции.</Text>
         </Replace>
         <!-- unique district - Ганза -->
         <Replace Tag="LOC_DISTRICT_HANSA_EXPANSION2_DESCRIPTION" Language="ru_RU">
@@ -868,16 +871,16 @@
         </Replace>
         <!-- = unique district - Акрополь= -->
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Греции, заменяющий театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культура за каждый соседний район и дополнительно +1 [ICON_Culture] культура за соседство с центром города. +2 [ICON_Culture] культуры за каждое соседнее чудо света. Можно построить только на холмах.</Text>
+            <Text>Уникальный район Греции, заменяющий театральную площадь. Дешевле в производстве. Можно построить только на холмах.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры за каждый соседний район.[NEWLINE]+2 [ICON_CULTURE] культуры за соседний центр города.[NEWLINE]+2 [ICON_CULTURE] культуры за каждое соседнее чудо света.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION1_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Греции, заменяющий театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культура за каждый соседний район и дополнительно +1 [ICON_Culture] культура за соседство с центром города. +2 [ICON_Culture] культуры за каждое соседнее чудо света. Можно построить только на холмах.</Text>
+            <Text>Уникальный район Греции, заменяющий театральную площадь. Дешевле в производстве. Можно построить только на холмах.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры за каждый соседний район.[NEWLINE]+2 [ICON_CULTURE] культуры за соседний центр города.[NEWLINE]+2 [ICON_CULTURE] культуры за каждое соседнее чудо света.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Греции, заменяющий театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культура за каждый соседний район и дополнительно +1 [ICON_Culture] культура за соседство с центром города. +2 [ICON_Culture] культуры за каждое соседнее чудо света, развлекательный комплекс и аквапарк. Можно построить только на холмах.</Text>
+            <Text>Уникальный район Греции, заменяющий театральную площадь. Дешевле в производстве. Можно построить только на холмах.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры за каждый соседний район.[NEWLINE]+2 [ICON_CULTURE] культуры за соседний центр города.[NEWLINE]+2 [ICON_CULTURE] культуры за каждое соседнее чудо света, развлекательный комплекс и аквапарк.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY" Language="ru_RU">
-            <Text>Соседство: Стандартный бонус к [ICON_Culture] культуре и малый бонус к [Icon_Production] производству за соседство с центром города и каждый соседний район. Повышенный бонус к [ICON_Culture] культуре за каждое соседнее чудо света. Можно построить только на холмах.</Text>
+            <Text>Соседство: повышенный бонус к [ICON_CULTURE] культуре за соседство с центром города. Стандартный бонус к [ICON_CULTURE] культуре за каждый соседний район. Повышенный бонус к [ICON_CULTURE] культуре за каждое соседнее чудо света, развлекательный комплекс или аквапарк. Можно построить только на холмах.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_PERICLES_ACROPOLIS_WONDER_PROD_DESC" Language="ru_RU">
             <Text>+1 [Icon_Production] производства за каждое соседнее чудо света.</Text>
@@ -911,7 +914,7 @@
 			<Text>Король Готов и Римлян</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE_DESCRIPTION" Language="ru_RU">
-			<Text>Все некавалерийские наземные боевые юниты в пределах 6 клеток от Хлайва получают +1 [icon_movement] очка передвижения.</Text>
+			<Text>Некавалерийские наземные боевые юниты в пределах 6 клеток от Хлайва получают +1 [ICON_MOVEMENT] очко передвижения.[NEWLINE]Поселенцы в пределах 6 клеток от храма получают +1 [ICON_MOVEMENT] очко передвижения.</Text>
 		</Replace>
         <Replace Tag="LOC_TRAIT_CIVILIZATION_MER_GOTHIC_MIGRATION_NAME" Language="ru_RU">
 			<Text>Готское переселение</Text>
@@ -1007,7 +1010,7 @@
         </Replace>
         <!-- = leader ability - Пачакутек = -->
         <Replace Tag="LOC_TRAIT_LEADER_PACHACUTI_QHAPAQ_NAN_DESCRIPTION" Language="ru_RU">
-            <Text>Внутренние [ICON_TradeRoute] Торговые Пути получают +1 [ICON_Food] Пищи за каждую клетку горы в пункте отправления. Международные [ICON_TradeRoute] Торговые Пути получают +1 [ICON_GOLD] Золото за каждую клетку гор в пункте отправления.  [NEWLINE]Стоимость приобретения клеток гор и вулканов снижена на 50%.[NEWLINE][NEWLINE]После исследования международной торговли даёт возможность строить улучшения «капах-ньян».[NEWLINE]Юниты разведки получают 1 заряд для строительства капах-ньяна.</Text>
+            <Text>Внутренние [ICON_TRADEROUTE] торговые пути получают +1 [ICON_FOOD] пищи за каждую клетку горы в городе отправления. Международные [ICON_TRADEROUTE] торговые пути получают +1 [ICON_GOLD] золота за каждую клетку горы в городе отправления. Стоимость покупки клеток гор за [ICON_GOLD] золото снижена на 50%. Горы получают +1 [ICON_PRODUCTION] производства начиная с эпохи Возрождения.[NEWLINE][NEWLINE]Открывает улучшение «капах-ньян» после открытия социального института [COLOR:212,115,212,255]Международная торговля[ENDCOLOR]. Юниты разведки получают +1 [ICON_CHARGES] заряд для строительства капах-ньяна.</Text>
         </Replace>
 
         <!-- == INDIA - Индия == -->
@@ -1045,10 +1048,10 @@
         </Replace>
         <!-- = leader ability (Gandhi) - Ганди = -->
         <Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION" Language="ru_RU">
-            <Text>Поселенцы и строители, созданные в городах со священным местом получают +1 [ICON_Movement] очко перемещения.[NEWLINE][NEWLINE]Получает дополнительное верование при основании религии. +5 [ICON_Faith] веры за каждую известную цивилизацию, включая Индию, которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны.</Text>
+            <Text>Получает дополнительное верование при основании [ICON_RELIGION] религии. +5 [ICON_FAITH] веры за каждую известную цивилизацию (включая Индию), которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Поселенцы и строители, созданные в городах со священным местом, получают +1 [ICON_MOVEMENT] очко передвижения. Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны.[NEWLINE][NEWLINE]+2 [ICON_FAITH] веры в центре города за каждую [ICON_RELIGION] религию, присутствующую в городе.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Поселенцы и строители, созданные в городах со священным местом получают +1 [ICON_Movement] очко перемещения.[NEWLINE][NEWLINE]Получает дополнительное верование при основании религии. +5 [ICON_Faith] веры и +1 [ICON_Favor] очко мирового влияния в ход за каждую известную цивилизацию, включая Индию, которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны.</Text>
+            <Text>Получает дополнительное верование при основании [ICON_RELIGION] религии. +5 [ICON_FAITH] веры за каждую известную цивилизацию (включая Индию), которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Поселенцы и строители, созданные в городах со священным местом, получают +1 [ICON_MOVEMENT] очко передвижения. Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны.[NEWLINE][NEWLINE]+2 [ICON_FAITH] веры в центре города за каждую [ICON_RELIGION] религию, присутствующую в городе.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_ABILITY_GANDHI_SETTLER_BUILDER_MOVEMENT_DESC" Language="ru_RU">
             <Text>Поселенцы и строители, созданные в городах со священным местом получают +1 [ICON_Movement] очко перемещения.</Text>
@@ -1116,7 +1119,7 @@
         </Replace>
         <!-- = leader ability - Джайаварман = -->
         <Replace Tag="LOC_TRAIT_LEADER_MONASTERIES_KING_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Священные места активируют культурный захват после постройки, а также получают +1 [ICON_FOOD] Пищи и +2 [ICON_Housing] жилья, если построены на реке.</Text>
+            <Text>Священные места активируют культурный захват после постройки, а также получают +1 [ICON_FOOD] пищи, +1 [ICON_FAITH] веры и +2 [ICON_HOUSING] жилья, если построены рядом с рекой.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_HOLY_SITE_RIVER_FAITH" Language="ru_RU">
             <Text>+{1_num} [ICON_Faith] веры от реки.</Text>
@@ -1196,7 +1199,7 @@
         <!-- == KUBLAI (LEADER) - Хубилай == -->
         <!-- = leader ability = -->
         <Replace Tag="LOC_TRAIT_LEADER_KUBLAI_DESCRIPTION" Language="ru_RU">
-            <Text>Дополнительный слот экономической политики при любом [ICON_Government] правительстве. Получает случайную [ICON_TechBoosted] эврику и [ICON_CivicBoosted] вдохновение при первом основании [ICON_TradingPost] торгового поста в городе другой цивилизации.[NEWLINE]+1 [ICON_SCIENCE] науки и +1 [ICON_CULTURE] культуры за международные торговые пути, дополнительные +1 [ICON_SCIENCE] науки и +1 [ICON_CULTURE] культуры за каждые 25 клеток торгового пути.[NEWLINE][NEWLINE]При игре за Китай Великая Стена приносит +1 [Icon_Culture] культуры при соседстве с другой Великой стеной.</Text>
+            <Text>Дополнительная ячейка [COLOR:235,184,35,255]экономического[ENDCOLOR] курса при любом [ICON_GOVERNMENT] правительстве.[NEWLINE]+1 [ICON_SCIENCE] науки и +1 [ICON_CULTURE] культуры за каждый международный торговый путь, дополнительные +1 [ICON_SCIENCE] науки и +1 [ICON_CULTURE] культуры за каждые 25 клеток, пройденных всеми торговыми путями.[NEWLINE][NEWLINE]Получает случайную [ICON_TechBoosted] эврику и [ICON_CivicBoosted] вдохновение при первом основании [ICON_TRADINGPOST] торгового поста в городе другой цивилизации.[NEWLINE][NEWLINE]Только для Китая: случайная [ICON_TechBoosted] эврика и [ICON_CivicBoosted] вдохновение после вербовки [ICON_GreatMerchant] великого торговца или [ICON_GreatAdmiral] великого флотоводца.[NEWLINE][NEWLINE]Клетки Великой стены, соседствующие с другой клеткой Великой стены, получают +1 [ICON_CULTURE] культуры.</Text>
         </Replace>
 
         <!-- == MACEDONIA - Македония == -->
@@ -1219,7 +1222,7 @@
             <Text>Загадки Кабейри</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_JFD_CABEIRI_MYSTERIES_DESCRIPTION" Language="ru_RU">
-            <Text>Города со священным местом приносят 1 [ICON_Envoy] посла после постройки Школы Царских Пажей, также такие города приносят +0.5 [ICON_SCIENCE] науки за каждого жителя.[NEWLINE]Юниты ближнего боя и тяжелой кавалерии получают +2 [ICON_STRENGTH] боевой мощи в атаке за каждый город-государство, сюзереном которого вы являетесь.</Text>
+            <Text>Города со школой царских пажей и священным местом приносят 1 [ICON_SCIENCE] науки за каждого [ICON_CITIZEN] жителя. +1 [ICON_ENVOY] посол, когда в городе впервые есть и школа царских пажей, и священное место. Юниты ближнего боя и тяжелой кавалерии получают +2 [ICON_STRENGTH] боевой мощи в атаке за каждый город-государство, сюзереном которого вы являетесь.</Text>
         </Replace>
         <Replace Tag="LOC_LOADING_INFO_LEADER_JFD_OLYMPIAS" Language="ru_RU">
             <Text>Ты узрела видение, царица Олимпиада — молния поразила твою утробу, и пламя Зевса охватило твоё тело. Ты была избрана. Родится сын, чтобы занять трон всего мира и владеть всем сущим. А ты станешь его вестницей.</Text>
@@ -1250,7 +1253,7 @@
         </Replace>
         <!-- = leader ability (Sundiata Keita) - Сундиата Кейта = -->
         <Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="ru_RU">
-            <Text>Покупка великих людей стоит на 30% меньше [ICON_GOLD] золота. Рынок дает 2 ячейки для [ICON_GreatWork_WRITING] шедевров литературы в городах, основанных Мали. [ICON_GreatWork_WRITING] Шедевры литературы дают +4 [ICON_GOLD] золота и +2 [ICON_CULTURE] культуры.[NEWLINE][NEWLINE]Сугубы получают повышенный бонус соседства рядом с Театральной площадью. Города с Сугубой и театральной площадью приносят +1 очко [ICON_GreatWriter] Великого писателя в ход.</Text>
+            <Text>Покупка [ICON_GREATPERSON] великих людей стоит на 30% меньше [ICON_GOLD] золота.[NEWLINE][NEWLINE]Сугубы получают повышенный бонус соседства от театральных площадей. Города с сугубой и театральной площадью приносят +1 очко [ICON_GreatWriter] великого писателя. Рынок дает 1 ячейку для [ICON_GREATWORK_WRITING] шедевров литературы в городах, основанных Сундиатой. [ICON_GREATWORK_WRITING] Шедевры литературы дают +1 [ICON_CULTURE] культуры и +3 [ICON_GOLD] золота.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_THEATER_SUGUBA_SUNDIATA" Language="ru_RU">
             <Text>+{1_num} [Icon_Culture] культуры от соседней Сугубы</Text>
@@ -1314,7 +1317,7 @@
         </Replace>
         <!-- = unique improvement - Чемамюль = -->
         <Replace Tag="LOC_IMPROVEMENT_CHEMAMULL_DESCRIPTION" Language="ru_RU">
-            <Text>Позволяет строителям строить чемамюль — уникальную постройку мапуче.[NEWLINE][NEWLINE]+1 [Icon_Production] к производству. Производит [ICON_CULTURE] культуру в количестве, равном 75% престижа клетки.[NEWLINE][NEWLINE]Дополнительные +1 [Icon_Production] производства после изучения социального института "Госслужба". Дополнительный [ICON_TOURISM] туризм после исследования авиации.[NEWLINE][NEWLINE]Необходим потрясающий престиж.</Text>
+            <Text>Уникальное улучшение мапуче, доступное строителям после открытия социального института [COLOR:212,115,212,255]Мастерство[ENDCOLOR]. Необходим престиж не ниже «потрясающего» (+4).[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] производства.[NEWLINE][ICON_CULTURE] Культура в размере 75% престижа клетки.[NEWLINE]+1 [ICON_PRODUCTION] производства после открытия социального института [COLOR:212,115,212,255]Госслужба[ENDCOLOR].[NEWLINE]+1 [ICON_FOOD] пищи после открытия социального института [COLOR:212,115,212,255]Дипломатическая служба[ENDCOLOR].[NEWLINE][NEWLINE]Приносит [ICON_TOURISM] туризм после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].</Text>
         </Replace>
         <!-- = unique unit - Всадник малон = -->
         <Replace Tag="LOC_UNIT_MAPUCHE_MALON_RAIDER_DESCRIPTION" Language="ru_RU">
@@ -1363,7 +1366,7 @@
         </Replace>
         <!-- = unique district - Обсерватория = -->
         <Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Майя для научных исследований. Заменяет кампус, дешевле в строительстве.[NEWLINE][NEWLINE]Получает +1 ед. [ICON_Science] науки за плантации по соседству и +1 ед. [ICON_Science] науки за каждые две фермы или два района по соседству.[NEWLINE]+1 [ICON_HOUSING] жилья.</Text>
+            <Text>Уникальный район Майя, заменяющий кампус и имеющий уникальные бонусы соседства.[NEWLINE][NEWLINE]+1 [ICON_SCIENCE] науки за каждую соседнюю плантацию.[NEWLINE]+1 [ICON_SCIENCE] науки за каждую соседнюю гору.[NEWLINE]+1 [ICON_SCIENCE] науки за каждые две соседние фермы или района.[NEWLINE]+2 [ICON_SCIENCE] науки за каждое соседнее геотермальное поле.[NEWLINE]+1 [ICON_HOUSING] жилья.[NEWLINE][NEWLINE]Можно построить в тропическом лесу, не вырубая его.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_OBSERVATORY_DESCRIPTION_ADJACENCY" Language="ru_RU">
             <Text>Соседство: стандартный бонус к [ICON_Science] науке за каждую плантацию по соседству. Малый бонус к [ICON_Science] науке за соседство с фермами и городскими районами.</Text>
@@ -1376,7 +1379,7 @@
         </Replace>
         <!-- Leader ability (Genghis Khan) - Чингисхан -->
         <Replace Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_DESCRIPTION" Language="ru_RU">
-            <Text>Кавалерийские юниты, кроме юнитов тяжелой кавалерии, получают +3 [ICON_Strength] к боевой мощи и шанс захватить побежденный кавалерийский юнит. </Text>
+            <Text>Юниты легкой кавалерии и кэшики получают +1 [ICON_Strength] к боевой мощи (+2 начиная со Средневековья, +3 начиная с Промышленной эры) и шанс захватить побежденный вражеский кавалерийский юнит.</Text>
         </Replace>
         <!-- = Unique building - Орда = -->
         <Replace Tag="LOC_BUILDING_ORDU_EXPANSION2_DESCRIPTION" Language="ru_RU">
@@ -1447,7 +1450,7 @@
         </Replace>
         <!-- = unique improvement Нубийская пирамида = -->
         <Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение, открывается в социальном институте Мастерство. +2 [ICON_FOOD] пищи и +2 [ICON_Faith] веры.[NEWLINE]Нубийские районы получают стандартный бонус за соседство с Нубийской пирамидой. [NEWLINE][NEWLINE]Дополнительный доход от соседства с районами : +1 [ICON_Food] пищи от центра города,[NEWLINE]+1 [ICON_SCIENCE] науки от кампуса,[NEWLINE]+1 [ICON_PRODUCTION] производства от промышленной зоны, военного лагеря и аэродрома,[NEWLINE]+1 [ICON_CULTURE] культуры от театральной площади,[NEWLINE]+1 [ICON_FAITH] веры от священного места,[NEWLINE]+1 [ICON_GOLD] золота от центра коммерции и гавани,[NEWLINE]+1 [ICON_CULTURE] культуры и +2 [ICON_Gold] золота от правительственной площади и дипломатического квартала.[NEWLINE][NEWLINE]Можно построить в пустыне, пустынных холмах, поймах, равнинах и лугах. Одна пирамида на город, нельзя построить рядом с другой пирамидой.</Text>
+            <Text>Уникальное улучшение Нубии, доступное строителям после открытия социального института [COLOR:212,115,212,255]Мастерство[ENDCOLOR]; одна пирамида на город. Нубийские районы получают стандартный бонус за соседство с нубийской пирамидой. Можно построить на любой равнинной клетке или на холмах. Нельзя построить рядом с другой нубийской пирамидой.[NEWLINE][NEWLINE]+2 [ICON_FOOD] пищи и +2 [ICON_FAITH] веры.[NEWLINE][NEWLINE]Дополнительный доход от соседних районов:[NEWLINE]+1 [ICON_FOOD] пищи от центра города.[NEWLINE]+1 [ICON_SCIENCE] науки за каждый соседний кампус.[NEWLINE]+1 [ICON_CULTURE] культуры за каждую соседнюю театральную площадь.[NEWLINE]+1 [ICON_FAITH] веры за каждое соседнее священное место.[NEWLINE]+1 [ICON_GOLD] золота за каждый соседний центр коммерции и гавань.[NEWLINE]+1 [ICON_PRODUCTION] производства за каждую соседнюю промышленную зону, военный лагерь и аэродром.[NEWLINE]+1 [ICON_CULTURE] культуры и +2 [ICON_GOLD] золота за каждую соседнюю правительственную площадь и дипломатический квартал.</Text>
         </Replace>
 
         <!-- == OTTOMANS Османы == -->
@@ -1483,7 +1486,7 @@
         </Replace>
         <!-- = unique building Большой Базар = -->
         <Replace Tag="LOC_BUILDING_GRAND_BAZAAR_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальная постройка Османской Империи. Даёт дополнительно +1 в ход стратегического ресурса, который обрабатывает этот город. Даёт 1 [ICON_AMENITIES] довольства за каждый ресурс роскоши, который обрабатывает этот город. Даёт [ICON_Governor] губернаторский титул после первой постройки.[NEWLINE][NEWLINE]+1 [ICON_TRADEROUTE] доступный торговый путь.[NEWLINE]+2 [ICON_GOLD] золота за каждый [ICON_TRADEROUTE] торговый путь из этого города.[NEWLINE]+1 [ICON_GOLD] золота за каждый [ICON_TRADEROUTE] торговый путь в этот город.</Text>
+            <Text>Уникальная постройка Османской империи, заменяющая банк, доступная после открытия социального института [COLOR:212,115,212,255]Гильдии[ENDCOLOR]. Даёт дополнительно +1 в ход стратегического ресурса за каждый тип стратегического ресурса, который обрабатывает этот город. Даёт +1 [ICON_AMENITIES] довольства за каждый ресурс роскоши, который обрабатывает этот город. Даёт [ICON_GOVERNOR] губернаторский титул после первой постройки.[NEWLINE]+1 [ICON_TRADEROUTE] доступный торговый путь после изучения технологии [COLOR_FLOAT_SCIENCE]Банковское дело[ENDCOLOR].[NEWLINE]+6 [ICON_GOLD] золота.[NEWLINE]+2 [ICON_GOLD] золота за каждый [ICON_TRADEROUTE] торговый путь из этого города.[NEWLINE]+1 [ICON_GOLD] золота за каждый [ICON_TRADEROUTE] торговый путь в этот город.[NEWLINE]+2 очка [ICON_GreatMerchant] великого торговца в ход.</Text>
         </Replace>
 
         <!-- == PERSIA Персия == -->
@@ -1513,7 +1516,7 @@
         </Replace>
         <!-- = unique improvement Пайридаэза = -->
         <Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="ru_RU">
-            <Text>Позволяет строителям строить паридаэзу (Уникально для Персии).[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры, +2 [ICON_GOLD] золота и +1 [ICON_HOUSING] жилья. +1 престижа всем соседним клеткам.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры за каждое соседнее священное место, кампус, театральную площадь и центр города. +1 [ICON_GOLD] золота за каждый соседний центр коммерции, гавань, промышленную зону и центр города. Дополнительная +1 [ICON_Culture] культура после открытия социального института "Дипломатическая служба". Даёт [ICON_Tourism] туризм после открытия Полёта.[NEWLINE][NEWLINE]Нельзя построить на клетках снега, тундры или поймы. Нельзя построить рядом с другой паридаэзой.</Text>
+            <Text>Уникальное улучшение Персии, доступное строителям после открытия социального института [COLOR:212,115,212,255]Ранняя империя[ENDCOLOR]. Нельзя построить на клетках снега, тундры или поймы. Нельзя построить рядом с другой паридаэзой.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры, +2 [ICON_GOLD] золота, +1 [ICON_HOUSING] жилья.[NEWLINE]+1 [ICON_CULTURE] культуры и +1 [ICON_PRODUCTION] производства после открытия социального института [COLOR:212,115,212,255]Дипломатическая служба[ENDCOLOR].[NEWLINE]+1 [ICON_CULTURE] культуры за каждый соседний центр города, священное место, кампус и театральную площадь.[NEWLINE]+1 [ICON_GOLD] золота за каждый соседний центр города, центр коммерции, гавань и промышленную зону.[NEWLINE]+1 престижа соседним клеткам.[NEWLINE]Приносит [ICON_TOURISM] туризм после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].</Text>
         </Replace>
 
         <!-- == PHOENICIA Финикия == -->
@@ -1663,7 +1666,7 @@
         </Replace>
         <!-- = leader ability Роберт Брюс = -->
         <Replace Tag="LOC_TRAIT_LEADER_BANNOCKBURN_DESCRIPTION" Language="ru_RU">
-            <Text>Юниты разведки получают на 50% больше опыта.</Text>
+            <Text>Юниты разведки получают на 75% больше опыта.</Text>
         </Replace>
         <!-- <Replace Tag="TRAIT_BANNOCKBURN_EXTRA_MOVEMENT_DESC" Language="ru_RU"> -->
         <!-- <Text>+1 [ICON_Movement] очко перемещения, если ход начат на холме. (Бэннокберн).</Text> -->
@@ -1676,7 +1679,7 @@
             <Text>Уникальное улучшение Шотландии.[NEWLINE][NEWLINE]+2 [ICON_GOLD] золота, +1 [ICON_CULTURE] культура, +1 [ICON_AMENITIES] довольства и +1 престижа всем соседним клеткам. +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры, если расположено рядом с центром города. +1 [ICON_AMENITIES] довольство и +1 [ICON_CULTURE] культура, если расположено рядом с развлекательным комплексом. Дает дополнительные [ICON_CULTURE] культуру, [ICON_GOLD] золото, [ICON_TOURISM] туризм и [ICON_HOUSING] жилье по мере продвижения по дереву технологий и социальных институтов.[NEWLINE][NEWLINE]Не может быть построено на клетках пустыни и пустынных холмов. Одно улучшение на город. Клетка с полем для гольфа не может быть передана другому городу.</Text>
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение Шотландии.[NEWLINE][NEWLINE]+2 [ICON_GOLD] золота, +1 [ICON_CULTURE] культура, +1 [ICON_AMENITIES] довольства и +1 престижа всем соседним клеткам. +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры, если расположено рядом с центром города. +1 [ICON_AMENITIES] довольство и +1 [ICON_CULTURE] культура, если расположено рядом с развлекательным комплексом.[NEWLINE][NEWLINE]Дополнительное +1 [ICON_AMENITIES] довольство после открытия социального института "Гильдии". +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры после открытия социального института "Просвещение". +1 [ICON_HOUSING] Жилья после открытия социального института "Глобализация". Дает [ICON_TOURISM] туризм после открытия Полёта.[NEWLINE][NEWLINE]Не может быть построено на клетках пустыни и пустынных холмов. Одно улучшение на город. Клетка с полем для гольфа не может быть передана другому городу.</Text>
+            <Text>Уникальное улучшение Шотландии, доступное строителям после открытия социального института [COLOR:212,115,212,255]Игры и развлечения[ENDCOLOR]. Не может быть построено на клетках пустыни и пустынных холмов. Одно улучшение на город. Клетка с полем для гольфа не может быть передана другому городу.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры, +2 [ICON_GOLD] золота, +1 [ICON_AMENITIES] довольства.[NEWLINE]+1 [ICON_CULTURE] культуры и +1 [ICON_GOLD] золота, если расположено рядом с центром города.[NEWLINE]+1 [ICON_CULTURE] культуры и +1 [ICON_AMENITIES] довольства, если расположено рядом с развлекательным комплексом.[NEWLINE]+1 [ICON_CULTURE] культуры и +1 [ICON_GOLD] золота после открытия социального института [COLOR:212,115,212,255]Просвещение[ENDCOLOR].[NEWLINE]+1 [ICON_AMENITIES] довольства после открытия социального института [COLOR:212,115,212,255]Гильдии[ENDCOLOR].[NEWLINE]+1 [ICON_FOOD] пищи и +1 [ICON_PRODUCTION] производства после изучения технологии [COLOR_FLOAT_SCIENCE]Индустриализация[ENDCOLOR].[NEWLINE]+1 [ICON_HOUSING] жилья после открытия социального института [COLOR:212,115,212,255]Глобализация[ENDCOLOR].[NEWLINE]+1 престижа соседним клеткам.</Text>
         </Replace>
 
         <!-- == SCYTHIA Скифия == -->
@@ -1758,7 +1761,7 @@
             <Text>Во время войны с общим противником шумеры и их союзники делятся наградами за грабеж и полученным боевым опытом, если они находятся в пределах 5 клеток.[NEWLINE]При захвате аванпоста варваров получает дополнительный бонус как при исследовании племенного поселения. Приобретение войск городов-государств стоит в два раза дешевле.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_ADVENTURES_ENKIDU_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Военные юниты получают [ICON_STRENGTH] бонус к боевой мощи, равный максимальному уровню союза (максимум 3). Получает дополнительные [ICON_INFLUENCEPERTURN] очки влияния за каждый уровень союза (+2 [ICON_INFLUENCEPERTURN] за каждый уровень).[NEWLINE][NEWLINE]Во время войны с общим противником шумеры и их союзники делятся наградами за грабеж и полученным боевым опытом, если они находятся в пределах 5 клеток. Союзники получают очки союза за войну с общим противником.[NEWLINE][NEWLINE]При захвате [ICON_BARBARIAN] аванпоста варваров получает дополнительный бонус как при нахождении племенного поселения (помимо [ICON_Gold] золота). Покупка войск городов-государств стоит в два раза дешевле.</Text>
+            <Text>Военные юниты получают [ICON_STRENGTH] бонус к боевой мощи, равный максимальному уровню союза (максимум 3). Получает дополнительные [ICON_INFLUENCEPERTURN] очки влияния в зависимости от максимального уровня союза (2/4/6).[NEWLINE][NEWLINE]Во время войны с общим противником шумеры и их союзники делятся наградами за грабеж и полученным боевым опытом, если они находятся в пределах 8 клеток. Союзники получают дополнительные очки союза за войну с общим противником.[NEWLINE][NEWLINE]При захвате [ICON_BARBARIAN] аванпоста варваров получает дополнительный бонус как при нахождении племенного поселения (помимо обычной награды золотом). Покупка войск городов-государств стоит в два раза дешевле.[NEWLINE][NEWLINE]Начинает игру с боевой колесницей вместо воина (при старте в Древнем мире).</Text>
         </Replace>
         <Replace Tag="LOC_BBG_SUMMER_COMBAT_ALLY_1" Language="ru_RU">
             <Text>+1 [ICON_STRENGTH] боевой мощи за максимальный уровень союза (Шутур Эли Шарри)</Text>
@@ -1777,7 +1780,7 @@
         </Replace>
         <!-- = unique unit Боевая колесница  = -->
         <Replace Tag="LOC_UNIT_SUMERIAN_WAR_CART_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный шумерский юнит. Мощная тяжелая кавалерия Древнего мира. Нет штрафа в сражении против антикавалерийских юнитов. 4 [ICON_Movement] очка передвижения, если ход начат в открытой местности. Может сопровождать шумерские гражданские юниты с повышенной [ICON_Movement] скоростью.[NEWLINE]+4 [ICON_Strength] к боевой мощи в сражениях с [ICON_BARBARIAN] варварами.</Text>
+            <Text>Уникальный шумерский юнит Древнего мира. 4 [ICON_MOVEMENT] очка передвижения, если ход начат в открытой местности. Может сопровождать гражданские юниты и юниты поддержки с их повышенной [ICON_MOVEMENT] скоростью. Нет штрафа в сражении против антикавалерийских юнитов. +3 [ICON_STRENGTH] к боевой мощи против юнитов ближнего боя. +4 [ICON_STRENGTH] к боевой мощи в сражениях с [ICON_BARBARIAN] варварами.</Text>
         </Replace>
         <Replace Tag="LOC_ABILITY_WAR_CART_COMBAT_STRENGTH_VS_BARBS_DESCRIPTION_BBG" Language="ru_RU">
             <Text>+4 к [ICON_Strength] боевой мощи в сражениях с варварами.[NEWLINE][ICON_Bullet] Нет штрафа в сражении против антикавалерийских юнитов.</Text>
@@ -2119,7 +2122,7 @@
             <Text>Охотничий дом</Text>
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_LIME_THULE_WBH_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение Туле. +1 [Icon_Food] пищи, если находится в тундре (бонус удваивается, если находится на клетке снега).[NEWLINE]Получает +1 [Icon_Faith] веры и +1 [Icon_Culture] культуры за каждый соседний морской ресурс или лагерь после изучения Международной торговли.[NEWLINE]Приносит туризм, равный вере, после исследования Авиации.[NEWLINE][NEWLINE]Должен быть рядом с ресурсом, может быть расположен в лесу, не может быть расположен рядом с другим охотничим домом.</Text>
+            <Text>Уникальное улучшение Туле.[NEWLINE]+1 [ICON_HOUSING] жилья.[NEWLINE]+1 [ICON_FOOD] пищи, если находится в тундре; +2 [ICON_FOOD] пищи, если находится на снегу.[NEWLINE]+1 [ICON_CULTURE] культуры и +1 [ICON_FAITH] веры за каждый соседний морской ресурс или лагерь после открытия социального института [COLOR:212,115,212,255]Ранняя империя[ENDCOLOR].[NEWLINE]Приносит [ICON_TOURISM] туризм, равный [ICON_FAITH] вере, после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].[NEWLINE][NEWLINE]Должно быть построено рядом с ресурсом. Может быть построено в лесу. Нельзя построить рядом с другим охотничьим домом.</Text>
         </Replace>
         <!--Dogsled hunter Охотник на собачьей упряжке -->
         <Replace Tag="LOC_UNIT_LIME_THULE_DOGSLED_NAME" Language="ru_RU">
@@ -2166,7 +2169,7 @@
         </Replace>
         <!-- = leader ability Чака = -->
         <Replace Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION" Language="ru_RU">
-            <Text>Можно раньше формировать [ICON_Corps] корпуса (социальный институт «Наемники») и [ICON_Army] армии (социальный институт «Национализм»). +2 к базовой [ICON_STRENGTH] боевой мощи [ICON_Corps] корпусов и [ICON_Army] армий после изучения социального института «Мобилизация».</Text>
+            <Text>Можно формировать [ICON_CORPS] корпуса после открытия социального института [COLOR:212,115,212,255]Наемники[ENDCOLOR] и [ICON_ARMY] армии после открытия социального института [COLOR:212,115,212,255]Национализм[ENDCOLOR]. +5 к базовой [ICON_STRENGTH] боевой мощи корпусов и армий после открытия социального института [COLOR:212,115,212,255]Мобилизация[ENDCOLOR].</Text>
         </Replace>
         <!-- = unique district Иканда = -->
         <Replace Tag="LOC_DISTRICT_IKANDA_DESCRIPTION" Language="ru_RU">
@@ -2844,6 +2847,66 @@
         <Row Tag="LOC_NAMED_LAKE_AUSTRIA_1_NAME" Language="ru_RU">
             <Text>Озеро Ферто</Text>
         </Row>
+        <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME" Language="ru_RU">
+        	<Text>Субэдэй</Text>
+        </Replace>
+        <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN_NAME" Language="ru_RU">
+        	<Text>Альбрехт фон Валленштейн</Text>
+        </Replace>
+        <Replace Tag="LOC_GREATPERSON_BBG_SUBOTAI_ACTIVE" Language="ru_RU">
+        	<Text>Этот военный лагерь и его здания приносят на 100% больше очков [ICON_GreatGeneral] великого полководца.</Text>
+        </Replace>
+        <Replace Tag="LOC_GREATPERSON_BBG_WALLENSTEIN_ACTIVE" Language="ru_RU">
+        	<Text>Мгновенно строит в этом районе казармы (если в городе нет конюшни) и оружейную. Оружейные приносят +2 [ICON_Production] производства.</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_NAME" Language="ru_RU">
+        	<Text>Политическая философия</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_POLITICAL_PHILOSOPHY_UNIT_STRENGTH_ABILITY_DESC" Language="ru_RU">
+        	<Text>+4 [ICON_Strength] к боевой мощи после открытия социального института [COLOR:212,115,212,255]Политическая философия[ENDCOLOR].</Text>
+        </Replace>
+        <Replace Tag="LOC_PROJECT_LAUNCH_EARTH_SATELLITE_DESCRIPTION" Language="ru_RU">
+        	<Text>Проект «Космическая гонка» запускает на орбиту небольшой спутник. Открывает все неисследованные участки мира, дает разовый бонус к [ICON_CULTURE] культуре, равный 5-кратному размеру вашей [ICON_SCIENCE] науки за ход, и является первым шагом к научной победе.</Text>
+        </Replace>
+        <Replace Tag="LOC_PROJECT_LAUNCH_MARS_BASE_DESCRIPTION" Language="ru_RU">
+        	<Text>Проект в рамках «Космической гонки» – создание небольшой базы землян на поверхности Марса. Дает +1 уровень дипломатической видимости со всеми цивилизациями. Это третий шаг на пути к научной победе.</Text>
+        </Replace>
+        <Replace Tag="LOC_PROJECT_LAUNCH_EXOPLANET_EXPEDITION_DESCRIPTION" Language="ru_RU">
+        	<Text>Проект в рамках «Космической гонки». В дальний космос отправляется экспедиция со скоростью 1 световой год за ход. Ее цель – освоение другой звездной системы. Дает 3000 [ICON_GOLD] золота после завершения. Ее прибытие к месту назначения означает научную победу. Можно ускорить с помощью других проектов.</Text>
+        </Replace>
+        <Replace Tag="LOC_VIZSOURCE_BBG_MARS_BASE" Language="ru_RU">
+        	<Text>Проект «Экспедиция на Марс»</Text>
+        </Replace>
+        <Replace Tag="LOC_VIZSOURCE_ACTION_BBG_MARS_BASE" Language="ru_RU">
+        	<Text>Завершите проект «Экспедиция на Марс».</Text>
+        </Replace>
+        <Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_NAME" Language="ru_RU">
+        	<Text>Начальная подготовка</Text>
+        </Replace>
+        <Replace Tag="LOC_POLICY_BBG_BASIC_TRAINING_DESCRIPTION" Language="ru_RU">
+        	<Text>Содержание юнитов снижено на 1 [ICON_GOLD] золота в ход за каждый юнит.[NEWLINE]+100% опыта юнитам разведки.</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_NAME" Language="ru_RU">
+        	<Text>Дисциплина</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_DISCIPLINE_READY_ABILITY_DESC" Language="ru_RU">
+        	<Text>Дисциплина: +1 к радиусу обзора.</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_NAME" Language="ru_RU">
+        	<Text>Боудикка</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="ru_RU">
+        	<Text>-1 заряд строительства (дано Боудиккой).</Text>
+        </Replace>
+        <Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="ru_RU">
+        	<Text>Может перемещаться после атаки. Игнорирует зону контроля.</Text>
+        </Replace>
+        <Replace Tag="LOC_PROMOTION_TORTOISE_DESCRIPTION" Language="ru_RU">
+        	<Text>+7 [ICON_Strength] к боевой мощи при обороне от дальнобойных атак.</Text>
+        </Replace>
+        <Replace Tag="LOC_ABILITY_SIEGE_RANGED_DEFENSE_NAME" Language="ru_RU">
+        	<Text>Осадная оборона</Text>
+        </Replace>
 
         <!-- Agenda -->
       		<!-- Agenda -->
@@ -6144,10 +6207,46 @@
 			<Text>+1 [icon_movement] ОП для юнитов ближнего боя, антикавалерийских и дальнобойных юнитов Древнего мира и Античности, начинающих ход в радиусе 1 клетки.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="ru_RU">
-			<Text>Вспомогательный юнит Средневековья. Когда находится рядом с городом, юниты ближнего боя и антикавалерийские юниты игнорируют стены и атакуют непосредственно город. Не действует на города со стенами Возрождения. Не действует против городских укреплений. Юниты ближнего боя, анти-кавалерийские и дальнобойные юниты древнего мира, античности, средневековья и возрождения получают +1 [icon_movement] ОП рядом с осадной башней.</Text>
+			<Text>Вспомогательный юнит Средневековья. Когда находится рядом с городом, атакующие юниты ближнего боя и антикавалерийские юниты наносят полный урон стенам города. Не действует на города со стенами Возрождения. Не действует против городских укреплений. +1 [ICON_MOVEMENT] очко передвижения юнитам ближнего боя, антикавалерийским юнитам и дальнобойным юнитам Возрождения и более ранних эпох, начинающим ход в радиусе одной клетки.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_NAME" Language="ru_RU">
+			<Text>Осадная логистика</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_SIEGE_LOGISTICS_DESCRIPTION" Language="ru_RU">
+			<Text>+50% [ICON_PRODUCTION] производства при подготовке юнитов поддержки Античности и более ранних эпох (таран и военный инженер).</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_NAME" Language="ru_RU">
+			<Text>Военная логистика</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICY_BBG_MILITARY_LOGISTICS_DESCRIPTION" Language="ru_RU">
+			<Text>+50% [ICON_PRODUCTION] производства при подготовке юнитов поддержки Промышленной эры и более ранних эпох (таран, военный инженер, осадная башня и медик).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GENGHIS_KHAN_CAVALRY_BONUS_ERA_PREVIEW" Language="ru_RU">
+			<Text>+{1_Amount} Монгольская орда (эпоха)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_BONUS_DESCRIPTION" Language="ru_RU">
+			<Text>+1 [ICON_Strength] к боевой мощи (+2 начиная со Средневековья, +3 начиная с Промышленной эры).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_BARBAROSSA_HANSA_HOLY_SITE_PROD_DESC" Language="ru_RU">
+			<Text>+{1_num} [ICON_PRODUCTION] производства от соседних священных мест.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_NAME" Language="ru_RU">
+			<Text>Тевтонский рыцарь</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_TEUTONIC_KNIGHT_DESCRIPTION" Language="ru_RU">
+			<Text>Уникальный юнит ближнего боя Средневековья Фридриха Барбароссы, заменяющий латника. Сильнее латника. +2 [ICON_Strength] к боевой мощи на территории вражеского города, исповедующего вашу [ICON_RELIGION] религию.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME" Language="ru_RU">
+			<Text>Рвение крестоносца</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC" Language="ru_RU">
+			<Text>+2 [ICON_Strength] к боевой мощи на территории вражеского города, исповедующего вашу [ICON_RELIGION] религию.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="ru_RU">
+			<Text>Рвение крестоносца: +{1_Amount}</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="ru_RU">
-			<Text> +1 [icon_movement] ОП для юнитов ближнего боя, антикавалерийских и дальнобойных юнитов Средневековья и более ранних эпох, начинающих ход в радиусе 1 клетки.</Text>
+			<Text>+1 [ICON_MOVEMENT] очко передвижения юнитам ближнего боя, антикавалерийским юнитам и дальнобойным юнитам Возрождения и более ранних эпох, начинающим ход в радиусе одной клетки.</Text>
 		</Replace>
          <!-- == BBG Expanded override some names == -->
 		<Replace Tag="LOC_UNIT_ROCKET_ARTILLERY_NAME" Language="ru_RU">
@@ -6192,7 +6291,7 @@
             <Text>Юнит ближнего боя Информационной эры, игнорирующий зону контроля.</Text>
         </Replace>
         <Replace Tag="LOC_UNIT_MACHINE_GUN_DESCRIPTION" Language="ru_RU">
-            <Text>Дальнобойный юнит Эпохи атома. Защищает от атак с воздуха.</Text>
+            <Text>Дальнобойный юнит Эпохи атома.</Text>
         </Replace>
             <!-- = Кавалерийские юниты = -->
         <Replace Tag="LOC_BBG_ABILITY_CHARGE_VS_FORTIFIED_CAVALRY_NAME" Language="ru_RU">
@@ -6318,10 +6417,10 @@
         </Replace>
         <!-- == Осада == -->
         <Replace Tag="LOC_PROMOTION_GRAPE_SHOT_DESCRIPTION" Language="ru_RU">
-            <Text>+7 к [ICON_Bombard] осадной боевой мощи при атаке наземных юнитов.</Text>
+            <Text>+5 к [ICON_BOMBARD] осадной боевой мощи при атаке наземных юнитов.</Text>
         </Replace>
         <Replace Tag="LOC_PROMOTION_SHRAPNEL_DESCRIPTION" Language="ru_RU">
-            <Text>+10 к [ICON_Bombard] осадной боевой мощи при атаке наземных юнитов.</Text>
+            <Text>+7 к [ICON_BOMBARD] осадной боевой мощи при атаке наземных юнитов.</Text>
         </Replace>
         <Replace Tag="LOC_PROMOTION_ADVANCED_RANGEFINDING_DESCRIPTION" Language="ru_RU">
             <Text>+10 к [ICON_Bombard] осадной боевой мощи при атаке морских юнитов.</Text>
@@ -6366,7 +6465,7 @@
             <Text>Полевая медицина (Осадная башня)</Text>
         </Replace>
         <Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="ru_RU">
-            <Text>+1 [ICON_MOVEMENT] очко передвижения юнитам ближнего боя, антикавалерийским юнитам и дальнобойным юнитам Средневековья и более ранних эпох, начинающим ход в радиусе одной клетки.</Text>
+            <Text>+1 [ICON_MOVEMENT] очко передвижения юнитам ближнего боя, антикавалерийским юнитам и дальнобойным юнитам Возрождения и более ранних эпох, начинающим ход в радиусе одной клетки.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_MEDIC_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_NAME" Language="ru_RU">
             <Text>Полевая медицина (Медик)</Text>
@@ -6632,21 +6731,21 @@
             <Text>Прибытие путешественников</Text>
         </Replace>
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_ARRIVAL_DESC" Language="ru_RU">
-            <Text>Может быть назначен в город-государство. Дружественные юниты, защищающие этот город, получают +5 [ICON_Strength] боевой мощи. Дает 2 [ICON_ENVOY] посла в городе-государстве. 3 хода для прибытия.</Text>
+            <Text>Может быть назначен в город-государство, где дает 3 [ICON_ENVOY] посла. Дружественные юниты в границах этого города-государства получают +5 [ICON_STRENGTH] к боевой мощи.[NEWLINE]Когда назначен в любой город или город-государство, [ICON_ENVOY] послы, отправленные в город-государство, считаются за двух, если с этим городом-государством есть активный [ICON_TRADEROUTE] торговый путь.</Text>
         </Replace>
 
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_NAME" Language="ru_RU"> <!-- L1 -->
             <Text>Аванпост Вака</Text>
         </Replace>
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_OUTPOST_DESC" Language="ru_RU">
-            <Text>Пока с городом-государством есть активный [ICON_TradeRoute] торговый путь, отправленные в него послы удваиваются. +25% к [ICON_PRODUCTION] производству центров коммерции и гаваней в радиусе 15 клеток.</Text>
+            <Text>+30% к [ICON_PRODUCTION] производству центров коммерции и гаваней в ваших городах в радиусе 20 клеток.</Text>
         </Replace>
 
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_NAME" Language="ru_RU"> <!-- L2 -->
             <Text>Удар лапы ягуара</Text>
         </Replace>
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_DESC" Language="ru_RU">
-            <Text>+25% к [ICON_PRODUCTION] производству зданий в центрах коммерции и гаванях и центрах городов в радиусе 15 клеток.</Text>
+            <Text>+30% к [ICON_PRODUCTION] производству зданий в центрах коммерции, гаванях и центрах городов в радиусе 20 клеток.</Text>
         </Replace>
 
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_EXPEDITION_NAME" Language="ru_RU"> <!-- R1 -->
@@ -6670,7 +6769,7 @@
             <Text>Инспектор королей</Text>
         </Replace>
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_HEGEMONY_DESC" Language="ru_RU">
-            <Text>Каждый город-государство под вашим контролем дает +2 очка дипломатического влияния в ход.</Text>
+            <Text>+2 [ICON_FAVOR] мирового влияния и +3 [ICON_InfluencePerTurn] очка влияния в ход за каждый город-государство, сюзереном которого вы являетесь.</Text>
         </Replace>
 
         <!-- === PANTHEONS - ПАНТЕОНЫ === -->
@@ -6910,6 +7009,9 @@
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_BEACH_RESORT_DESCRIPTION" Language="ru_RU">
             <Text>Позволяет строителям создавать морские курорты.[NEWLINE][NEWLINE]Дает [ICON_Tourism] туризм, равный престижу клетки. Можно строить только на прибрежных клетках. Необходим притягивающий престиж и выше.</Text>
+        </Replace>
+        <Replace Tag="LOC_IMPROVEMENT_QUARRY_DESCRIPTION" Language="ru_RU">
+        	<Text>Позволяет строителям строить каменоломни.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] производства (дополнительно +1 [ICON_PRODUCTION] производства на равнинных клетках). +1 [ICON_PRODUCTION] производства после изучения технологии [COLOR_FLOAT_SCIENCE]Военная инженерия[ENDCOLOR] и +2 [ICON_PRODUCTION] производства после изучения технологии [COLOR_FLOAT_SCIENCE]Ракетостроение[ENDCOLOR]. -1 престижа соседним клеткам. Можно строить только на подходящих бонусных ресурсах или ресурсах роскоши (камень, мрамор, гипс).[NEWLINE][NEWLINE]При постройке на ресурсе роскоши город получит этот ресурс.</Text>
         </Replace>
         <Replace Tag="LOC_ROUTE_RAILROAD_DESCRIPTION" Language="ru_RU">
             <Text>Может быть проложена только военными инженерами. На постройку не расходуется заряд, но тратится 1 [ICON_RESOURCE_IRON] железо.[NEWLINE][NEWLINE]Сильно повышает скорость [ICON_Movement] перемещения любых юнитов между клетками железной дороги. [ICON_TradeRoute] Торговые пути, проходящие по железной дороге, получают больше [ICON_Gold] золота от районов в пункте назначения.</Text>
@@ -7191,7 +7293,7 @@
             <Text>+20% к [ICON_SCIENCE] науке и +10% к [ICON_PRODUCTION] производству во всех городах. Если в радиусе 3 клеток вокруг города имеется 5 клеток тундры или тундровых холмов, и они принадлежат игроку, то бонус удваивается.[NEWLINE][NEWLINE]Можно построить только рядом с кампусом, в котором есть лаборатория, на клетке снега или тундры.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_JEBEL_BARKAL_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Дает 6 [ICON_RESOURCE_IRON] железа за ход. Обработанные стратегические ресурсы в радиусе четырёх клеток приносят +1 [ICON_AMENITIES] довольства. [NEWLINE][NEWLINE]Можно построить только на клетке холма рядом с обработанной клеткой [ICON_RESOURCE_IRON] железа.</Text>
+            <Text>Дает 6 [ICON_RESOURCE_IRON] железа за ход. Обработанные стратегические ресурсы в радиусе 4 клеток приносят +1 [ICON_AMENITIES] довольства и +1 [ICON_PRODUCTION] производства.[NEWLINE][NEWLINE]Можно построить только на клетке холма рядом с рудником на [ICON_RESOURCE_IRON] железе.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_APADANA_DESCRIPTION" Language="ru_RU">
             <Text>+2 ячейки шедевра (любого типа).[NEWLINE]+1 [ICON_ENVOY] посол после постройки чуда света – в том числе Ападаны – в этом городе.[NEWLINE][NEWLINE]Можно построить только рядом с Вашей [ICON_CAPITAL] столицей.</Text>
@@ -7224,7 +7326,7 @@
             <Text>Все существующие и новые строители получают дополнительный [ICON_Charges] заряд.[NEWLINE][NEWLINE]Можно построить только в пустыне (включая пустынные поймы рек) без холмов..</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_STATUE_OF_ZEUS_DESCRIPTION" Language="ru_RU">
-            <Text>Дает трех лучников, трех копейщиков и таран. +35% к [ICON_PRODUCTION] производству антикавалерийских юнитов.[NEWLINE][NEWLINE]Можно построить только на плоском ландшафте рядом с военным лагерем, в котором есть казармы.</Text>
+            <Text>Дает трех лучников, трех копейщиков и таран. +25% к [ICON_PRODUCTION] производству антикавалерийских юнитов.[NEWLINE][NEWLINE]Можно построить только на плоском ландшафте рядом с военным лагерем, в котором есть казармы.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_ORSZAGHAZ_DESCRIPTION" Language="ru_RU">
             <Text>+25% [ICON_InfluencePerTurn] очков влияния в ход.[NEWLINE]+2 [ICON_ENVOY] посла.[NEWLINE]+3 [ICON_Favor] мирового влияния за каждый Город-государство, сюзереном которого вы являетесь.[NEWLINE][NEWLINE]Можно построить только около реки.</Text>
@@ -7234,6 +7336,9 @@
         </Replace>
         <Replace Tag="LOC_BUILDING_TAJ_MAHAL_DESCRIPTION" Language="ru_RU">
             <Text>+1 [ICON_GLORY_GOLDEN_AGE] очко к счету эпохи за каждый исторический момент, дающий не менее 2 [ICON_GLORY_GOLDEN_AGE] очков, после постройки этого чуда света. +10% к [ICON_GOLD] золоту во всех городах, если ваша цивилизация находится в [ICON_GLORY_GOLDEN_AGE] золотом или [ICON_GLORY_SUPER_GOLDEN_AGE] героическом веке.[NEWLINE][NEWLINE]Можно построить только рядом с рекой.</Text>
+        </Replace>
+        <Replace Tag="LOC_BUILDING_TEMPLE_ARTEMIS_DESCRIPTION" Language="ru_RU">
+        	<Text>Каждый лагерь, пастбище и плантация в пределах 3 клеток от этого чуда света дает +1 [ICON_AMENITIES] довольства. Можно построить только рядом с лагерем.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_CHICHEN_ITZA_DESCRIPTION" Language="ru_RU">
             <Text>+1 [ICON_Production] производства и +1 [ICON_Culture] культуры на всех клетках тропических лесов во всех городах.[NEWLINE][NEWLINE]Можно построить только в тропическом лесу.</Text>
@@ -7388,19 +7493,19 @@
         <!-- Религиозные -->
         <!-- Armagh -->
         <Replace Tag="LOC_CIVILIZATION_ARMAGH_BONUS_XP2" Language="ru_RU">
-            <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]Монастыри дают +3 [ICON_Faith] веры, +1 [Icon_Food] пищи и +1 [ICON_Housing] жилья. +1 [ICON_Faith] Веры за каждые 2 соседних района (повышается до каждого района после открытия "Реформации"). Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если на этом ходу не был атакован. Нельзя построить рядом с другим монастырем.</Text>
+            <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]+1 [ICON_FOOD] пищи, +2 [ICON_FAITH] веры и +1 [ICON_HOUSING] жилья. Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если не атаковал на этом ходу.[NEWLINE][NEWLINE]+1 [ICON_FAITH] веры за каждые 2 соседних района (повышается до +1 [ICON_FAITH] веры за каждый соседний район после открытия социального института [COLOR:212,115,212,255]Реформация[ENDCOLOR]). Дополнительно +1 [ICON_HOUSING] жилья после открытия социального института [COLOR:212,115,212,255]Колониализм[ENDCOLOR]. Приносит [ICON_TOURISM] туризм, равный [ICON_FAITH] вере, после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].[NEWLINE][NEWLINE]Нельзя построить рядом с другим монастырем.</Text>
         </Replace>
         <Replace Tag="LOC_LEADER_TRAIT_ARMAGH_DESCRIPTION" Language="ru_RU">
-            <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]Монастыри дают +3 [ICON_Faith] веры, +1 [Icon_Food] пищи и +1 [ICON_Housing] жилья. +1 [ICON_Faith] Веры за каждые 2 соседних района (повышается до каждого района после открытия "Реформации"). Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если на этом ходу не был атакован. Нельзя построить рядом с другим монастырем.</Text>
+            <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]+2 [ICON_FAITH] веры. Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если не атаковал на этом ходу.[NEWLINE][NEWLINE]Нельзя построить рядом с другим монастырем.</Text>
         </Replace>
         <Replace Tag="LOC_LEADER_TRAIT_ARMAGH_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]Монастыри дают +3 [ICON_Faith] веры, +1 [Icon_Food] пищи и +1 [ICON_Housing] жилья. +1 [ICON_Faith] Веры за каждые 2 соседних района (повышается до каждого района после открытия "Реформации"). Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если на этом ходу не был атакован. Нельзя построить рядом с другим монастырем.</Text>
+            <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]+1 [ICON_FOOD] пищи, +2 [ICON_FAITH] веры и +1 [ICON_HOUSING] жилья. Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если не атаковал на этом ходу.[NEWLINE][NEWLINE]+1 [ICON_FAITH] веры за каждые 2 соседних района (повышается до +1 [ICON_FAITH] веры за каждый соседний район после открытия социального института [COLOR:212,115,212,255]Реформация[ENDCOLOR]). Дополнительно +1 [ICON_HOUSING] жилья после открытия социального института [COLOR:212,115,212,255]Колониализм[ENDCOLOR]. Приносит [ICON_TOURISM] туризм, равный [ICON_FAITH] вере, после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].[NEWLINE][NEWLINE]Нельзя построить рядом с другим монастырем.</Text>
         </Replace>
         <Replace Tag="LOC_LEADER_TRAIT_ARMAGH_DESCRIPTION_XP2" Language="ru_RU">
             <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]Монастыри дают +3 [ICON_Faith] веры, +1 [Icon_Food] пищи и +1 [ICON_Housing] жилья. +1 [ICON_Faith] Веры за каждые 2 соседних района (повышается до каждого района после открытия "Реформации"). Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если на этом ходу не был атакован. Нельзя построить рядом с другим монастырем.</Text>
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_MONASTERY_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Позволяет строителям строить монастыри.[NEWLINE][NEWLINE]Монастыри дают +3 [ICON_Faith] веры, +1 [Icon_Food] пищи и +1 [ICON_Housing] жилья. +1 [ICON_Faith] Веры за каждые 2 соседних района (повышается до каждого района после открытия "Реформации"). Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если на этом ходу не был атакован. Нельзя построить рядом с другим монастырем..</Text>
+            <Text>Теперь ваши строители могут строить монастыри.[NEWLINE][NEWLINE]+1 [ICON_FOOD] пищи, +2 [ICON_FAITH] веры и +1 [ICON_HOUSING] жилья. Дружественный религиозный юнит на этой клетке восстанавливает +15 ОЗ, если не атаковал на этом ходу.[NEWLINE][NEWLINE]+1 [ICON_FAITH] веры за каждые 2 соседних района (повышается до +1 [ICON_FAITH] веры за каждый соседний район после открытия социального института [COLOR:212,115,212,255]Реформация[ENDCOLOR]). Дополнительно +1 [ICON_HOUSING] жилья после открытия социального института [COLOR:212,115,212,255]Колониализм[ENDCOLOR]. Приносит [ICON_TOURISM] туризм, равный [ICON_FAITH] вере, после изучения технологии [COLOR_FLOAT_SCIENCE]Авиация[ENDCOLOR].[NEWLINE][NEWLINE]Нельзя построить рядом с другим монастырем.</Text>
         </Replace>
         <!-- Jerusalem -->
         <Replace Tag="LOC_LEADER_TRAIT_JERUSALEM_DESCRIPTION_EXPANSION" Language="ru_RU">
@@ -7702,10 +7807,10 @@
             <Text>Дает ячейку шпиона. +50% к [ICON_Tourism] туризму от любых источников.</Text>
         </Replace>
         <Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_DESCRIPTION" Language="ru_RU">
-            <Text>Проект «Космическая гонка» отправляет лунную экспедицию. Дает разовый бонус к [ICON_Culture] культуре, равный 5-кратному размеру вашей [ICON_Science] науки за ход. Означает второй шаг к научной победе.</Text>
+            <Text>Проект «Космическая гонка» отправляет лунную экспедицию. Дает 400 [ICON_FAVOR] мирового влияния и 5 [ICON_ENVOY] послов. Означает второй шаг к научной победе.</Text>
         </Replace>
         <Replace Tag="LOC_PROJECT_LAUNCH_MOON_LANDING_POPUP" Language="ru_RU">
-            <Text>Ваша лунная экспедиция завершается успешно! Это дает разовый бонус к [ICON_Culture] культуре, равный 5-кратному размеру вашей [ICON_Science] науки за ход. Означает второй шаг к научной победе.</Text>
+            <Text>Ваша лунная экспедиция завершается успешно! Это дает 400 [ICON_FAVOR] мирового влияния и 5 [ICON_ENVOY] послов. Означает второй шаг к научной победе.</Text>
         </Replace>
         <Replace Tag="LOC_TECH_STEAM_POWER_DESCRIPTION" Language="ru_RU">
             <Text>+2 [ICON_MOVEMENT] ОП погруженным на борт юнитам. [NEWLINE]+50% к [ICON_TOURISM] туризму от шедевров изобразительного искусства.</Text>
@@ -7757,7 +7862,7 @@
         </Replace>
         <!-- == Олигархия == -->
         <Replace Tag="LOC_CIVIC_POLITICAL_PHILOSOPHY_DESCRIPTION" Language="ru_RU">
-            <Text>Наземные юниты ближнего боя, антикавалерийские юниты и морские юниты ближнего боя больше не получают штраф -4 [ICON_Strength] к боевой мощи.</Text>
+            <Text>Наземные юниты ближнего боя, антикавалерийские юниты, морские юниты ближнего боя, монахи-воины и ниханги получают +4 [ICON_Strength] к боевой мощи.</Text>
         </Replace>
 
         <Replace Tag="LOC_BBG_OLIGARCHY_UNIT_BASE_STRENGTH_REDUCER_ABILITY_DESC" Language="ru_RU">
@@ -8082,7 +8187,7 @@
 
         <!-- Дисциплина -->
         <Replace Tag="LOC_POLICY_DISCIPLINE_DESCRIPTION" Language="ru_RU">
-            <Text>+10 [ICON_Strength] к боевой мощи в сражениях с [ICON_BARBARIAN] варварами. Юниты разведки получают +1 к радиусу обзора.</Text>
+            <Text>+10 [ICON_Strength] к боевой мощи в сражениях с [ICON_BARBARIAN] варварами.[NEWLINE]Юниты разведки получают +1 к радиусу обзора (начиная со следующего хода после размещения этой карточки).</Text>
         </Replace>
 
         <Replace Tag="LOC_POLICY_LIMES_DESCRIPTION" Language="ru_RU">
@@ -8354,7 +8459,7 @@
         <!-- === GREAT PERSONS - ВЕЛИКИЕ ЛЮДИ === -->
         <!-- Generals -->
         <Replace Tag="LOC_GREATPERSON_BOUDICA_ACTIVE" Language="ru_RU">
-            <Text>Создаёт Военного Инженера в вашей [Icon_Capital] столице.</Text>
+            <Text>Создаёт военного инженера (2 заряда строительства) в вашей [ICON_CAPITAL] столице.</Text>
         </Replace>
         <Replace Tag="LOC_GREATPERSON_AETHELFLAED_ACTIVE" Language="ru_RU">
             <Text>Создаёт требушет в вашей [Icon_Capital] столице.</Text>
