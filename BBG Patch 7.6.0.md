@@ -153,7 +153,7 @@
   - Grand Bazaar cost 130 (from 110)
   - Its extra Trade Route capacity requires Banking
 - Persia
-  - Pairidaeza: +1 Production with Diplomatic Service
+  - Pairidaeza: +1 Production with Civil Service
 - Scotland
   - Golf Course: +1 Food and +1 Production with Industrialization
 - Scotland (Robert the Bruce)

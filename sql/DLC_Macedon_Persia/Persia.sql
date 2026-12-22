@@ -94,9 +94,9 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 -- Cyrus surprise war movement bonus nullified
 UPDATE ModifierArguments SET Value='0' WHERE ModifierId='TRAIT_FALLBABYLON_SURPRISE_MOVEMENT' and Name='Amount';
 
--- 10/12/26 Pairidaeza +1 production with Diplomatic Service (alliances)
+-- 10/12/26 Pairidaeza +1 production with Civil Service (alliances)
 -- 21/12/26 Fix: a base row (0) is needed for this yield, otherwise the bonus yield is not applied
 INSERT OR IGNORE INTO Improvement_YieldChanges (ImprovementType, YieldType, YieldChange) VALUES
     ('IMPROVEMENT_PAIRIDAEZA', 'YIELD_PRODUCTION', 0);
 INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqCivic) VALUES
-    (26101, 'IMPROVEMENT_PAIRIDAEZA', 'YIELD_PRODUCTION', 1, 'CIVIC_DIPLOMATIC_SERVICE');
+    (26101, 'IMPROVEMENT_PAIRIDAEZA', 'YIELD_PRODUCTION', 1, 'CIVIC_CIVIL_SERVICE');

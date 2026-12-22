@@ -1317,7 +1317,7 @@
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="ko_KR">
-			<Text>[COLOR:212,115,212,255]초기 제국[ENDCOLOR]으로 잠금 해제되는 페르시아 특유의 건설자 시설입니다. 설원, 툰드라 또는 범람원 타일에 지을 수 없습니다. 다른 파이리다에자 옆에 지을 수 없습니다.[NEWLINE][NEWLINE][ICON_CULTURE] 문화 +1, [ICON_GOLD] 금 +2, [ICON_HOUSING] 주거공간 +1.[NEWLINE][COLOR:212,115,212,255]외교부[ENDCOLOR] 보유 시 [ICON_CULTURE] 문화 +1 및 [ICON_PRODUCTION] 생산력 +1.[NEWLINE]인접한 도심부, 성지, 캠퍼스, 극장가마다 [ICON_CULTURE] 문화 +1.[NEWLINE]인접한 도심부, 상업 중심지, 항만, 산업구역마다 [ICON_GOLD] 금 +1.[NEWLINE]인접 타일에 매력도 +1.[NEWLINE][COLOR_FLOAT_SCIENCE]비행[ENDCOLOR] 연구 후 [ICON_TOURISM] 관광을 제공합니다.</Text>
+			<Text>[COLOR:212,115,212,255]초기 제국[ENDCOLOR]으로 잠금 해제되는 페르시아 특유의 건설자 시설입니다. 설원, 툰드라 또는 범람원 타일에 지을 수 없습니다. 다른 파이리다에자 옆에 지을 수 없습니다.[NEWLINE][NEWLINE][ICON_CULTURE] 문화 +1, [ICON_GOLD] 금 +2, [ICON_HOUSING] 주거공간 +1.[NEWLINE][COLOR:212,115,212,255]공공 행정[ENDCOLOR] 보유 시 [ICON_PRODUCTION] 생산력 +1.[NEWLINE][COLOR:212,115,212,255]외교부[ENDCOLOR] 보유 시 [ICON_CULTURE] 문화 +1.[NEWLINE]인접한 도심부, 성지, 캠퍼스, 극장가마다 [ICON_CULTURE] 문화 +1.[NEWLINE]인접한 도심부, 상업 중심지, 항만, 산업구역마다 [ICON_GOLD] 금 +1.[NEWLINE]인접 타일에 매력도 +1.[NEWLINE][COLOR_FLOAT_SCIENCE]비행[ENDCOLOR] 연구 후 [ICON_TOURISM] 관광을 제공합니다.</Text>
 		</Replace>
 		
 
