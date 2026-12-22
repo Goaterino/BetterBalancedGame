@@ -52,3 +52,5 @@ Changes since the 7.6.0 beta. In multiplayer, every player must have the same ve
 ## Texts
 
 - Unit, policy, district and natural wonder descriptions updated to match the current rules, mainly in English, French, German, Korean, Russian and Chinese
+- Korean translation updated by DropBear-Azuma
+- Russian translation updated by klob14012005, with icons and colors
