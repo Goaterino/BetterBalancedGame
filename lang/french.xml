@@ -4,7 +4,7 @@
 
 		<!-- Auteur : Ybanca -->
 		<!-- Avec l'aide de CCPyro, Chuck, Connavar, Ewaken, geryon, Gloen, LordKnt, Yelli, CivFr players -->
-		<!-- Remerciements particuliers à Apeul, Onyxum, platypus, Pebbleton, ZhenjaMax -->
+		<!-- Remerciements particuliers à Apeul, Onyxum, platypus, Pebbleton, Torvator, ZhenjaMax -->
 		<!-- Basé sur le travail de Priz, qui s'est occupé de la traduction française avant moi -->
 
 
@@ -48,7 +48,7 @@
 		<!-- == AMERICA - AMÉRIQUES == -->
 		<!-- = Civilization - Civilisation = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_FOUNDING_FATHERS_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>Les emplacements de cartes Diplomatiques sont convertis en emplacements de cartes Joker.[NEWLINE][ICON_FAVOR] Faveurs diplomatiques +1­ pour chaque emplacement de doctrine [COLOR:149,0,232,255]Joker[ENDCOLOR].[NEWLINE][NEWLINE]Bias : T4 Montagnes (plaine et de prairie).</Text>
+			<Text>Les emplacements de cartes Diplomatiques sont convertis en emplacements de cartes Joker.[NEWLINE][ICON_FAVOR] Faveurs diplomatiques +1 pour chaque emplacement de doctrine [COLOR:149,0,232,255]Joker[ENDCOLOR].[NEWLINE][NEWLINE]Bias : T4 Montagnes (plaine et de prairie).</Text>
 		</Replace>
 		<!-- = Leader (Theodore) - Dirigeant (Theodore) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_ROOSEVELT_COROLLARY_DESCRIPTION" Language="fr_FR">
@@ -109,7 +109,7 @@
 			<Text>À l'[COLOR_FLOAT_SCIENCE]Astrologie[ENDCOLOR], points de [ICON_GREATPROPHET] Prophète illustre +1.[NEWLINE]Le dernier [ICON_GREATPROPHET] Prophète illustre est automatiquement recruté, si vous n'en avez pas déjà eu.[NEWLINE][NEWLINE][ICON_SCIENCE] Science +1 pour chaque ville étrangère suivant votre [ICON_RELIGION] religion.[NEWLINE][NEWLINE]Campus : [ICON_SCIENCE] Science +1 par Lieu saint adjacent.[NEWLINE]Lieux saints : [ICON_FAITH] Foi +1 par Campus adjacent.</Text>
 		</Replace>
 		<Replace Tag="BBG_LOC_CAMPUS_ARABIA_HS" Language="fr_FR">
-			<Text>Cases de Lieu saint adjacentes : [ICON_SCIENCE] Science +{1_num}</Text>
+			<Text>Cases de Lieu saint adjacentes : [ICON_SCIENCE] Science +{1_num}.</Text>
 		</Replace>
 		<Replace Tag="BBG_LOC_HS_ARABIA_CAMPUS" Language="fr_FR">
 			<Text>Cases de Campus adjacentes : [ICON_FAITH] Foi +{1_num}.</Text>
@@ -126,6 +126,9 @@
 			<Text>Grande Victoire</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_SULTAN_COMBAT_ADJACENT_APOSTLE_ABILITY_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +5 (Grande victoire)</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_SULTAN_CS_FROM_APOSTLE_ABILITY_DESC" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +5 (Grande victoire)</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = -->
@@ -149,6 +152,15 @@
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_DIGGER_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de combat rapproché de l'ère moderne exclusive à l'Australie, remplaçant l'Infanterie.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3. [ICON_STRENGTH] Puissance de combat +10 sur les cases côtières. [ICON_STRENGTH] Puissance de combat +5 en territoire neutre ou étranger.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_DIGGER_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +5 sur les cases côtières. [ICON_STRENGTH] Puissance de combat +3 en territoire neutre ou étranger.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_DIGGER_BONUS_ON_COAST_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +5 sur les cases côtières</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_DIGGER_NON_DOMESTIC_BONUS_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +3 en territoire neutre ou étranger</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_OUTBACK_STATION_DESCRIPTION" Language="fr_FR">
@@ -179,7 +191,7 @@
 		</Replace>
         <!-- = Unique unit - Unité unique = --> <!-- BBG expanded -->
         <Replace Tag="LOC_UNIT_GREAT_DIPLOMAT_NAME" Language="fr_FR">
-			<Text>Diplomate illustre</Text>
+			<Text>Diplomate Illustre</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_GREAT_DIPLOMAT_DESCRIPTION" Language="fr_FR">
 			<Text>Personnage illustre unique à l'Autriche.[NEWLINE][NEWLINE]Peut absorber une Cité-état vassale.[NEWLINE][NEWLINE][ICON_FAVOR] Faveurs diplomatique +1 par tour si adjacent à une [ICON_CAPITAL] étrangère.</Text>
@@ -205,9 +217,15 @@
 			<Text>Chaque ressource de luxe différente aménagée en territoire aztèque octroie de [ICON_AMENITIES] l'Activité à deux villes supplémentaires, ainsi que +1 [ICON_STRENGTH] Puissance de combat en attaque aux unités militaires terrestres et navales. Ces deux bonus fonctionnent avec Colæos.
 			</Text>
 		</Replace>
+		<Replace Tag="LOC_COMBAT_PREVIEW_LUXURY_ATTACK_BONUS_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Value} (Offrandes au Tlatoani)</Text>
+		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_AZTEC_EAGLE_WARRIOR_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de combat rapproché de l'ère antique exclusive aux Aztèques, remplaçant le Guerrier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +8.[NEWLINE][NEWLINE]Tuer une unité a une chance de faire apparaître un Bâtisseur.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_CAPTIVE_WORKERS_MODIFIER_DESCRIPTION" Language="fr_FR">
+			<Text>Chances de capturer l'ennemi : {1_Amount}%</Text>
 		</Replace>
 		<!-- = Unique building - Bâtiment unique = -->
 		<Replace Tag="LOC_BUILDING_TLACHTLI_XP1_DESCRIPTION" Language="fr_FR">
@@ -249,7 +267,7 @@
 			<Text>Unité navale de combat à distance de l'ère industrielle exclusive au Brésil, remplaçant le Cuirassé.[NEWLINE][NEWLINE][ICON_RANGED][ICON_STRENGTH] Puissance de base de combat rapproché et à distance -5. [ICON_RANGED][ICON_STRENGTH] Puissance de combat rapproché et à distance +10 à Raffinage.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_MINAS_COMBAT_REFINING_DESC" Language="fr_FR">
-			<Text>[ICON_RANGED][ICON_STRENGTH] Puissance de combat rapproché et à distance +10 (Minas Geraes)</Text>
+			<Text>[ICON_RANGED][ICON_STRENGTH] Puissance de combat +10 (Minas Geraes)</Text>
 		</Replace>
 		<!-- = Unique district - Quartier unique = -->
 		<Replace Tag="LOC_DISTRICT_STREET_CARNIVAL_EXPANSION2_DESCRIPTION" Language="fr_FR">
@@ -268,13 +286,19 @@
 			<Text>[ICON_STRENGTH] Puissance de combat +2 et [ICON_RELIGION] Puissance religieuse +3 pour les unités pour chaque ville sainte convertie à votre [ICON_RELIGION] religion (y compris la vôtre).[NEWLINE][NEWLINE]Tuer une unité (d'une civilisation ou d'une Cité-état) propage votre [ICON_RELIGION] religion aux villes proches.[NEWLINE][NEWLINE]Les Lieux saints octroient +1 point de [ICON_GREATPROPHET] Prophète illustre.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_BYZANTIUM_COMBAT_UNITS_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +2 pour chaque ville sainte convertie à votre religion, et la [ICON_RELIGION] religion byzantine se propage aux villes voisines quand une unité d'une civilisation majeure est vaincue (Taxis).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +2 pour chaque ville sainte convertie à votre religion, et la [ICON_RELIGION] religion byzantine se propage aux villes voisines quand une unité d'une civilisation ou d'une Cité-état est vaincue.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_BYZANTIUM_RELIGIOUS_UNITS_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_RELIGION] Puissance religieuse +3 pour chaque ville sainte convertie à votre [ICON_RELIGION] religion (Taxis).</Text>
+			<Text>[ICON_RELIGION] Puissance religieuse +3 pour chaque ville sainte convertie à votre [ICON_RELIGION] religion.</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_HIPPODROME_CULTURE" Language="fr_FR">
 			<Text>Cases d'Hippodrome adjacentes : [ICON_CULTURE] Culture +{1_num}.</Text>
+		</Replace>
+		<Replace Tag="LOC_COMBAT_PREVIEW_NUMBER_HOLY_CITIES_CONVERTED_BONUS_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Taxis)</Text>
+		</Replace>
+		<Replace Tag="LOC_COMBAT_PREVIEW_NUMBER_HOLY_CITIES_CONVERTED_RELIGIOUS_BONUS_DESC" Language="fr_FR">
+			<Text>[ICON_RELIGION] Puissance religieuse +{1_Amount} (Taxis)</Text>
 		</Replace>
 		<!-- = Leader (Basile) - Dirigeant (Basil II) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_BASIL_DESCRIPTION" Language="fr_FR">
@@ -289,7 +313,7 @@
 		</Replace>
 		<!-- = Unique unit (Dromon) - Unité unique (Dromon) = -->
 		<Replace Tag="LOC_UNIT_BYZANTINE_DROMON_DESCRIPTION" Language="fr_FR">
-			<Text>Unité navale de combat à distance de l'ère classique exclusive à Byzance, remplaçant la Quadrirème.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +5. [ICON_RANGE] Portée +1.</Text>
+			<Text>Unité navale de combat à distance de l'ère classique exclusive à Byzance, remplaçant la Quadrirème.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +5.</Text>
 		</Replace>
 		<!-- = Unique unit (Tagma) - Unité unique (Tagma) = -->
 		<Replace Tag="LOC_UNIT_BYZANTINE_TAGMA_DESCRIPTION" Language="fr_FR">
@@ -299,11 +323,17 @@
       		<Text>[ICON_STRENGTH] Puissance de combat ou [ICON_RELIGION] Puissance religieuse +2 pour les unités terrestres dans un rayon d'une case autour du tagma.</Text>
     	</Replace>
 		<Replace Tag="LOC_ABILITY_TAGMA_NONRELIGIOUS_COMBAT_DESCRIPTION" Language="fr_FR">
-      		<Text>[ICON_STRENGTH] Puissance de combat +2 (Tagma)</Text>
+      		<Text>[ICON_STRENGTH] Puissance de combat +2 dans un rayon d'une case d'un Tagma.</Text>
     	</Replace>
+		<Replace Tag="LOC_ABILITY_TAGMA_COMBAT_STRENGTH_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +2 (Tagma)</Text>
+		</Replace>
 		<Replace Tag="LOC_ABILITY_TAGMA_RELIGIOUS_COMBAT_DESCRIPTION" Language="fr_FR">
-      		<Text>[ICON_RELIGION] Puissance religieuse +2 (Tagma)</Text>
+      		<Text>[ICON_RELIGION] Puissance religieuse +2 dans un rayon d'une case d'un tagma.</Text>
     	</Replace>
+		<Replace Tag="LOC_ABILITY_TAGMA_RELIGIOUS_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_RELIGION] Puissance religieuse +2 (Tagma)</Text>
+		</Replace>
 		<!-- = Unique district - Quartier unique = -->
 		<Replace Tag="LOC_DISTRICT_HIPPODROME_EXPANSION2_DESCRIPTION" Language="fr_FR">
 			<Text>Quartier exclusif à Byzance, remplaçant le Complexe de loisirs.[NEWLINE][NEWLINE]Achever ses bâtiments octroie l'unité de cavalerie lourde la plus puissante débloquée.</Text>
@@ -364,23 +394,23 @@
 			<Text>Les espions offensifs bénéficient virtuellement d'un niveau de plus. Lorsqu'un espion offensif réussit sa mission, vous gagnez 100% de la [ICON_SCIENCE] Science, de la [ICON_CULTURE] Culture et de la [ICON_FAITH] Foi générées lors de ce tour dans la ville cible.[NEWLINE][NEWLINE]Vous recevez un espion gratuit et votre nombre maximum d'espions augmente de 1 au [COLOR:212,115,212,255]Droit divin[ENDCOLOR]. Les Espions peuvent être achetés contre de la [ICON_FAITH] Foi.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour les unités militaires terrestres se trouvant dans un rayon de 3 cases autour d'une unité de reconnaissance.[NEWLINE][NEWLINE]Achever un bâtiment de la Place de la gouvernance et du Quartier diplomatique octroie un [ICON_TECHBOOSTED] Eurêka et une [ICON_CIVICBOOSTED] Inspiration aléatoires.[NEWLINE][NEWLINE][ICON_SCIENCE] Science +1 pour les cases de Grande Muraille adjacentes à une autre case de Grande Muraille.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_RECON_ABILITY_PREVIEW" Language="fr_FR">
-			<Text>Unité de reconnaissance proche : +3</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 (Manuel de capture)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_WUZETIAN_COMBAT_FROM_RECON_ABILITY_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +3 (Manuel de capture)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 dans un rayon de 3 cases d'une unité de reconnaissance.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_WUZETIAN_RECON_GRANT_COMBATSTRENGTH_ABILITY_DESC" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +3 pour les unités militaires terrestres dans un rayon de 3 cases</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_CHINESE_CROUCHING_TIGER_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de combat à distance de l'ère médiévale exclusive à la Chine, remplaçant l'Arbalétrier.[NEWLINE][NEWLINE][ICON_RANGED] Puissance d'attaque à distance +7 en cas d'attaque sur une unité adjacente.</Text>
+			<Text>Unité de combat à distance de l'ère médiévale exclusive à la Chine, remplaçant l'Arbalétrier.[NEWLINE][NEWLINE][ICON_RANGED] Puissance de combat en attaque +7 sur les unités adjacentes.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_TIGER_ADJACENCY_NAME" Language="fr_FR">
 			<Text>Boulet de canon !</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_TIGER_ADJACENCY_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_RANGED] Puissance de combat +7 (Tigre accroupi)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +7 (Tigre accroupi)</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_GREAT_WALL_EXPANSION2_DESCRIPTION" Language="fr_FR">
@@ -399,12 +429,18 @@
 		<Replace Tag="LOC_TRAIT_LEADER_CAMPANA_ADMIRABLE_DESCRIPTION_XP1" Language="fr_FR">
 			<Text>Vous obtenez un Comandante General quand le jeu entre dans une nouvelle ère.[NEWLINE]Le recrutement des [ICON_GREATGENERAL] Généraux illustres est impossible.</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_COMANDANTE_AOE_STRENGTH_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +5 (Comandante General)</Text>
+		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_COLOMBIAN_LLANERO_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de cavalerie légère de l'ère industrielle exclusive à la Colombie, remplaçant la Cavalerie.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +2 pour chaque Llanero adjacent.[NEWLINE]Se soigne entièrement si elle est proche d'un Comandante General qui active sa compétence de retraite.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_LLANERO_ADJACENCY_STRENGTH_DESCRIPTION" Language="fr_FR"> <!-- portrait -->
-			<Text>[ICON_STRENGTH] Puissance de combat +2 pour chaque unité de Llaneros adjacente</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +2 pour chaque Llanero adjacent.</Text>
+		</Replace>
+		<Replace Tag="LOC_LLANERO_ADJACENCY_STRENGTH_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{CalculatedAmount} (LLanero)</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_HACIENDA_DESCRIPTION" Language="fr_FR">
@@ -422,13 +458,13 @@
 		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_CREE_OKIHTCITAW_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de reconnaissance de l'ère antique exclusive aux Cris, remplaçant l'Éclaireur.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +5. [ICON_STRENGTH] Puissance de combat +5 contre les unités militaires plus puissantes.[NEWLINE]Dispose d'une [ICON_PROMOTION] promotion gratuite.</Text>
+			<Text>Unité de reconnaissance de l'ère antique exclusive aux Cris, remplaçant l'Éclaireur.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +5. [ICON_STRENGTH] Puissance de combat +5 contre les unités plus puissantes.[NEWLINE]Dispose d'une [ICON_PROMOTION] promotion gratuite.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_OKIHTCITAW_STRONG_AGAINST_STRONGER_UNITS" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +5 (Okichitaw)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_OKIHTCITAW_STRONG_AGAINST_STRONGER_UNITS_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +5 (Okichitaw)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +5 contre les unités plus puissantes.</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_MEKEWAP_DESCRIPTION" Language="fr_FR">
@@ -442,17 +478,23 @@
 		</Replace>
 		<!-- = Leader - Dirigeant = -->
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_CULTURE] Culture +2 pour vos [ICON_TRADEROUTE] routes commerciales internationales.[NEWLINE]Les [ICON_TRADEROUTE] routes commerciales internationales étrangères menant à vos villes fournissent +2 [ICON_CULTURE] Culture à la ville de départ et +2 [ICON_CULTURE] Culture à la ville d'arrivée.[NEWLINE]Loyauté +2 pour la ville de départ de vos [ICON_TRADEROUTE] routes commerciales intérieures.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour vos unités navales sur une case de polder.[NEWLINE][NEWLINE]Points [ICON_GREATADMIRAL] d'Amiral illustre +1 pour les Campus.</Text>
+			<Text>[ICON_CULTURE] Culture +2 pour vos [ICON_TRADEROUTE] routes commerciales internationales.[NEWLINE]Les [ICON_TRADEROUTE] routes commerciales internationales étrangères menant à vos villes fournissent +2 [ICON_CULTURE] Culture à la ville de départ et +2 [ICON_CULTURE] Culture à la ville d'arrivée.[NEWLINE]Loyauté +2 pour la ville de départ de vos [ICON_TRADEROUTE] routes commerciales intérieures.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour vos unités navales sur les cases de polder.[NEWLINE][NEWLINE]Points [ICON_GREATADMIRAL] d'Amiral illustre +1 pour les Campus.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLDER_DEFENSIVE_CS" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +3 (Radio oranje).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 (Radio oranje)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_POLDER_DEFENSIVE_CS_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +3 (Radio oranje).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 sur les cases de polder.</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_DE_ZEVEN_PROVINCIEN_DESCRIPTION" Language="fr_FR">
 			<Text>Unité navale de combat à distance de la Renaissance exclusive aux Pays-Bas, remplaçant la Frégate.[NEWLINE][NEWLINE][ICON_STRENGTH][ICON_RANGED] Puissance de base de combat rapproché et à distance +5. [ICON_STRENGTH] Puissance de combat +7 contre les quartiers défendables.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_PREVIEW_ZEVEN_PROVINCIEN_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +7 (De Zeven Provicien)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_DUTCH_ZEVEN_PROVINCIEN_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +7 contre les quartiers défendables.</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_POLDER_DESCRIPTION" Language="fr_FR">
@@ -502,7 +544,7 @@
 		<!-- == ENGLAND - ANGLETERRE == -->
 		<!-- = Civilization - Civilisation = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_INDUSTRIAL_REVOLUTION_DESCRIPTION" Language="fr_FR">
-			<Text>Les mines de [ICON_RESOURCE_IRON] Fer et de [ICON_RESOURCE_COAL] Charbon fournissent 2 unités supplémentaires par tour. Stocks de ressources stratégiques +10 grâce aux bâtiments du Port (vitesse en ligne).[NEWLINE][NEWLINE][ICON_PRODUCTION] Production +100% et [ICON_CHARGES] charges +2 pour les ingénieurs militaires.[NEWLINE]Rendements +3 pour les bâtiments alimentés en [ICON_POWER] électricité.[NEWLINE][NEWLINE]Bias : T1 Côte / T5 Fer, Charbon.</Text>
+			<Text>Les mines de [ICON_RESOURCE_IRON] Fer et de [ICON_RESOURCE_COAL] Charbon fournissent 2 unités supplémentaires par tour. Stocks de ressources stratégiques +10 grâce aux bâtiments du Port (vitesse en ligne).[NEWLINE][NEWLINE][ICON_PRODUCTION] Production +100% et [ICON_CHARGES] charges +2 pour les ingénieurs militaires.[NEWLINE][NEWLINE]Rendements +3 pour les bâtiments alimentés en [ICON_POWER] électricité.[NEWLINE][NEWLINE]Bias : T1 Côte / T5 Fer, Charbon.</Text>
 		</Replace>
 		<!-- = Leader (Age of Empire) - Dirigeant (Empire) = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_PAX_BRITANNICA_EXPANSION2_DESCRIPTION" Language="fr_FR">
@@ -518,7 +560,7 @@
 		<Replace Tag="LOC_BBG_AOS_ADJENCY_IZ_RND_DESC" Language="fr_FR">
 			<Text>Cases de Port de la Royal Navy adjacentes : [ICON_PRODUCTION] Production +{1_num}.</Text>
 		</Replace>
-		<!-- = Leader (Elizabeth) - Dirigeant (Élisabeth) = -->
+		<!-- = Leader (Elizabeth) - Dirigeant (Élisabeth Ire) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_ELIZABETH_DESCRIPTION" Language="fr_FR">
 			<Text>Capacité de [ICON_TRADEROUTE] routes commerciales +1 à la [COLOR_FLOAT_SCIENCE]Construction Navale[ENDCOLOR], à l'[COLOR:212,115,212,255]Exploration[ENDCOLOR] et le [COLOR:212,115,212,255]Mercantilisme[ENDCOLOR]. Vos [ICON_TRADEROUTE] routes commerciales menant à une Cité-état fournissent +3 [ICON_GOLD] Or pour chaque [ICON_DISTRICT] quartier spécialisé dans la ville d'origine.[NEWLINE][NEWLINE][ICON_GOLD] Or +100% pour le pillage de [ICON_TRADEROUTE] routes commerciales avec les unités navales.[NEWLINE][ICON_MOVEMENT] PM +1 et Vision +1 pour les unités navales d'assaut en mer. La [ICON_PROMOTION] promotion d'une unité navale d'assaut en mer ne met pas fin à son tour.</Text>
 		</Replace>
@@ -527,27 +569,31 @@
 		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_ENGLISH_SEADOG_DESCRIPTION" Language="fr_FR">
-			<Text>Unité navale d'assaut en mer de la Renaissance exclusive à Élisabeth, remplaçant le Corsaire.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3.[NEWLINE]Tuer une unité navale offre une chance de la capturer.[NEWLINE]Ne peut être vue que par d'autres unités navales d'assaut en mer à moins de lui être adjacent. Révèle les unités d'assaut en mer dans son champ de vision.</Text>
+			<Text>Unité navale d'assaut en mer de la Renaissance exclusive à Élisabeth Ire, remplaçant le Corsaire.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3.[NEWLINE]Tuer une unité navale offre une chance de la capturer.[NEWLINE]Ne peut être vue que par d'autres unités navales d'assaut en mer à moins de lui être adjacent. Révèle les unités d'assaut en mer dans son champ de vision.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_PRIZE_SHIPS_MODIFIER_DESCRIPTION" Language="fr_FR">
+			<Text>Chances de capturer l'ennemi : {1_Amount}%</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_ENGLISH_REDCOAT_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de combat rapproché de l'ère industrielle exclusive à Victoria (ère impériale), remplaçant l'Infanterie de ligne.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +5. [ICON_STRENGTH] Puissance de combat +5 sur un continent autre que celui de votre [ICON_CAPITAL] Capitale.[NEWLINE]Pas de pénalité de [ICON_MOVEMENT] PM et de [ICON_STRENGTH] Puissance de combat lors d'un débarquement.</Text>
 		</Replace>
+		<!-- = Unique unit - Unité unique = -->
+		<Replace Tag="LOC_UNIT_ENGLISH_LONGBOWMAN_DESCRIPTION" Language="fr_FR">
+			<Text>Unité de combat à distance de l'ère médiévale exclusive à l'Angleterre, remplaçant l'Arbalétrier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +4 si adjacent à un autre Longbowman.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_ENGLISH_LONGBOWMAN_NAME" Language="fr_FR">
+			<Text>Longbowman</Text>
+		</Replace>
+		<Replace Tag="PLUS_4_LONGBOWMAN_ADJACENCY_COMBAT_BONUS_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +4 (Longbowman)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_LONGBOWMAN_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +4 si adjacent à un autre Longbowman.</Text>
+		</Replace>
 		<!-- = Unique district - Quartier unique = -->
 		<Replace Tag="LOC_DISTRICT_ROYAL_NAVY_DOCKYARD_EXPANSION2_DESCRIPTION" Language="fr_FR">
 			<Text>Quartier exclusif à l'Angleterre, remplaçant le Port.[NEWLINE][NEWLINE]Bonus de proximité +2 et loyauté +4 par tour en cas de construction sur un continent étranger.[NEWLINE][ICON_MOVEMENT] PM +1 pour les unités navales.</Text>
-		</Replace>
-		<Replace Language="fr_FR" Tag="LOC_ABILITY_LONGBOWMAN_DESCRIPTION">
-			<Text>[ICON_Strength] Puissance de combat +4 si adjacent à un autre Longbowman.</Text>
-		</Replace>
-		<Replace Language="fr_FR" Tag="LOC_UNIT_ENGLISH_LONGBOWMAN_DESCRIPTION">
-			<Text>Unité de combat à distance de l'ère médiévale exclusive à l'Angleterre, remplaçant l'Arbalétrier.[NEWLINE][NEWLINE][ICON_Strength] Puissance de combat +4 si adjacent à un autre Longbowman.</Text>
-		</Replace>
-		<Replace Language="fr_FR" Tag="LOC_UNIT_ENGLISH_LONGBOWMAN_NAME">
-			<Text>Longbowman</Text>
-		</Replace>
-		<Replace Language="fr_FR" Tag="PLUS_4_LONGBOWMAN_ADJACENCY_COMBAT_BONUS_DESC">
-			<Text>[ICON_Strength] Puissance de combat +4 lorsqu'adjacent à un autre Longbowman.</Text>
 		</Replace>
 
 		<!-- == ETHIOPIA - ÉTHIOPIE == -->
@@ -564,7 +610,10 @@
 			<Text>Unité de cavalerie légère de l'ère médiévale exclusive à l'Éthiopie, remplaçant le Coursier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +2 et Champ de vision +1. [ICON_STRENGTH] Puissance de combat +4 lorsque le combat se déroule sur une case de collines. [NEWLINE][ICON_MOVEMENT] PM +1 quand elle commence son tour sur une case de collines.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_ETHIOPIAN_OROMO_CAVALRY_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +4 lorsque le combat se déroule sur une case de collines. [NEWLINE][ICON_MOVEMENT] PM +1 quand elle commence son tour sur une case de collines.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +4 lorsque le combat se déroule sur une case de collines. [ICON_MOVEMENT] PM +1 quand elle commence son tour sur une case de collines.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_MENELIK_HILLS_COMBAT_STRENGTH_DESCRIPTION" Language="fr_FR"> <!-- Menelik bonus transferred to Oromo -->
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Oromo)</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="fr_FR">
@@ -594,6 +643,9 @@
 		<Replace Tag="LOC_ABILITY_GARDE_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +5 sur le continent de votre [ICON_CAPITAL] Capitale.[NEWLINE][ICON_BULLET] +10 points de [ICON_GREATGENERAL] Général illustre à chaque ennemi vaincu (Garde impérial)</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_GARDE_CONTINENT_COMBAT_MODIFIER_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Garde impérial)</Text>
+		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_CHATEAU_EXPANSION2_DESCRIPTION" Language="fr_FR">
 			<Text>Aménagement exclusif à la France, débloqué à la [COLOR:212,115,212,255]Féodalité[ENDCOLOR].[NEWLINE][ICON_FOOD] Nourriture +1, [ICON_GOLD] Or +1, [ICON_CULTURE] Culture +1 et [ICON_HOUSING] Habitations +1.[NEWLINE][ICON_GOLD] Or +2 si placé sur une rivière.[NEWLINE][ICON_GOLD] Or +1 et [ICON_CULTURE] Culture +1 pour chaque case de ressource de luxe adjacente.[NEWLINE][ICON_CULTURE] Culture +1 pour chaque merveille adjacente (passe à +2 à l'Aviation).[NEWLINE]Attrait +1 pour les cases adjacentes.[NEWLINE]Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_CULTURE] Culture à l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR].[NEWLINE][NEWLINE]Deux castels ne peuvent pas être adjacents.</Text>
@@ -618,13 +670,16 @@
 		</Replace>
 		<!-- = Leader (Ambiorix) - Dirigeant (Ambiorix) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_AMBIORIX_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +1 pour les unités de combat rapproché et anti-cavalerie pour chaque unité militaire adjacente.[NEWLINE][NEWLINE]Au [COLOR_FLOAT_SCIENCE]Travail du Bronze[ENDCOLOR], achever une unité militaire terrestre octroie 25% de son coût en [ICON_PRODUCTION] Production en [ICON_CULTURE] Culture.[NEWLINE][NEWLINE]Aménager une mine déclenche une bombe culturelle.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +1 pour les unités de combat rapproché et d'anti-cavalerie pour chaque unité militaire adjacente.[NEWLINE][NEWLINE]Au [COLOR_FLOAT_SCIENCE]Travail du Bronze[ENDCOLOR], achever une unité militaire terrestre octroie 25% de son coût en [ICON_PRODUCTION] Production en [ICON_CULTURE] Culture.[NEWLINE][NEWLINE]Aménager une mine déclenche une bombe culturelle.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_AMBIORIX_NEIGHBOR_COMBAT_BONUS_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +1 pour chaque unité adjacente (Roi des Éburons).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +1 pour chaque unité adjacente.</Text>
 		</Replace>
-		<Replace Tag="LOC_ABILITY_AMBIORIX_COMBAT_BONUS_DESC" Language="fr_FR">
-			<Text>Roi des Éburons</Text> <!-- This is the name of the bonus, it will preview like this "[NameOfTheBonus] ([NameOfTheAdjacentUnit]) : +X" for instance : "Roi des Éburons (Archer) : +1" in french with one archer next to the unit-->
+		<Replace Tag="LOC_COMBAT_PREVIEW_NEIGHBOR_COMBAT_BONUS_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Roi des Éburons)</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_AMBIORIX_COMBAT_BONUS_DESC" Language="fr_FR"> <!-- not used anymore ??? -->
+			<Text></Text> <!-- This is the name of the bonus, it will preview like this "[NameOfTheBonus] ([NameOfTheAdjacentUnit]) : +X" for instance : "Roi des Éburons (Archer) : +1" in french with one archer next to the unit-->
 		</Replace>
 		<!-- = Leader (Vercingetorix) - Dirigeant (Vercingétorix) = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_GALLIC_WAR_NAME" Language="fr_FR">
@@ -641,7 +696,10 @@
 			<Text>Unité de combat rapproché de l'ère antique exclusive à la Gaule, remplaçant le Guerrier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +10 contre les unités militaires plus puissantes.[NEWLINE][ICON_STRENGTH] Puissance de combat +5 contre les quartiers défendables.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_GAESATAE_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +10 contre les unités militaires plus puissantes.[NEWLINE][ICON_STRENGTH] Puissance de combat +5 contre les quartiers défendables.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +10 contre les unités militaires plus puissantes. [ICON_STRENGTH] Puissance de combat +5 contre les quartiers défendables.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_GAESATAE_COMBAT_STRENGTH_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Gésate)</Text>
 		</Replace>
 		<!-- = Unique district - Quartier unique = -->
 		<Replace Tag="LOC_DISTRICT_OPPIDUM_DESCRIPTION" Language="fr_FR">
@@ -678,8 +736,11 @@
 		<Replace Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION" Language="fr_FR">
 			<Text>Tous les [ICON_GOVERNMENT] gouvernements ont un emplacement de doctrine [COLOR:217,67,67,255]Militaire[ENDCOLOR] supplémentaire.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +7 contre les Cités-états, et les unités uniques.[NEWLINE][NEWLINE]Hanses : [ICON_PRODUCTION] Production +2 par Lieu saint adjacent.[NEWLINE]Lieux saints : [ICON_FAITH] Foi +1 dans le Centre-ville pour chaque ressource adjacente (les cases de ressource n'ont pas besoin d'être exploitées).</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_BARBAROSSA_COMBAT_BONUS_VS_CITY_STATES_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +7 contre les Cités-états, et les unités uniques.</Text>
+		</Replace>
 		<Replace Tag="LOC_PROMOTION_COMBAT_VS_CITY_STATES_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_Strength] Puissance de combat +7 (Empereur du Saint-Empire).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +7 (Empereur du Saint-Empire)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_BARBAROSSA_HANSA_ENCAMPMENT_PROD_DESC" Language="fr_FR">
 			<Text>Cases de Campement adjacentes : [ICON_PRODUCTION] Production +{1_num}.</Text>
@@ -697,7 +758,7 @@
 			<Text>Tigre I</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_GERMAN_PANZER_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de cavalerie lourde de l'ère moderne exclusive à l'Allemagne, remplaçant le blindé.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3.[NEWLINE][ICON_STRENGTH] Puissance de base +3 si non adjacent à un autre Tiger I.</Text>
+			<Text>Unité de cavalerie lourde de l'ère moderne exclusive à l'Allemagne, remplaçant le blindé.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3.[NEWLINE][ICON_STRENGTH] Puissance de base +3 si non adjacent à un autre Tigre I.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PANZER_CS_NOT_ADJACENT_PANZER_DESC" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +3 (Tigre I)</Text>
@@ -743,6 +804,9 @@
       		<Text>Unité d'anti-cavalerie de l'ère antique exclusive à la Grèce, remplaçant le Lancier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3.[NEWLINE][ICON_STRENGTH] Puissance de combat +7 si adjacente à un autre Hoplite.</Text>
     	</Replace>
 		<Replace Tag="LOC_ABILITY_HOPLITE_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +7 si adjacent à un Hoplite.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_HOPLITE_NEIGHBOR_COMBAT_MODIFIER_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +7 (Hoplite)</Text>
 		</Replace>
 		<!-- = Unique district - Quartier unique = -->
@@ -762,7 +826,7 @@
 			<Text>Au [COLOR:212,115,212,255]Premier Empire[ENDCOLOR], fonder ou conquérir une ville pour la première fois octroie +1 [ICON_CITIZEN] Citoyens dans toutes vos villes dans un rayon de 6 cases avec au moins 2 [ICON_HOUSING] Habitations libres.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOTHIC_MIGRATION_POP_GAIN" Language="fr_FR">
-            <Text>Des Goths ont rejoint votre ville : +{1: number #,###.#} [ICON_Citizen] Citoyens!</Text>
+            <Text>Des Goths ont rejoint votre ville : +{1: number #,###.#} [ICON_CITIZEN] Citoyens!</Text>
         </Replace>
 		<!-- = Leader - Dirigeant = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_TRAIT_LEADER_MER_THEODORIC_GOTHORUM_ROMANORUMQUE" Language="fr_FR">
@@ -779,7 +843,7 @@
 			<Text>Unité de combat rapproché de l'ère classique exclusive à Théodoric le Grand, remplaçant le Spadassin.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +2.[NEWLINE][ICON_STRENGTH] Puissance de combat +5 contre les quartiers et les unités dans un quartier. Gagne une [ICON_PROMOTION] promotion gratuite.</Text>
 		</Replace>
 		<Replace Tag="LOC_MODIFIER_MER_MILITOND_DISTRICT_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +5 contre les quartiers et les unités dans un quartier.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +5 (Militōnd)</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_UNIT_MER_GADRAUHT_NAME" Language="fr_FR">
@@ -805,12 +869,15 @@
 		<Replace Tag="LOC_TRAIT_LEADER_RAVEN_KING_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_MOVEMENT] PM +1 pour les unités levées de Cités-états. Améliorer des unités levées coûte 75% [ICON_GOLD] d'Or et de ressources en moins. Si vous levez les troupes d'une Cité-état, vous y recevez 1 [ICON_ENVOY] émissaire dans cette Cité-état.</Text>
 		</Replace>
-		<!-- = Unique unit (Black army) - Unité unique (ARmée noire) = -->
+		<!-- = Unique unit (Black army) - Unité unique (Armée noire) = -->
 		<Replace Tag="LOC_UNIT_HUNGARY_BLACK_ARMY_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de cavalerie légère de l'ère médiévale exclusive à la Hongrie, remplaçant le Coursier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3.[NEWLINE][ICON_STRENGTH] Puissance de combat +2 pour chaque unité levée adjacente.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_BLACK_ARMY_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +2 pour chaque unité mobilisée adjacente.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +2 pour chaque unité levée adjacente.</Text>
+		</Replace>
+		<Replace Tag="LOC_COMBAT_PREVIEW_ADJACENT_LEVIED_BONUS_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Armée Noire)</Text>
 		</Replace>
 		<!-- = Unique unit (Hussar) - Unité unique (Hussard) = -->
 		<Replace Tag="LOC_UNIT_HUNGARY_HUSZAR_DESCRIPTION" Language="fr_FR">
@@ -859,13 +926,13 @@
 			<Text>Les autels et les temples octroient respectivement +1 [ICON_MOVEMENT] PM et +1 Vision aux unités militaires formées dans la ville.[NEWLINE][ICON_STRENGTH] Puissance de combat +1 pour les unités formées pour chaque bâtiment dans le Lieu saint de la ville.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CHANDRA_MOVEMENT_ABILITY_DESC" Language="fr_FR">
-			<Text>[ICON_MOVEMENT] PM +1 de l'autel (Arthashastra)</Text>
+			<Text>[ICON_MOVEMENT] PM +1 de l'autel.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CHANDRA_SIGHT_ABILITY_DESC" Language="fr_FR">
-			<Text>Vision +1 du temple (Arthashastra)</Text>
+			<Text>Vision +1 du temple.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CHANDRA_CS_T1_ABILITY_NAME" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +1 de l'Autel (Arthashastra)</Text>
+			<Text>SI VOUS VOYEZ CE TEXTE, MERCI DE MP YBANCA NUMERO 270920261</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CHANDRA_CS_T1_ABILITY_DESC" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +1 (Arthashastra, autel)</Text>
@@ -893,6 +960,9 @@
 		<Replace Tag="LOC_UNIT_INDIAN_VARU_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de cavalerie lourde de l'ère classique exclusive à l'Inde.[NEWLINE][NEWLINE]Champ de vision +1.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat -3 pour les unités militaires ennemies adjacentes.</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_VARU_NEGATIVE_COMBAT_MODIFIER_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat -3 (Vāru)</Text>
+		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_STEPWELL_EXPANSION2_DESCRIPTION" Language="fr_FR">
 			<Text>Aménagement exclusif à l'Inde, débloqué à l'[COLOR_FLOAT_SCIENCE]Irrigation[ENDCOLOR].[NEWLINE][NEWLINE][ICON_FOOD] Nourriture +1, [ICON_FAITH] Foi +1 et [ICON_HOUSING] Habitations +1.[NEWLINE][ICON_FOOD] Nourriture +1 pour chaque case de ferme adjacente.[NEWLINE][ICON_FAITH] Foi +1 si adjacent à un Lieu saint.[NEWLINE][ICON_FOOD] Nourriture +1 et [ICON_FAITH] Foi +1 à la [COLOR:212,115,212,255]Féodalité[ENDCOLOR].[NEWLINE][ICON_HOUSING] Habitations +1 à l'[COLOR_FLOAT_SCIENCE]Assainissement[ENDCOLOR].[NEWLINE][NEWLINE]Ne peut pas être construit sur une case de collines ou adjacent à un autre puits à degrés.</Text>
@@ -911,6 +981,9 @@
 		<Replace Tag="LOC_UNIT_INDONESIAN_JONG_DESCRIPTION" Language="fr_FR">
 			<Text>Unité navale de combat à distance de l'ère de la Renaissance exclusive à l'Indonésie, remplaçant la Frégate.[NEWLINE][NEWLINE][ICON_MOVEMENT] PM +1.[NEWLINE][ICON_STRENGTH] Puissance de combat +5 si elle est en formation avec une autre unité, qui profite de la vitesse de [ICON_MOVEMENT] déplacement de la Jonque.</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_JONG_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +5 en formation. Fait profiter de sa vitesse de déplacement aux unités escortées.</Text>
+		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_KAMPUNG_DESCRIPTION" Language="fr_FR">
 			<Text>Aménagement exclusif à l'Indonésie, débloqué à la [COLOR_FLOAT_SCIENCE]Construction Navale[ENDCOLOR].[NEWLINE][NEWLINE][ICON_PRODUCTION] Production +1 et [ICON_HOUSING] Habitations +1.[NEWLINE][ICON_FOOD] Nourriture +1 et [ICON_FAITH] Foi +1 pour chaque case de bateau de pêche adjacente.[NEWLINE][ICON_PRODUCTION] Production +1 au Génie Civil.[NEWLINE][NEWLINE]Génère du [ICON_TOURISM] Tourisme par le biais de la [ICON_FOOD] Nourriture à l'[COLOR_FLOAT_SCIENCE]Aviation[ENDCOLOR].[NEWLINE][NEWLINE]Doit être placé sur une case de côte ou de lac adjacente à une ressource maritime.</Text>
@@ -923,13 +996,13 @@
 		</Replace>
 		<!-- = Leader (Hojo Tokimune) - Dirigeant (Hojo Tokimune) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_DIVINE_WIND_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_PRODUCTION] Production +100% pour les Campements, les Places du théâtre et les Lieux saints.[NEWLINE]Les Plateformes commerciales et Ports bénéficient d'un bonus de proximité standard, plutôt que mineur, de la part des autres quartiers.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour les unités militaires terrestres adjacentes à une case de côte et pour les unités militaires navales sur une case de côte.[NEWLINE][NEWLINE]Les unités ne subissent pas de dégâts des tempêtes. Les civilisations en guerre avec le Japon subissent +100% de dégâts dûs aux tempêtes dans le territoire japonais.</Text>
+			<Text>[ICON_PRODUCTION] Production +100% pour les Campements, les Places du théâtre et les Lieux saints.[NEWLINE]Les Plateformes commerciales et Ports bénéficient d'un bonus de proximité standard, plutôt que mineur, de la part des autres quartiers.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour les unités militaires terrestres sur une case côtière et pour les unités militaires navales sur une case de côte.[NEWLINE][NEWLINE]Les unités ne subissent pas de dégâts des tempêtes. Les civilisations en guerre avec le Japon subissent +100% de dégâts dûs aux tempêtes dans le territoire japonais.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_COMBAT_SHALLOW_WATER_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +3 (Vent Divin)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 sur les cases de côte.</Text>
 		</Replace>
 		<Replace Tag="LOC_PROMOTION_COMBAT_LAND_ON_COAST_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +3 (Vent Divin)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 sur les cases côtières.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_HOJO_TOKIMUNE_SHALLOW_WATER_COMBAT_BONUS_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +3 (Vent Divin)</Text>
@@ -999,6 +1072,9 @@
 		</Replace>
 		<Replace Tag="LOC_ABILITY_NAGAO_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat en défense +10 contre les attaques à distance.[NEWLINE][ICON_BULLET] Peut voir à travers les bois et les forêts tropicales.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_NAGAO_RANGED_DEFENSE_MODIFIER_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance +{1_Amount} (Ngao Mbeba)</Text>
 		</Replace>
 		<!-- = Unique district - Quartier unique = -->
 		<Replace Tag="LOC_DISTRICT_MBANZA_DESCRIPTION" Language="fr_FR">
@@ -1075,11 +1151,14 @@
 			<Text>[ICON_STRENGTH] Puissance de combat +10 contre les quartiers défendables.[NEWLINE][ICON_BULLET] Bonus de soutien +50%.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_HYPASPIST_SIEGE_BONUS_DESCRIPTION" Language="fr_FR">
-			<Text>+10 en cas de siège d'un quartier.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +10 (Hypaspiste)</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_MACEDONIAN_HETAIROI_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de cavalerie lourde de l'ère classique exclusive à Alexandre.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +5 si adjacente à un [ICON_GREATGENERAL] Général illustre.[NEWLINE]Commence avec une promotion gratuite.[NEWLINE]Tuer une unité octroie 5 points de [ICON_GREATGENERAL] Général illustre.</Text>
+		</Replace>
+		<Replace Tag="LOC_HETAIROI_GREAT_GENERAL_COMBAT_BONUS_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +5 (Hétairos)</Text>
 		</Replace>
 		<!-- = Unique building - Bâtiment unique = -->
 		<Replace Tag="LOC_BUILDING_BASILIKOI_PAIDES_EXPANSION2_DESCRIPTION" Language="fr_FR">
@@ -1142,6 +1221,9 @@
 		<Replace Tag="LOC_UNIT_MAORI_TOA_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de combat rapproché de l'ère classique exclusive au Maori, remplaçant le Spadassin.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +2.[NEWLINE][ICON_STRENGTH] Puissance de combat -3 pour les unités militaires ennemies adjacentes.[NEWLINE][NEWLINE]Peut construire un Pā (1 [ICON_CHARGES] charge).[NEWLINE][NEWLINE]Ne nécessite pas de [ICON_RESOURCE_IRON] Fer.</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_TOA_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat -3 pour les unités ennemies adjacentes. [NEWLINE][ICON_Bullet]Peut construire le Pā, un aménagement exclusif.</Text>
+		</Replace>
 		<Replace Tag="LOC_ABILITY_TOA_NEGATIVE_COMBAT_MODIFIER_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat -3 (Toa)</Text>
 		</Replace>
@@ -1190,6 +1272,9 @@
 		<Replace Tag="LOC_TRAIT_LEADER_MUTAL_DESCRIPTION" Language="fr_FR">
 			<Text>Tous les rendements sont augmentés de 5% dans les villes situées dans un rayon de 6 cases autour de votre [ICON_CAPITAL] Capitale. Les autres villes (sauf votre [ICON_CAPITAL] Capitale) voient tous leurs rendements diminués de 10%.[NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour les unités militaires situées dans un rayon de 6 cases autour de votre [ICON_CAPITAL] Capitale.</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_MUTAL_NEAR_CAPITAL_COMBAT_DESCRIPTION" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Ix Mutal Ahaw)</Text>
+		</Replace>
 		<!-- = Leader (Te' K'inich II) - Dirigeant (Te' K'inich II) = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_TRAIT_LEADER_LL_TEKINICH_II_WRATH_OF_VENUS_NAME" Language="fr_FR">
 			<Text>Colère de Vénus</Text>
@@ -1198,13 +1283,13 @@
 			<Text>À partir de l'ère classique, [ICON_STRENGTH] Puissance de combat -2 pour les unités dans un rayon de 6 cases autour de la [ICON_CAPITAL] Capitale.[NEWLINE][ICON_STRENGTH] Puissance de combat +4 pour les unités à 7 cases ou plus de la [ICON_CAPITAL] Capitale.[NEWLINE][NEWLINE]Les unités se soignent de 5 PV et gagnent 2 XP quand vous recevez un [ICON_TECHBOOSTED] Eurêka.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_TE_KINICH_GRANT_ABILITY_NEAR_CITIES_NAME" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat -2 (Colère de Vénus)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat -2 dans un rayon de 6 cases autour de la [ICON_CAPITAL] Capitale.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_TE_KINICH_GRANT_ABILITY_NEAR_CITIES_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat -2 (Colère de Vénus)</Text>
+			<Text>SI TU VOIS CE TEXTE, MERCI DE MP YBANCA NUMERO 270920262</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_TE_KINICH_GRANT_ABILITY_FAR_FROM_CITIES_NAME" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +4 (Colère de Vénus)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat à 7 cases ou plus de la [ICON_CAPITAL] Capitale.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_TE_KINICH_GRANT_ABILITY_FAR_FROM_CITIES_DESC" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +4 (Colère de Vénus)</Text>
@@ -1233,9 +1318,12 @@
 		<Replace Tag="LOC_TRAIT_LEADER_GENGHIS_KHAN_ABILITY_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +1 pour les unités de cavalerie (sauf lourde), +2 à partir de l'ère médiévale et +3 à partir de l'ère industrielle.[NEWLINE]Tuer une unité de cavalerie offre une chance de la capturer.</Text>
 		</Replace>
+		<Replace Tag="LOC_LEADER_CAVALRY_COMBAT_BONUS_PREVIEW_TEXT" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} (Horde mongole)</Text>
+		</Replace>
 		<!-- = Unique unit - Unité unique = -->
 		<Replace Tag="LOC_UNIT_MONGOLIAN_KESHIG_DESCRIPTION" Language="fr_FR">
-			<Text>Unité montée de combat à distance exclusive à la Mongolie.[NEWLINE][NEWLINE]Fait profiter de sa vitesse de déplacement aux unités civiles et de soutien escortées.</Text>
+			<Text>Unité montée de combat à distance exclusive à la Mongolie.[NEWLINE][NEWLINE]Fait profiter de sa vitesse de déplacement aux unités escortées.</Text>
 		</Replace>
 		<!-- = Unique building - Bâtiment unique = -->
 		<Replace Tag="LOC_BUILDING_ORDU_EXPANSION2_DESCRIPTION" Language="fr_FR">
@@ -1258,7 +1346,7 @@
 		</Replace>
 		<!-- = Leader (Konge) - Dirigeant (Konge) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_THUNDERBOLT_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_PRODUCTION] Production +25% pour la formation d'unités navales de combat rapproché, qui peuvent attaquer les côtes.[NEWLINE]Le pillage et l'assaut côtier des cases de mine octroient de la [ICON_SCIENCE] Science, en plus de [ICON_GOLD] l'Or. Le pillage et l'assaut côtier des cases carrière, pâturage, plantation et camp octroient de la [ICON_CULTURE] Culture, en plus de la [ICON_FAITH] Foi.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour les unités navales de combat rapproché.[NEWLINE]Les unités hors quadrirèmes peuvent traverser les cases d'océan à la [COLOR_FLOAT_SCIENCE]Construction Navale[ENDCOLOR].[NEWLINE]Les Berserkers et les Langskip consomment toujours 1 point de [ICON_MOVEMENT] PM pour naviguer sur les cases d'océan.</Text>
+			<Text>[ICON_PRODUCTION] Production +25% pour la formation d'unités navales de combat rapproché, qui peuvent assaillir les côtes.[NEWLINE]Le pillage et l'assaut côtier des cases de mine octroient de la [ICON_SCIENCE] Science, en plus de [ICON_GOLD] l'Or. Le pillage et l'assaut côtier des cases carrière, pâturage, plantation et camp octroient de la [ICON_CULTURE] Culture, en plus de la [ICON_FAITH] Foi.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 pour les unités navales de combat rapproché.[NEWLINE]Les unités (excepté les quadrirèmes) peuvent traverser les cases d'océan à la [COLOR_FLOAT_SCIENCE]Construction Navale[ENDCOLOR].[NEWLINE]Pas de pénalité de [ICON_MOVEMENT] PM dans sur les cases d'océan pour les Langskips et les Berserkers.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_NORWAY_MELEE_BOAT_COMBAT_ABILITY_NAME" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +3 (Konge)</Text>
@@ -1342,10 +1430,10 @@
 			<Text>[ICON_STRENGTH] Puissance de combat +2 (Muhteşem)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_SULEIMAN_ALT_COMBAT_NAME" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +2 (Muhteşem)</Text>
+			<Text>SI TU VOIS CE TEXTE, MP YBANCA NUMERO 270920263</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_SULEIMAN_ALT_COMBAT_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +2 (Muhteşem)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +2 en âge [ICON_GLORY_DARK_AGE] sombre ou [ICON_GLORY_NORMAL_AGE] normal.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_SULEIMAN_COMBAT_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +4 (Muhteşem)</Text>
@@ -1373,7 +1461,7 @@
 		</Replace>
 		<!-- = Leader (Cyrus - Dirigeant (Cyrus) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_FALL_BABYLON_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_CULTURE] Culture +1 pour vos [ICON_TRADEROUTE] routes commerciales intérieures (passe à +3 aux [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR] et à +5 à l'[COLOR:212,115,212,255]Urbanisation[ENDCOLOR]).[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 en attaque pour toutes les unités militaires perses.[NEWLINE][NEWLINE]Loyauté +5 par tour dans les villes occupées possédant une unité en garnison.[NEWLINE]Déclarer une guerre surprise compte comme pour une guerre formelle dans le calcul des [ICON_STAT_GRIEVANCE] griefs et du bellicisme.</Text>
+			<Text>[ICON_CULTURE] Culture +1 pour vos [ICON_TRADEROUTE] routes commerciales intérieures (passe à +3 aux [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR] et à +5 à l'[COLOR:212,115,212,255]Urbanisation[ENDCOLOR]).[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +3 en attaque pour toutes les unités militaires.[NEWLINE][NEWLINE]Loyauté +5 par tour dans les villes occupées possédant une unité en garnison.[NEWLINE]Déclarer une guerre surprise compte comme pour une guerre formelle dans le calcul des [ICON_STAT_GRIEVANCE] griefs et du bellicisme.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_FALLBABYLON_COMBAT_BONUS_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat +{1_Value} (Cyrus)</Text>
@@ -1390,10 +1478,10 @@
 			<Text>Unité de combat rapproché de l'ère classique exclusive à la Perse, remplaçant le Spadassin.[NEWLINE][NEWLINE]Possède une attaque à distance (1 de [ICON_RANGE] Portée).</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_IMMORTAL_ATTACK_BONUS_NAME" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +3 (Immortel).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 (Immortel)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_IMMORTAL_ATTACK_BONUS_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +3 (Immortel).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +3 (Immortel)</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="fr_FR">
@@ -1446,7 +1534,7 @@
 			<Text>Commission de l'Éducation nationale</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_JFD_NATIONAL_EDUCATION_DESCRIPTION" Language="fr_FR">
-			<Text>Les cases de ressources stratégiques et/ou aménagées reçoivent des rendements supplémentaires si elles sont adjacentes à un Campement et ses bâtiments :[NEWLINE] • Campement : [ICON_FOOD] Nourriture +1.[NEWLINE] • Caserne/Écurie : [ICON_CULTURE] Culture +1.[NEWLINE] • Armurerie : [ICON_SCIENCE] Science +1.[NEWLINE] • École militaire : [ICON_PRODUCTION] Production +1.</Text>
+			<Text>Les cases aménagées et/ou de ressources stratégiques reçoivent des rendements supplémentaires si elles sont adjacentes à un Campement et ses bâtiments :[NEWLINE] • Campement : [ICON_FOOD] Nourriture +1.[NEWLINE] • Caserne/Écurie : [ICON_CULTURE] Culture +1.[NEWLINE] • Armurerie : [ICON_SCIENCE] Science +1.[NEWLINE] • École militaire : [ICON_PRODUCTION] Production +1.</Text>
 		</Replace>
 		<!-- = Unique unit (Winged hussar) - Unité unique (Hussard ailé) = -->
 		<Replace Tag="LOC_UNIT_POLISH_HUSSAR_EXPANSION2_DESCRIPTION" Language="fr_FR">
@@ -1503,20 +1591,20 @@
 			<Text>Pour les unités militaires de combat rapproché, de combat à distance, de siège et de cavalerie lourde :[NEWLINE] • Expérience +50% (passe à +100% à l'ère médiévale).[NEWLINE] • [ICON_STRENGTH] Puissance de combat +1 pour chaque [ICON_PROMOTION] niveau.[NEWLINE][NEWLINE]Fonder une ville octroie l'unité de combat rapproché la plus puissante que vous pouvez former. Vous recevez un Guerrier sur votre [ICON_CAPITAL] Capitale au [COLOR:212,115,212,255]Code Juridique[ENDCOLOR].[NEWLINE][NEWLINE]Si vous parvenez à conquérir une ville fondée par un autre joueur, et tant que vous en contrôlez au moins une, vous obtenez un emplacement de doctrine [COLOR:149,0,232,255]Joker[ENDCOLOR] supplémentaire.[NEWLINE][ICON_STRENGTH] Puissance de combat +5 et Expérience reçue complète contre les [ICON_BARBARIAN] barbares.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CAESAR_XP_BONUS_BASE_MODIFIER_NAME" Language="fr_FR">
-			<Text>Expérience de combat +50% (Veni, Vidi, Vici)</Text>
+			<Text>Expérience de combat +50%.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CAESAR_XP_BONUS_BASE_MODIFIER_DESC" Language="fr_FR">
-			<Text>Expérience de combat +50% (Veni, Vidi, Vici)</Text>
+			<Text>Expérience de combat +50%.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CAESAR_XP_BONUS_MEDIEVAL_MODIFIER_NAME" Language="fr_FR">
-			<Text>Expérience de combat +100% (Veni, Vidi, Vici)</Text>
+			<Text>Expérience de combat +100%.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_CAESAR_XP_BONUS_MEDIEVAL_MODIFIER_DESC" Language="fr_FR">
-			<Text>Expérience de combat +100% (Veni, Vidi, Vici)</Text>
+			<Text>Expérience de combat +100%.</Text>
 		</Replace>
 		<!-- = Unique unit (Legion) - Unité unique (Légion) = -->
 		<Replace Tag="LOC_UNIT_ROMAN_LEGION_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de combat rapproché de l'ère classique exclusive à Rome, remplaçant le Spadassin.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +4.[NEWLINE][NEWLINE]Possède 1 [ICON_CHARGES] charge pour construire un fort.</Text>
+			<Text>Unité de combat rapproché de l'ère classique exclusive à Rome, remplaçant le Spadassin.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +2.[NEWLINE][NEWLINE]Possède 1 [ICON_CHARGES] charge pour construire un fort romain.</Text>
 		</Replace>
 		<!-- = Unique unit (Onager) - Unité unique (Onagre) = -->
 		<Replace Tag="LOC_UNIT_ROMAN_ONAGER_NAME" Language="fr_FR">
@@ -1719,7 +1807,7 @@
 		<!-- == SWEDEN - SUÈDE == -->
 		<!-- = Civilization - Civilisation = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_NOBEL_PRIZE_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_PRODUCTION] Production +50% pour la construction des des bâtiments de la Place de gouvernance, du Campus et de la Zone industrielle.[NEWLINE][NEWLINE]Les bâtiments de la Zone industrielle et du Campus génèrent respectivement 1 point [ICON_GREATENGINEER] d'Ingénieur illustre supplémentaire et 1 point de [ICON_GREATSCIENTIST] Savant illustre supplémentaire.[NEWLINE][ICON_FAVOR] Faveurs diplomatiques +10 pour chaque [ICON_GREATPERSON] Personnage illustre recruté (vitesse en ligne).[NEWLINE][NEWLINE]La présence de la Suède dans une partie ajoute trois compétitions exclusives au Congrès mondial à partir de la Renaissance.[NEWLINE][NEWLINE]Bias : Spécial : "King in the north".</Text>
+			<Text>[ICON_PRODUCTION] Production +50% pour la construction des bâtiments de la Zone industrielle, du Campus et de la Place de gouvernance.[NEWLINE][NEWLINE]Les bâtiments de la Zone industrielle et du Campus génèrent respectivement 1 point [ICON_GREATENGINEER] d'Ingénieur illustre supplémentaire et 1 point de [ICON_GREATSCIENTIST] Savant illustre supplémentaire.[NEWLINE][ICON_FAVOR] Faveurs diplomatiques +10 pour chaque [ICON_GREATPERSON] Personnage illustre recruté (vitesse en ligne).[NEWLINE][NEWLINE]La présence de la Suède dans une partie ajoute trois compétitions exclusives au Congrès mondial à partir de la Renaissance.[NEWLINE][NEWLINE]Bias : Spécial : "King in the north".</Text>
 		</Replace>
 		<!-- = Leader - Dirigeant = -->
 		<Replace Tag="LOC_TRAIT_LEADER_KRISTINA_AUTO_THEME_DESCRIPTION" Language="fr_FR">
@@ -1758,7 +1846,7 @@
 			<Text>Macana</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_CVS_TAINO_UU_DESCRIPTION" Language="fr_FR">
-			<Text>Unité unique de reconnaissance de l'ère antique exclusive aux Taïnos, remplaçant le Guerrier.[NEWLINE][NEWLINE][ICON_MOVEMENT] PM +1 et Vision +1.[NEWLINE][ICON_STRENGTH] Puissance de base -5. [ICON_STRENGTH] Puissance de combat +5 contre les unités militaires plus puissantes.[NEWLINE][NEWLINE]Garde ses [ICON_PROMOTION] promotions de reconnaissance à l'amélioration.[NEWLINE][NEWLINE]Tuer une unité rapporte 50% de sa [ICON_STRENGTH] Puissance de combat de base en [ICON_FAITH] Foi (vitesse en ligne).</Text>
+			<Text>Unité unique de reconnaissance de l'ère antique exclusive aux Taïnos, remplaçant le Guerrier.[NEWLINE][NEWLINE][ICON_MOVEMENT] PM +1.[NEWLINE][ICON_STRENGTH] Puissance de base -5. [ICON_STRENGTH] Puissance de combat +5 contre les unités militaires plus puissantes.[NEWLINE][NEWLINE]Garde ses [ICON_PROMOTION] promotions de reconnaissance à l'amélioration.[NEWLINE][NEWLINE]Tuer une unité rapporte 50% de sa [ICON_STRENGTH] Puissance de combat de base en [ICON_FAITH] Foi (vitesse en ligne).</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_TAINO_UU_DESCRIPTION" Language="fr_FR">
 			<Text>Tuer une unité rapporte 50% de sa [ICON_STRENGTH] Puissance de combat de base en [ICON_FAITH] Foi (vitesse en ligne).</Text>
@@ -1771,7 +1859,7 @@
 			<Text>Batey</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_CVS_TAINO_UI_DESCRIPTION" Language="fr_FR">
-			<Text>Quartier exclusif aux Taïnos, remplaçant le Complexe de loisirs.[NEWLINE][NEWLINE]En plus des bonus du Complexe de loisirs, [ICON_PRODUCTION] Production +2 et [ICON_GOLD] Or +3 pour chaque Plateforme commerciale adjacente, ainsi que [ICON_PRODUCTION] Production +4 et [ICON_GOLD] Or +6 pour chaque Port adjacent.[NEWLINE][NEWLINE]L'arena possède 2 emplacements de chefs-d'œuvre littéraires.[NEWLINE][NEWLINE]Permet de lancer un projet unique, qui fournit 30% de la Production en [ICON_FAITH] Foi chaque tour, et octroie des points [ICON_GREATWRITER] d'Écrivain illustre, [ICON_GREATARTIST] d'Artiste illustre et de [ICON_GREATMUSICIAN] Musicien illustre à sa complétion. Génère 20% de points [ICON_GreatWriter] d'Écrivain illustre supplémentaires qu'un projet à la Place de théâtre.</Text>
+			<Text>Quartier exclusif aux Taïnos, remplaçant le Complexe de loisirs.[NEWLINE][NEWLINE]En plus des bonus du Complexe de loisirs, [ICON_PRODUCTION] Production +2 et [ICON_GOLD] Or +3 pour chaque Plateforme commerciale et Port adjacent.[NEWLINE][NEWLINE]L'arena possède 2 emplacements de chefs-d'œuvre littéraires.[NEWLINE][NEWLINE]Permet de lancer un projet unique, qui fournit 30% de la Production en [ICON_FAITH] Foi chaque tour, et octroie des points [ICON_GREATWRITER] d'Écrivain illustre, [ICON_GREATARTIST] d'Artiste illustre et de [ICON_GREATMUSICIAN] Musicien illustre à sa complétion. Génère 20% de points [ICON_GREATWRITER] d'Écrivain illustre supplémentaires qu'un projet à la Place de théâtre.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_PRODUCTION_TAINO_COMMERCIAL_HUB" Language="fr_FR">
 			<Text>Plateformes commerciales adjacentes : [ICON_PRODUCTION] Production +{1_num}.</Text>
@@ -1798,11 +1886,11 @@
 			<Text>Areyto</Text>
 		</Replace>
 		<Replace Tag="LOC_PROJECT_CVS_TAINO_UP_DESCRIPTION" Language="fr_FR">
-			<Text>Projet unique aux Taïnos, disponible dans le Batey. Fournit 30% de la Production en [ICON_FAITH] Foi chaque tour, et octroie des points [ICON_GREATWRITER] d'Écrivain illustre, [ICON_GREATARTIST] d'Artiste illustre et de [ICON_GREATMUSICIAN] Musicien illustre à sa complétion. Génère 20% de points [ICON_GreatWriter] d'Écrivain illustre supplémentaires qu'un projet à la Place de théâtre.</Text>
+			<Text>Projet unique aux Taïnos, disponible dans le Batey. Fournit 30% de la Production en [ICON_FAITH] Foi chaque tour, et octroie des points [ICON_GREATWRITER] d'Écrivain illustre, [ICON_GREATARTIST] d'Artiste illustre et de [ICON_GREATMUSICIAN] Musicien illustre à sa complétion. Génère 20% de points [ICON_GREATWRITER] d'Écrivain illustre supplémentaires qu'un projet à la Place de théâtre.</Text>
 		</Replace>
 		<!-- = Unique improvement - Aménagement unique = -->
 		<Replace Tag="LOC_IMPROVEMENT_CVS_ANACAONA_UI_DESCRIPTION" Language="fr_FR">
-			<Text>Aménagement exclusif aux Taïnos.[NEWLINE][NEWLINE][ICON_CULTURE] Culture +1.[NEWLINE][ICON_CULTURE] Culture +1 aux [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR].[NEWLINE][ICON_CULTURE] Culture +1 à l'[COLOR:212,115,212,255]Histoire Naturelle[ENDCOLOR].[NEWLINE][ICON_GOLD] Or +2 pour chaque ressource bonus ou de luxe adjacente au [COLOR:212,115,212,255]Mercantilisme[ENDCOLOR].[NEWLINE][NEWLINE]Si adjacent à une case de ressource de luxe ou bonus :[NEWLINE] • Plaine : [ICON_FOOD] Nourriture +1 et [ICON_PRODUCTION] Production +1.[NEWLINE] • Pairie : [ICON_FOOD] Nourriture +2.[NEWLINE] • Toundra : [ICON_FOOD] Nourriture +1.[NEWLINE][NEWLINE]Doit être placé sur une case de plaine, de pairie ou de toundra, adjacente à une ressource bonus ou de luxe. Ne peut pas être aménagé adjacent à un autre Conuco.</Text>
+			<Text>Aménagement exclusif aux Taïnos.[NEWLINE][NEWLINE][ICON_CULTURE] Culture +1.[NEWLINE][ICON_CULTURE] Culture +1 aux [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR].[NEWLINE][ICON_CULTURE] Culture +1 à l'[COLOR:212,115,212,255]Histoire Naturelle[ENDCOLOR].[NEWLINE][NEWLINE]Si adjacent à une case de ressource de luxe ou bonus :[NEWLINE] • Plaine : [ICON_FOOD] Nourriture +1 et [ICON_PRODUCTION] Production +1.[NEWLINE] • Pairie : [ICON_FOOD] Nourriture +2.[NEWLINE] • Toundra : [ICON_FOOD] Nourriture +1.[NEWLINE][NEWLINE]Doit être placé sur une case de plaine, de prairie ou de toundra, adjacente à une ressource bonus ou de luxe. Ne peut pas être aménagé adjacent à un autre Conuco.</Text>
 		</Replace>
 
 		<!-- = TEOTIHUACAN = --> <!-- BBG expanded -->
@@ -1818,7 +1906,7 @@
 			<Text>Seigneur de l'Ouest</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_LIME_TEO_OWL_FIRE_IS_BORN_DESC" Language="fr_FR">
-			<Text>Capacité de [ICON_TRADEROUTE] routes commerciales +1 pour l'Enclave De Pochtecatl et ses bâtiments.[NEWLINE][ICON_PRODUCTION] Production +100% pour les bâtiments de l'Enclave De Pochtecatl.[NEWLINE]Peut recruter Fire Is Born, un [ICON_GOVERNOR] Gouverneur unique.</Text>
+			<Text>Capacité de [ICON_TRADEROUTE] routes commerciales +1 pour l'Enclave de pochtecatl et ses bâtiments.[NEWLINE][ICON_PRODUCTION] Production +100% pour les bâtiments de l'Enclave De Pochtecatl.[NEWLINE]Peut recruter Fire Is Born, un [ICON_GOVERNOR] Gouverneur unique.</Text>
 		</Replace>
 		<!-- = Unique unit - Unité unique = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_UNIT_LIME_TEO_OWL_WARRIOR_NAME" Language="fr_FR">
@@ -1841,7 +1929,7 @@
 			<Text>Chasse à la baleine</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_LIME_THULE_HUNTING_BOWHEAD_DESCRIPTION" Language="fr_FR">
-			<Text>Les cases adjacentes à une case de cabane de chasse fournissent des rendements supplémentaires (à partir de la [COLOR_FLOAT_SCIENCE]Navigation à Voile[ENDCOLOR], sauf pour les Centres-villes) :[NEWLINE] • [ICON_FOOD] Nourriture +1 pour les cases de toundra.[NEWLINE] • [ICON_FOOD] Nourriture +2 pour les cases de neige.[NEWLINE] • [ICON_FOOD] Nourriture +1 et [ICON_PRODUCTION] Production +1 pour les cases de camps et de bateaux de pêche.[NEWLINE][NEWLINE]Les Bâtisseurs peuvent consommer une [ICON_CHARGES] Charge et un [ICON_CITIZEN] Citoyen pour créer une case de [ICON_RESOURCE_WHALES] Baleines.[NEWLINE][NEWLINE]Bias : T2 Côte / T1 Toundra.</Text>
+			<Text>À la [COLOR_FLOAT_SCIENCE]Navigation à Voile[ENDCOLOR] (sauf pour les Centres-villes), les cases adjacentes à une case de cabane de chasse fournissent des rendements supplémentaires  :[NEWLINE] • [ICON_FOOD] Nourriture +1 pour les cases de toundra.[NEWLINE] • [ICON_FOOD] Nourriture +2 pour les cases de neige.[NEWLINE] • [ICON_FOOD] Nourriture +1 et [ICON_PRODUCTION] Production +1 pour les cases de camps et de bateaux de pêche.[NEWLINE][NEWLINE]Les Bâtisseurs peuvent consommer une [ICON_CHARGES] Charge et un [ICON_CITIZEN] Citoyen pour créer une case de [ICON_RESOURCE_WHALES] Baleines.[NEWLINE][NEWLINE]Bias : T2 Côte / T1 Toundra.</Text>
 		</Replace>
 		<!-- = Leader - Dirigeant = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_TRAIT_LEADER_LIME_THULE_DAVE_HEART_NOT_STONE_NAME" Language="fr_FR">
@@ -2199,10 +2287,10 @@
 
 		<!-- == SUPPORT UNITS - UNITÉS DE SOUTIEN == -->
 		<Replace Tag="LOC_UNIT_BATTERING_RAM_EXPANSION2_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de soutien de l'ère antique. Si adjacente à une ville, les unités de combat rapproché et anti-cavalerie peuvent endommager ses remparts. N'affecte pas les villes dotées de remparts médiévaux ou de la Renaissance. Inefficace contre les défenses urbaines.</Text>
+			<Text>Unité de soutien de l'ère antique.[NEWLINE][NEWLINE][ICON_MOVEMENT] PM +1 pour les unités de combat rapproché, d'anti-cavalerie et de combat à distance des ères antique et classique qui commencent leur tour dans un rayon d'une case.[NEWLINE][NEWLINE]Si adjacente à une ville, les unités de combat rapproché et anti-cavalerie peuvent endommager ses remparts. N'affecte pas les villes dotées de remparts médiévaux ou de la Renaissance. Inefficace contre les défenses urbaines.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_RAM_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="fr_FR">
-			<Text>[ICON_MOVEMENT] PM +1 pour les unités des ère antique et classique de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
+			<Text>[ICON_MOVEMENT] PM +1 pour les unités de combat rapproché, d'anti-cavalerie et de combat à distance des ères antique et classique qui commencent leur tour dans un rayon d'une case.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_SIEGE_TOWER_EXPANSION2_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de soutien de l'ère médiévale. Adjacente à une ville, les unités de combat rapproché et anti-cavalerie qui attaquent infligent l'intégralité de leurs dégâts aux remparts de la ville. Sans effet contre les remparts de la Renaissance et les défenses urbaines. [ICON_MOVEMENT] PM +1 pour les unités des ères de la Renaissance ou antérieures de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
@@ -2211,19 +2299,19 @@
 			<Text>[ICON_MOVEMENT] PM +1 pour les unités des ères de la Renaissance ou antérieures de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_MEDIC_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de soutien de l'ère industrielle. Augmente le soin des unités adjacentes par 20. [ICON_MOVEMENT] PM +1 pour les unités de combat rapproché, anti-cavalerie et combat à distance qui commencent leur tour adjacentes au médecin.</Text>
+			<Text>Unité de soutien de l'ère industrielle.[NEWLINE][NEWLINE][ICON_MOVEMENT] PM +1 pour les unités de combat rapproché, anti-cavalerie et combat à distance qui commencent leur tour dans un rayon d'une case.[NEWLINE][NEWLINE]Augmente le soin des unités adjacentes par 20.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_MEDIC_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_DESC" Language="fr_FR">
-			<Text>[ICON_MOVEMENT] PM +1 pour les unités de combat rapproché, anti-cavalerie et combat à distance du joueur qui commencent leur tour dans un rayon d'une case.</Text>
+			<Text>[ICON_MOVEMENT] PM +1 pour les unités de combat rapproché, d'anti-cavalerie et de combat à distance qui commencent leur tour dans un rayon d'une case.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_SUPPLY_CONVOY_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de soutien de l'ère moderne. Augmente le soin des unités adjacentes par 20. [ICON_MOVEMENT] PM +1 pour les unités qui commencent leur tour adjacentes au convoi de ravitaillement.</Text>
+			<Text>Unité de soutien de l'ère moderne.[NEWLINE][NEWLINE][ICON_MOVEMENT] PM +1 pour les unités qui commencent leur tour dans un rayon d'une case.[NEWLINE][NEWLINE]Augmente le soin des unités adjacentes par 20. </Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_ANTIAIR_GUN_DESCRIPTION" Language="fr_FR">
-			<Text>Unité antiaérienne de l'ère moderne couvre des attaques aériennes dans un rayon de 1 case.</Text>
+			<Text>Unité antiaérienne de l'ère moderne qui couvre des attaques aériennes dans un rayon de 1 case.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_MOBILE_SAM_DESCRIPTION" Language="fr_FR">
-			<Text>Unité antiaérienne de l'ère de l'information couvre des attaques aériennes et nucléaires dans un rayon de 1 case.</Text>
+			<Text>Unité antiaérienne de l'ère de l'information qui couvre des attaques aériennes et nucléaires dans un rayon de 1 case.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_MILITARY_ENGINEER_ALT_DESCRIPTION" Language="fr_FR">
 			<Text>Unité de soutien de l'ère classique. Peut, une fois les prérequis technologiques et dogmatiques atteints, construire des routes, des chemins de fer, des forts, des pistes d'atterrissage, des silos à missiles et des tunnels de montagne. Peut utiliser une [ICON_CHARGES] pour construire 20% d'un Canal, d'un Barrage ou d'un Aqueduc, et 50% d'une barrière anti-inondations. La formation nécessite une caserne ou une écurie.</Text>
@@ -2705,7 +2793,7 @@
 
 		<!-- == don't know what it is == -->
 		<Replace Tag="LOC_ABILITY_ANTI_SPEAR_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +10 contre les unités de classe anti-cavalerie.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +10 contre les unités d'anti-cavalerie.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_ANIT_SPEAR_MODIFIER_DESCRIPTION" Language="fr_FR">
 			<Text>Face à anti-cavalerie : +10.</Text>
@@ -2732,6 +2820,12 @@
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_UNITS_MALUS_AGAINST_CITY_BEFORE_CLASSICAL_DESC" Language="fr_FR">
 			<Text>[ICON_STRENGTH] Puissance de combat -5 contre les quartiers défendables.</Text>
+		</Replace>
+		<Replace Tag="LOC_COMBAT_PREVIEW_CAPTURE_CHANCE" Language="fr_FR">
+			<Text>Chances de capturer l'ennemi : {1_Amount}%</Text>
+		</Replace>
+		<Replace Tag="LOC_COMBAT_PREVIEW_ESPIONAGE_BONUS" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Value} (Renseignement)</Text>
 		</Replace>
 		<!-- -->
 		<Replace Tag="LOC_BBG_OLIGARCHY_UNIT_BASE_STRENGTH_REDUCER_ABILITY_DESC" Language="fr_FR">
@@ -3812,22 +3906,25 @@
 		<!-- TIP: XP2 tag used for Natural Wonders picker (in game lobby) for specified Natural Wonders -->
 
 		<Replace Tag="LOC_FEATURE_BERMUDA_TRIANGLE_DESCRIPTION" Language="fr_FR">
-			<Text>Merveille naturelle de 3 cases. Les unités qui y pénètrent sont téléportées dans un océan lointain, mais les unités navales y gagnent la capacité "Courants mystérieux" ([ICON_MOVEMENT] PM +1).</Text>
+			<Text>Merveille naturelle de 3 cases. Les unités militaires navales qui pénètrent sur une case reçoivent la compétence "Courants mystérieux" : [ICON_MOVEMENT] PM +2.</Text>
 		</Replace>
+		<Replace Tag="LOC_ABILITY_MYSTERIOUS_CURRENTS_DESCRIPTION" Language="fr_FR">
+			<Text>Courants mystérieux : [ICON_MOVEMENT] PM +2.</Text>
+		</Replace>		
 		<Replace Tag="LOC_FEATURE_PAITITI_DESCRIPTION" Language="fr_FR">
 			<Text>Merveille naturelle infranchissable de 3 cases. [ICON_GOLD] Or +1 et [ICON_CULTURE] Culture +1 sur les cases adjacentes. [ICON_GOLD] Or +4 pour les [ICON_TRADEROUTE] routes commerciales internationales si la ville d'origine possède au moins une case.</Text>
 		</Replace>
 		<Replace Tag="LOC_FEATURE_GIANTS_CAUSEWAY_DESCRIPTION" Language="fr_FR">
-      		<Text>Les unités militaires terrestres qui pénètrent sur une case adjacente reçoivent la compétence "Lance de Fionn" ([ICON_STRENGTH] Puissance de combat en attaque +3). [ICON_CULTURE] Culture +1 pour les cases adjacentes.</Text>
+      		<Text>[ICON_CULTURE] Culture +1 pour les cases adjacentes. Les unités militaires terrestres qui pénètrent sur une case adjacente reçoivent la compétence "Lance de Fionn" : [ICON_STRENGTH] Puissance de combat en attaque +3.</Text>
     	</Replace>
 		<Replace Tag="LOC_ABILITY_SPEAR_OF_FIONN_DESCRIPTION" Language="fr_FR">
       		<Text>Lance de Fionn : [ICON_STRENGTH] Puissance de combat en attaque +3.</Text>
     	</Replace>
 		<Replace Tag="LOC_FEATURE_MATTERHORN_DESCRIPTION" Language="fr_FR">
-      		<Text>Merveille infranchissable d'une case. [ICON_CULTURE] Culture +1 pour les cases adjacentes. Les unités militaires terrestres qui se rendent au pied du Cervin ne subissent plus de malus de déplacement dans les collines.</Text>
+      		<Text>Merveille infranchissable d'une case. [ICON_CULTURE] Culture +1 pour les cases adjacentes. es unités militaires terrestres qui pénètrent sur une case adjacente reçoivent la compétence "Entraînement alpin" : Expérience de combat +25% pour les unités militaires terrestres.</Text>
     	</Replace>
 		<Replace Tag="LOC_ABILITY_ALPINE_TRAINING__DESCRIPTION" Language="fr_FR">
-      		<Text>Entraînement alpin : Pas de pénalité de PM dans les collines.</Text>
+      		<Text>Entraînement alpin : Expérience de combat +25%.</Text>
     	</Replace>
 		<Replace Tag="LOC_ABILITY_ALPINE_TRAINING_COMBAT_HILLS_MODIFIER_DESCRIPTION" Language="fr_FR">
       		<Text>[ICON_STRENGTH] Puissance de combat +0 dans les collines.</Text>
@@ -4118,7 +4215,7 @@
 			<Text>Désert de Namib</Text>
 		</Replace>
 		<Replace Tag="LOC_FEATURE_NAMIB_DESCRIPTION" Language="fr_FR">
-			<Text>Merveille naturelle de 3 cases. [ICON_PRODUCTION] Production +2, [ICON_GOLD] Or +2 et [ICON_CULTURE] Culture +2. Les unités de reconnaissance qui pénètrent le Désert de Namib gagnent +1 [ICON_MOVEMENT] PM pour le reste de la partie.</Text>
+			<Text>Merveille naturelle de 3 cases. [ICON_FOOD] Nourriture +2, [ICON_PRODUCTION] Production +2, [ICON_GOLD] Or +2 et [ICON_CULTURE] Culture +2.</Text>
 		</Replace>	
 		<Replace Tag="LOC_FEATURE_NAMIB_QUOTE" Language="fr_FR">
 			<Text>"J'aime entendre le son des dunes de sable, je fais partie de ceux qui perçoivent le rythme d'un paysage comme enregistré dans de nombreuses peintures, je fais partie des milliers qui savent que je suis enfin chez moi." [NEWLINE]- Mvula Ya Nangolo</Text>
@@ -4902,7 +4999,7 @@
 			<Text>Bonus d'engagement "Tambours de guerre" :[NEWLINE]Score d'ère +1 chaque fois que vous recrutez un [ICON_GREATPERSON] Personnage illustre.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DEDICATIONS_CHAPTER_CONTENT_PARA_4" Language="fr_FR">
-			<Text>"Tambours de guerre" : score d'ère +1 chaque fois que vous recrutez un [ICON_GREATPERSON] Personnage illustre. Choisi au début d'un âge d'or, [ICON_PRODUCTION] Production +15%  pour les unités militaires. [ICON_PRODUCTION] Production +1 pour les Campements et leurs bâtiments. Les victoires militaires octroient un bonus en [ICON_CULTURE] Culture équivalent à 40% de la [ICON_STRENGTH] Puissance de combat de l'unité vaincue (vitesse en ligne). [ICON_RESOURCE_HORSES][ICON_RESOURCE_IRON][ICON_RESOURCE_NITER] Chevaux, Fer et Salpêtre +2 par tour.</Text>
+			<Text>"Tambours de guerre" : score d'ère +1 chaque fois que vous recrutez un [ICON_GREATPERSON] Personnage illustre. Choisi au début d'un âge d'or, [ICON_PRODUCTION] Production +15% pour les unités militaires. [ICON_PRODUCTION] Production +1 pour les Campements et leurs bâtiments. Les victoires militaires octroient un bonus en [ICON_CULTURE] Culture équivalent à 40% de la [ICON_STRENGTH] Puissance de combat de l'unité vaincue (vitesse en ligne). [ICON_RESOURCE_HORSES][ICON_RESOURCE_IRON][ICON_RESOURCE_NITER] Chevaux, Fer et Salpêtre +2 par tour.</Text>
 		</Replace>
 		<!-- == MONUMENTALITY - MONUMENTALITÉ == -->
 		<Replace Tag="LOC_MOMENT_CATEGORY_INFRASTRUCTURE" Language="fr_FR">
@@ -5116,6 +5213,12 @@
 		</Replace>
 		<Replace Tag="LOC_TECH_SMART_MATERIALS_DESCRIPTION" Language="fr_FR">
 			<Text>Débloque la promotion de Robot Géant de la Mort, "Blindage renforcé" : [ICON_STRENGTH] Puissance de combat en défense +10 contre les unités terrestres et navales.[NEWLINE][ICON_PRODUCTION] Production +1 pour les mines.</Text>
+		</Replace>
+		<Replace Tag="LOC_TECH_CARTOGRAPHY_DESCRIPTION" Language="fr_FR">
+		  <Text>Traverser les cases d'océan coûte 1 [ICON_MOVEMENT] PM. [ICON_GOLD] Or +2 pour les bateaux de pêche.</Text>
+		</Replace>
+		<Replace Tag="BBG_LOC_TECH_BUTTRESS_DESCRIPTION" Language="fr_FR">
+		  <Text>Les unités navales et embarquées peuvent traverser les cases d'océan (coût en [ICON_MOVEMENT] PM : 2).</Text>
 		</Replace>
 
 		<!-- == EURÊKAS == -->
@@ -5537,12 +5640,6 @@
 
 
 
-		<Replace Tag="LOC_TECH_CARTOGRAPHY_DESCRIPTION" Language="fr_FR">
-		  <Text>Réduit le coût de [ICON_MOVEMENT] Mouvement dans l'océan à 1. [ICON_Gold] Or +2 pour les bateaux de pêche.</Text>
-		</Replace>
-		<Replace Tag="BBG_LOC_TECH_BUTTRESS_DESCRIPTION" Language="fr_FR">
-		  <Text>Toutes les unités  navales et embarquées peuvent naviguer sur l'océan.</Text>
-		</Replace>
 		<!-- === GOVERNEMENTS - GOUVERNEMENTS === -->
 
 		<Replace Tag="LOC_GOVERNMENT_INHERENT_BONUS" Language="fr_FR">
@@ -5920,7 +6017,7 @@
 			<Text>[ICON_RELIGION] Puissance religieuse +5 pour toutes les unités religieuses en combat théologique et propagation de la [ICON_RELIGION] religion 50% plus forte dans les villes des autres civilisations pour les unités religieuses.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_SIMULTANEUM_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_Faith] Foi bonus des bâtiments des Lieux saints : +100% si la ville compte au moins 13 [ICON_CITIZEN] Citoyens, +100% si le quartier a un bonus de proximité d'au moins +3.</Text>
+			<Text>[ICON_FAITH] Foi des bâtiments des Lieux saints : +100% si la ville compte au moins 13 [ICON_CITIZEN] Citoyens, +100% si le quartier a un bonus de proximité d'au moins +3.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_TRIANGULAR_TRADE_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_GOLD] Or +4 et [ICON_FAITH] Foi +1 pour les [ICON_TRADEROUTE] routes commerciales.[NEWLINE][ICON_PRODUCTION] Production +1 pour les [ICON_TRADEROUTE] routes commerciales internationales.</Text>
@@ -5956,7 +6053,7 @@
 			<Text>[ICON_CULTURE] Culture des bâtiments des Places du théâtre : +100% si la ville compte au moins 13 [ICON_CITIZEN] Citoyens, +100% si le quartier a un bonus de proximité d'au moins +3.</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_PUBLIC_TRANSPORT_DESCRIPTION_XP2" Language="fr_FR">
-      		<Text>[ICON_FOOD] Nourriture +3 et [ICON_PRODUCTION] Production +1 pour les Quartiers résidentiels d'un Attrait charmant (+4 et +2 si le quartier est époustouflant). [ICON_GOLD] Or +1 pour tous les Quartiers résidentiels.[NEWLINE][ICON_Gold] Or +100 par point d'attrait d'une case si vous remplacez une ferme par un quartier résidentiel.</Text>
+      		<Text>[ICON_FOOD] Nourriture +3 et [ICON_PRODUCTION] Production +1 pour les Quartiers résidentiels d'un Attrait charmant (+4 et +2 si le quartier est époustouflant). [ICON_GOLD] Or +1 pour tous les Quartiers résidentiels.[NEWLINE][ICON_GOLD] Or +50 par point d'attrait d'une case si vous remplacez une ferme par un quartier résidentiel.</Text>
     	</Replace>
 		<Replace Tag="LOC_POLICY_EXPROPRIATION_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_PRODUCTION] Production +50% pour les Colons. Coût d'achat de cases réduit de 20%.</Text>
@@ -5970,11 +6067,8 @@
 		<Replace Tag="LOC_POLICY_FIVE_YEAR_PLAN_DESCRIPTION" Language="fr_FR">
 			<Text>[ICON_DISTRICT_INDUSTRIAL_ZONE][ICON_DISTRICT_CAMPUS] Bonus de proximité +100% pour les Campus et les Zones industrielles.</Text>
 		</Replace>
-		<Replace Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION_XP2" Language="fr_FR">
-			<Text>Protectionnisme</Text>
-		</Replace>
 		<Replace Tag="LOC_POLICY_COLLECTIVIZATION_NAME" Language="fr_FR">
-			<Text>Collectivisation</Text>
+			<Text>Protectionnisme</Text>
 		</Replace>
 		<Replace Tag="LOC_POLICY_COLLECTIVIZATION_DESCRIPTION_XP2" Language="fr_FR">
 			<Text>[ICON_FOOD] Nourriture +4 et [ICON_PRODUCTION] Production +4 pour vos [ICON_TRADEROUTE] routes commerciales intérieures. [ICON_GOLD] Or +4 pour toutes les routes commerciales.</Text>
@@ -6242,10 +6336,6 @@
     	</Replace>
 
 		<!-- == GREAT SCIENTIST - SCIENTIFIQUE ILLUSTRE == -->
-		
-		<Replace Tag="LOC_GREATPERSON_EUCLID_ACTIVE" Language="fr_FR">
-			<Text>Déclenche un [ICON_TechBoosted] Eurêka ! pour les mathématiques et permet à cette ville de construire un quartier de plus que le maximum autorisé par sa [ICON_Citizen] population.</Text>
-		</Replace>
 		<Replace Tag="LOC_GREATPERSON_DMITRI_MENDELEEV_ACTIVE" Language="fr_FR">
       		<Text>Déclenche un [ICON_TECHBOOSTED] Eurêka pour la Chimie et une technologie aléatoire de l'ère industrielle. [ICON_PRODUCTION] Production +50% pour les laboratoires de recherche.</Text>
     	</Replace>
@@ -6258,6 +6348,9 @@
 		<Replace Tag="LOC_GREATPERSON_ALAN_TURING_ACTIVE" Language="fr_FR">
       		<Text>Déclenche un [ICON_TECHBOOSTED] Eurêka pour l'Informatique et une technologie aléatoire de l'ère moderne. Si vous avez déjà optimisé l'Informatique, vous finissez la technologie.</Text>
     	</Replace>
+		<Replace Tag="LOC_GREATPERSON_EUCLID_ACTIVE" Language="fr_FR">
+			<Text>Déclenche un [ICON_TechBoosted] Eurêka ! pour les Mathématiques et permet à la ville de ce campus de construire un quartier de plus que le maximum autorisé par sa [ICON_CITIZEN] population.</Text>
+		</Replace>
 
 
 
@@ -6530,6 +6623,9 @@
 		<Replace Tag="LOC_HAPPINESS_UNHAPPY_NAME" Language="ko_KR">
 			<Text>[COLOR_GREEN]Euphorique[ENDCOLOR]</Text>
         </Replace>
+		<Replace Tag="LOC_ABILITY_DESCRIPTOR_PREVIEW_TEXT" Language="fr_FR">
+			<Text></Text>
+		</Replace>
 
 
 
@@ -8825,6 +8921,9 @@
 		</Replace>
 
 		<!-- = Maria Theresa - Austria = -->
+		<Replace Tag="LOC_LEADER_MER_MARIA_THERESA_NAME" Language="fr_FR">
+			<Text>Marie-Thérèse d'Autriche</Text>
+		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_BUILDING_MER_COFFEE_HOUSE_NAME" Language="fr_FR">
 			<Text>Café</Text>
 		</Replace>
@@ -8835,7 +8934,7 @@
 			<Text>Bonus de thèmatique lorsqu'on expose y des objets de tout type provenant de différents Personnages illustres.</Text>
 		</Replace>
 		<Replace Tag="LOC_GREAT_PERSON_CLASS_AUSTRIAN_DIPLOMAT_NAME" Language="fr_FR">
-			<Text>Grand Diplomate</Text>
+			<Text>Diplomate Illustre</Text>
 		</Replace>
 		<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_AUSTRIA_1_NAME" Language="fr_FR">
 			<Text>Thomas Ebendorfer</Text>
@@ -9311,7 +9410,7 @@
 			<Text>Drauhtinon</Text>
 		</Replace>
 		<Replace Tag="LOC_MODIFIER_MER_GADRAUHT_CULTURE_VICTORY_DESC" Language="fr_FR">
-			<Text>Les victoires au combat octroient de la [ICON_Culture] Culture égale à 50 % de la puissance de combat de base de l'unité vaincue.</Text>
+			<Text>Les victoires au combat octroient de la [ICON_CULTURE] Culture égale à 50 % de la puissance de combat de base de l'unité vaincue.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_BUILDING_MER_HLAIW_NAME" Language="fr_FR">
 			<Text>Hlaiw</Text>
@@ -10350,7 +10449,7 @@
 			<Text>Polyvalente dans la victoire, la diplomatie avec les Cités-États est la clé du succès d'Anacaona.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_DETAILED_BODY" Language="fr_FR">
-			<Text>La poussée initiale des Taïnos consiste à profiter de leurs rapides guerriers Macana pour rencontrer le plus de cités-États possible. L'utilisation du Batey et de son projet unique Cérémonie Areyto leur permettra de produire des [ICON_Envoy] Émissaires pour devenir Suzerain d'autant de Cités-États que possible afin de récolter les bonus de type doublés. Avec Anacaona à leur tête, les Taïnos ont une occasion unique de doubler les ressources du terrain avec leur aménagement unique Conuco, lui permettant de faire croître ses villes plus vite. Avec la capacité d'acheter des [ICON_GreatPerson] Grands Personnages avec 25 % de [ICON_Faith] Foi en moins, Anacaona trouvera une telle polyvalence adaptée à toutes les conditions de victoire.</Text>
+			<Text>La poussée initiale des Taïnos consiste à profiter de leurs rapides guerriers Macana pour rencontrer le plus de cités-États possible. L'utilisation du Batey et de son projet unique Cérémonie Areyto leur permettra de produire des [ICON_ENVOY] Émissaires pour devenir Suzerain d'autant de Cités-États que possible afin de récolter les bonus de type doublés. Avec Anacaona à leur tête, les Taïnos ont une occasion unique de doubler les ressources du terrain avec leur aménagement unique Conuco, lui permettant de faire croître ses villes plus vite. Avec la capacité d'acheter des [ICON_GreatPerson] Grands Personnages avec 25 % de [ICON_FAITH] Foi en moins, Anacaona trouvera une telle polyvalence adaptée à toutes les conditions de victoire.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_ANACAONA_CHAPTER_HISTORY_PARA_1" Language="fr_FR">
 			<Text>Anacaona était une cacica (cheffe) taïno née dans une famille de chefs, et sœur de Bohechio, chef du Jaragua. Son mari était Caonabo, chef du territoire voisin de Maguana. Son frère et son mari étaient deux des cinq plus hauts caciques qui régnaient sur l'île de Kiskeya (aujourd'hui appelée Haïti et République dominicaine) lorsque les Espagnols s'y installèrent en 1492. Elle était célébrée comme compositrice de ballades et de poèmes narratifs, appelés areytos. Elle est immortalisée dans les histoires entrelacées d'Haïti et de la République dominicaine, où beaucoup en Haïti la considèrent comme une icône majeure du début de l'histoire haïtienne et une fondatrice primordiale de leur pays.</Text>
