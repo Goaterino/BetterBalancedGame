@@ -156,7 +156,7 @@
         <!-- == AUSTRALIA - Австралия == -->
         <!-- = civilization ability = -->
         <Replace Tag="LOC_TRAIT_CIVILIZATION_LAND_DOWN_UNDER_DESCRIPTION" Language="ru_RU">
-            <Text>+3 [ICON_Housing] жилья в прибрежных городах. Пастбища вызывают культурный захват, а также получают +1 [ICON_PRODUCTION] производства после открытия [COLOR:212,115,212,255]Политической Философии[ENDCOLOR].[NEWLINE][NEWLINE]Города получают +1 [ICON_Amenities] довольства после открытия [COLOR:212,115,212,255]Ранней Империи[ENDCOLOR], если их [ICON_DISTRICT_CITYCENTER] центр находится на клетке с престижем притягивающий, бонус удваивается, если престиж потрясающий.[NEWLINE][ICON_DISTRICT_CAMPUS] Кампусы, [ICON_DISTRICT_COMMERCIAL_HUB] Центры Коммерции, [ICON_DISTRICT_HOLYSITE] Священные Места и [ICON_DISTRICT_THEATER] Театральные площади получают +1 бонус соседства, если престиж клетки притягивающий, +3 если потрясающий.[NEWLINE][ICON_BULLET]Привязка: T1 — побережье; T4 — лошади, коровы, овцы; -T2 — поймы; -T4 — тропические леса. Особенность «Любитель моря»: может появиться на побережье без пресной воды.</Text>
+            <Text>+3 [ICON_Housing] жилья в прибрежных городах. Пастбища вызывают культурный захват, а также получают +1 [ICON_PRODUCTION] производства после открытия [COLOR:212,115,212,255]Политической Философии[ENDCOLOR].[NEWLINE][NEWLINE]Города получают +1 [ICON_Amenities] довольства после открытия [COLOR:212,115,212,255]Ранней Империи[ENDCOLOR], если их  центр находится на клетке с престижем притягивающий, бонус удваивается, если престиж потрясающий.[NEWLINE][ICON_DISTRICT_CAMPUS] Кампусы, [ICON_DISTRICT_COMMERCIAL_HUB] Центры Коммерции, [ICON_DISTRICT_HOLYSITE] Священные Места и [ICON_DISTRICT_THEATER] Театральные площади получают +1 бонус соседства, если престиж клетки притягивающий, +3 если потрясающий.[NEWLINE][ICON_BULLET]Привязка: T1 — побережье; T4 — лошади, коровы, овцы; -T2 — поймы; -T4 — тропические леса. Особенность «Любитель моря»: может появиться на побережье без пресной воды.</Text>
         </Replace>
         <!-- = leader ability - Джон Кэртин = -->
         <Replace Tag="LOC_TRAIT_LEADER_CITADEL_CIVILIZATION_EXPANSION2_DESCRIPTION" Language="ru_RU">
@@ -294,10 +294,10 @@
         </Replace>
         <!-- = unique building - Тлачтли = -->
         <Replace Tag="LOC_BUILDING_TLACHTLI_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное здание Ацтеков. Даёт +1 [ICON_Amenities] довольства, +1 [ICON_CULTURE] культуры для [ICON_DISTRICT_CITYCENTER] центра городов в радиусе 6 клеток. Бонус активируется в городах один раз и не увеличивается за такие же здания в пределах 6 клеток.[NEWLINE]Приносит +1 [ICON_GreatGeneral] очко Великого Полководца в ход и +3 [ICON_Tourism] туризма.</Text>
+            <Text>Уникальное здание Ацтеков. Даёт +1 [ICON_Amenities] довольства, +1 [ICON_CULTURE] культуры для  центра городов в радиусе 6 клеток. Бонус активируется в городах один раз и не увеличивается за такие же здания в пределах 6 клеток.[NEWLINE]Приносит +1 [ICON_GreatGeneral] очко Великого Полководца в ход и +3 [ICON_Tourism] туризма.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_TLACHTLI_XP1_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное здание Ацтеков. Даёт +1 [ICON_Amenities] довольства, +1 [ICON_CULTURE] культуры для [ICON_DISTRICT_CITYCENTER] центра городов в радиусе 6 клеток. Бонус активируется в городах один раз и не увеличивается за такие же здания в пределах 6 клеток.[NEWLINE]Приносит +1 [ICON_GreatGeneral] очко Великого Полководца в ход и +3 [ICON_Tourism] туризма.</Text>
+            <Text>Уникальное здание Ацтеков. Даёт +1 [ICON_Amenities] довольства, +1 [ICON_CULTURE] культуры для  центра городов в радиусе 6 клеток. Бонус активируется в городах один раз и не увеличивается за такие же здания в пределах 6 клеток.[NEWLINE]Приносит +1 [ICON_GreatGeneral] очко Великого Полководца в ход и +3 [ICON_Tourism] туризма.</Text>
         </Replace>
 
         <!-- == BABYLON - Вавилон == -->
@@ -397,7 +397,7 @@
         </Replace>
         <!-- = leader ability = -->
         <Replace Tag="LOC_TRAIT_LEADER_LAST_BEST_WEST_DESCRIPTION" Language="ru_RU">
-            <Text>[ICON_DISTRICT_CITYCENTER] Центр города в тундре получает +1 [ICON_Food] пищи.[NEWLINE][NEWLINE]Можно строить фермы в тундре. После открытия [COLOR:212,115,212,255]Строительной инженерии[ENDCOLOR], фермы можно строить на тундровых холмах. На клетках снега и тундры: рудники и лесопилки +2 [ICON_PRODUCTION] производства, фермы и лагеря +2 [ICON_FOOD] пищи, пастбища +1 [ICON_FOOD] пищи. Удваивает скорость накопления стратегических ресурсов, находящихся на клетках тундры и снега. Стоимость приобретения клеток с тундрой и снегом снижается на 50%.</Text>
+            <Text> Центр города в тундре получает +1 [ICON_Food] пищи.[NEWLINE][NEWLINE]Можно строить фермы в тундре. После открытия [COLOR:212,115,212,255]Строительной инженерии[ENDCOLOR], фермы можно строить на тундровых холмах. На клетках снега и тундры: рудники и лесопилки +2 [ICON_PRODUCTION] производства, фермы и лагеря +2 [ICON_FOOD] пищи, пастбища +1 [ICON_FOOD] пищи. Удваивает скорость накопления стратегических ресурсов, находящихся на клетках тундры и снега. Стоимость приобретения клеток с тундрой и снегом снижается на 50%.</Text>
         </Replace>
         <!-- = unique unit - Кэшик= -->
         <Replace Tag="LOC_UNIT_CANADA_MOUNTIE_DESCRIPTION" Language="ru_RU">
@@ -741,7 +741,7 @@
         <!-- == GAUL - Галлия == -->
         <!-- = civilization ability = -->
         <Replace Tag="LOC_TRAIT_CIVILIZATION_GAUL_DESCRIPTION" Language="ru_RU">
-            <Text>Рудники дают малый бонус соседства всем районам вокруг, а каменоломни - стандартный. Специализированные районы не получают бонус за соседство с другими районами, а также не могут быть построены рядом с [ICON_DISTRICT_CITYCENTER] центром города.[NEWLINE][ICON_BULLET]Привязка: T3 железо, T4 каменоломни, T5 ресурсы, улучшаемые шахтами.</Text>
+            <Text>Рудники дают малый бонус соседства всем районам вокруг, а каменоломни - стандартный. Специализированные районы не получают бонус за соседство с другими районами, а также не могут быть построены рядом с  центром города.[NEWLINE][ICON_BULLET]Привязка: T3 железо, T4 каменоломни, T5 ресурсы, улучшаемые шахтами.</Text>
         </Replace>
         <!-- = leader ability (Ambiorix) - Амбиорикс = -->
         <Replace Tag="LOC_TRAIT_LEADER_AMBIORIX_DESCRIPTION" Language="ru_RU">
@@ -820,7 +820,7 @@
         </Replace>
         <!-- = leader ability (Frederick Barbarossa) - Фридрих Барбаросса = -->
         <Replace Tag="LOC_TRAIT_LEADER_HOLY_ROMAN_EMPEROR_DESCRIPTION" Language="ru_RU"><!-- add icon -->
-            <Text>Дополнительная ячейка военного курса при любом [ICON_Government] правительстве. +7 [ICON_Strength] боевой мощи против городов-государств и уникальных юнитов других цивилизаций.[NEWLINE][ICON_DISTRICT_HANSA] Ганзы получают +2 [ICON_PRODUCTION] производства за каждое соседнее [ICON_DISTRICT_HOLYSITE] священное место.[NEWLINE]Каждое [ICON_DISTRICT_HOLYSITE] священное место приносит +1 [ICON_FAITH] веры в [ICON_DISTRICT_CITYCENTER] центр своего города за каждый видимый ресурс на соседних клетках. Этот эффект не является бонусом за соседство, и ресурсные клетки не обязательно должны обрабатываться жителями города.[NEWLINE]Доступен уникальный юнит «Тевтонский рыцарь».</Text>
+            <Text>Дополнительная ячейка военного курса при любом [ICON_Government] правительстве. +7 [ICON_Strength] боевой мощи против городов-государств и уникальных юнитов других цивилизаций.[NEWLINE][ICON_DISTRICT_HANSA] Ганзы получают +2 [ICON_PRODUCTION] производства за каждое соседнее [ICON_DISTRICT_HOLYSITE] священное место.[NEWLINE]Каждое [ICON_DISTRICT_HOLYSITE] священное место приносит +1 [ICON_FAITH] веры в  центр своего города за каждый видимый ресурс на соседних клетках. Этот эффект не является бонусом за соседство, и ресурсные клетки не обязательно должны обрабатываться жителями города.[NEWLINE]Доступен уникальный юнит «Тевтонский рыцарь».</Text>
         </Replace>
         <Replace Tag="LOC_BBG_BARBAROSSA_HANSA_HOLY_SITE_PROD_DESC" Language="ru_RU">
             <Text>+{1_num} [ICON_PRODUCTION] производства от соседних [ICON_DISTRICT_HOLYSITE] священных мест.</Text>
@@ -886,16 +886,16 @@
         </Replace>
         <!-- = unique district - Акрополь= -->
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Греции, заменяющий [ICON_DISTRICT_THEATER] театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культуры за каждый соседний район.[NEWLINE]+2 [ICON_Culture] культуры за соседний [ICON_DISTRICT_CITYCENTER] центр города.[NEWLINE]+2 [ICON_Culture] культуры за каждое соседнее чудо света. Можно построить только на холмах.</Text>
+            <Text>Уникальный район Греции, заменяющий [ICON_DISTRICT_THEATER] театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культуры за каждый соседний район.[NEWLINE]+2 [ICON_Culture] культуры за соседний  центр города.[NEWLINE]+2 [ICON_Culture] культуры за каждое соседнее чудо света. Можно построить только на холмах.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION1_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Греции, заменяющий [ICON_DISTRICT_THEATER] театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культуры за каждый соседний район.[NEWLINE]+2 [ICON_Culture] культуры за соседний [ICON_DISTRICT_CITYCENTER] центр города.[NEWLINE]+2 [ICON_Culture] культуры за каждое соседнее чудо света. Можно построить только на холмах.</Text>
+            <Text>Уникальный район Греции, заменяющий [ICON_DISTRICT_THEATER] театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культуры за каждый соседний район.[NEWLINE]+2 [ICON_Culture] культуры за соседний  центр города.[NEWLINE]+2 [ICON_Culture] культуры за каждое соседнее чудо света. Можно построить только на холмах.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Греции, заменяющий [ICON_DISTRICT_THEATER] театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культуры за каждый соседний район.[NEWLINE]+2 [ICON_Culture] культуры за соседний [ICON_DISTRICT_CITYCENTER] центр города.[NEWLINE]+2 [ICON_Culture] культуры за каждое соседнее чудо света, [ICON_DISTRICT_ENTERTAINMENT] развлекательный комплекс и [ICON_DISTRICT_WATER_ENTERTAINMENT_COMPLEX] аквапарк. Можно построить только на холмах.</Text>
+            <Text>Уникальный район Греции, заменяющий [ICON_DISTRICT_THEATER] театральную площадь. Дешевле в производстве.[NEWLINE][NEWLINE]+1 [ICON_Culture] культуры за каждый соседний район.[NEWLINE]+2 [ICON_Culture] культуры за соседний  центр города.[NEWLINE]+2 [ICON_Culture] культуры за каждое соседнее чудо света, [ICON_DISTRICT_ENTERTAINMENT] развлекательный комплекс и [ICON_DISTRICT_WATER_ENTERTAINMENT_COMPLEX] аквапарк. Можно построить только на холмах.</Text>
         </Replace>
         <Replace Tag="LOC_DISTRICT_ACROPOLIS_DESCRIPTION_ADJACENCY" Language="ru_RU">
-            <Text>Соседство: Стандартный бонус к [ICON_Culture] культуре и малый бонус к [Icon_Production] производству за каждый соседний район. Повышенный бонус к [ICON_Culture] культуре за каждое соседнее чудо света и [ICON_DISTRICT_CITYCENTER] центр города. Можно построить только на холмах.</Text>
+            <Text>Соседство: Стандартный бонус к [ICON_Culture] культуре и малый бонус к [Icon_Production] производству за каждый соседний район. Повышенный бонус к [ICON_Culture] культуре за каждое соседнее чудо света и  центр города. Можно построить только на холмах.</Text>
         </Replace>
         <Replace Tag="LOC_BBG_PERICLES_ACROPOLIS_WONDER_PROD_DESC" Language="ru_RU">
             <Text>+1 [Icon_Production] производства за каждое соседнее чудо света.</Text>
@@ -994,7 +994,7 @@
         <!-- == HUNGARY - Венгрия == -->
         <!-- = civilization ability = -->
         <Replace Tag="LOC_TRAIT_CIVILIZATION_PEARL_DANUBE_DESCRIPTION" Language="ru_RU">
-            <Text>+50% [ICON_PRODUCTION] производства в [ICON_DISTRICT] районах и зданиях, построенных через реку от [ICON_DISTRICT_CITYCENTER] центра города.[NEWLINE][ICON_BULLET]Привязка: Т4 реки, Т5 геотермальные поля.</Text>
+            <Text>+50% [ICON_PRODUCTION] производства в [ICON_DISTRICT] районах и зданиях, построенных через реку от  центра города.[NEWLINE][ICON_BULLET]Привязка: Т4 реки, Т5 геотермальные поля.</Text>
         </Replace>
         <!-- = leader ability - Матьяш = -->
         <Replace Tag="LOC_TRAIT_LEADER_RAVEN_KING_DESCRIPTION" Language="ru_RU">
@@ -1067,10 +1067,10 @@
         </Replace>
         <!-- = leader ability (Gandhi) - Ганди = -->
         <Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_DESCRIPTION" Language="ru_RU">
-            <Text>Поселенцы и строители, созданные в городах со [ICON_DISTRICT_HOLYSITE] священным местом получают +1 [ICON_Movement] очко перемещения.[NEWLINE][NEWLINE]Получает дополнительное верование при основании религии. [ICON_DISTRICT_CITYCENTER] Центр города получает +2 [ICON_FAITH] веры за каждую религию, имеющую хотя бы одного последователя в этом городе. +5 [ICON_Faith] веры за каждую известную цивилизацию, включая Индию, которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны.</Text>
+            <Text>Поселенцы и строители, созданные в городах со [ICON_DISTRICT_HOLYSITE] священным местом получают +1 [ICON_Movement] очко перемещения.[NEWLINE][NEWLINE]Получает дополнительное верование при основании религии.  Центр города получает +2 [ICON_FAITH] веры за каждую религию, имеющую хотя бы одного последователя в этом городе. +5 [ICON_Faith] веры за каждую известную цивилизацию, включая Индию, которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_SATYAGRAHA_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Поселенцы и строители, созданные в городах со [ICON_DISTRICT_HOLYSITE] священным местом получают +1 [ICON_Movement] очко перемещения.[NEWLINE][NEWLINE]Получает дополнительное верование при основании религии. [ICON_DISTRICT_CITYCENTER] Центр города получает +2 [ICON_FAITH] веры за каждую религию, имеющую хотя бы одного последователя в этом городе. +5 [ICON_Faith] веры и +1 [ICON_Favor] очко мирового влияния в ход за каждую известную цивилизацию, включая Индию, которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны. </Text>
+            <Text>Поселенцы и строители, созданные в городах со [ICON_DISTRICT_HOLYSITE] священным местом получают +1 [ICON_Movement] очко перемещения.[NEWLINE][NEWLINE]Получает дополнительное верование при основании религии.  Центр города получает +2 [ICON_FAITH] веры за каждую религию, имеющую хотя бы одного последователя в этом городе. +5 [ICON_Faith] веры и +1 [ICON_Favor] очко мирового влияния в ход за каждую известную цивилизацию, включая Индию, которая основала религию и в настоящее время не воюет.[NEWLINE][NEWLINE]Враждебные цивилизации, воюющие с Ганди, получают на 50% больше усталости от войны. </Text>
         </Replace>
         <Replace Tag="LOC_BBG_ABILITY_GANDHI_SETTLER_BUILDER_MOVEMENT_DESC" Language="ru_RU">
             <Text>Поселенцы и строители, созданные в городах со [ICON_DISTRICT_HOLYSITE] священным местом получают +1 [ICON_Movement] очко перемещения.</Text>
@@ -1094,7 +1094,7 @@
         </Replace>
         <!-- = leader ability (Gitarja) - Трибхувана = -->
         <Replace Tag="LOC_TRAIT_LEADER_EXALTED_GODDESS_DESCRIPTION" Language="ru_RU">
-            <Text>Морские юниты можно покупать за [ICON_FAITH] веру. Религиозные юниты не тратят очки перемещения при погрузке на корабль и выгрузку с корабля. [ICON_DISTRICT_CITYCENTER] Центры городов рядом с побережьем или озером приносят +2 [ICON_Faith] веры, а районы на таких клетках - +1 [ICON_Faith] веры после изучения [COLOR_FLOAT_SCIENCE]мореходства[ENDCOLOR] (бонус повышается до +2 после открытия [COLOR_FLOAT_SCIENCE]судостроения[ENDCOLOR]).[NEWLINE]Может покупать здания в [ICON_DISTRICT_HARBOR] гаванях за [ICON_Faith] веру.</Text>
+            <Text>Морские юниты можно покупать за [ICON_FAITH] веру. Религиозные юниты не тратят очки перемещения при погрузке на корабль и выгрузку с корабля.  Центры городов рядом с побережьем или озером приносят +2 [ICON_Faith] веры, а районы на таких клетках - +1 [ICON_Faith] веры после изучения [COLOR_FLOAT_SCIENCE]мореходства[ENDCOLOR] (бонус повышается до +2 после открытия [COLOR_FLOAT_SCIENCE]судостроения[ENDCOLOR]).[NEWLINE]Может покупать здания в [ICON_DISTRICT_HARBOR] гаванях за [ICON_Faith] веру.</Text>
         </Replace>
         <!-- = unique improvement - Кампонг = -->
         <Replace Tag="LOC_IMPROVEMENT_KAMPUNG_DESCRIPTION" Language="ru_RU">
@@ -1128,7 +1128,7 @@
         </Replace>
         <!-- = unique building - Фабрика электроники = -->
         <Replace Tag="LOC_BUILDING_ELECTRONICS_FACTORY_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное здание Японии. +3 [ICON_Production] производства (повышается до +8 при подаче [ICON_POWER] энергии ) для всех [ICON_DISTRICT_CITYCENTER] центров городов в радиусе 6 клеток (бонус применяется только один раз). +4 [ICON_Culture] культуры в городе. Бонус к [ICON_Production] производству распространяется на все [ICON_DISTRICT_CITYCENTER] центры городов в радиусе 6 клеток, не получающие бонуса от другого здания того же типа.</Text>
+            <Text>Уникальное здание Японии. +3 [ICON_Production] производства (повышается до +8 при подаче [ICON_POWER] энергии ) для всех  центров городов в радиусе 6 клеток (бонус применяется только один раз). +4 [ICON_Culture] культуры в городе. Бонус к [ICON_Production] производству распространяется на все  центры городов в радиусе 6 клеток, не получающие бонуса от другого здания того же типа.</Text>
         </Replace>
 
         <!-- == KHMER - Кхмеры == -->
@@ -1264,7 +1264,7 @@
         <!-- == MALI - Мали == -->
         <!-- = civilization ability = -->
         <Replace Tag="LOC_TRAIT_CIVILIZATION_MALI_GOLD_DESERT_DESCRIPTION" Language="ru_RU">
-            <Text>[ICON_DISTRICT_CITYCENTER] Центры городов получают +2 к [ICON_Faith] вере, если находятся на клетке пустыни или если это [ICON_CAPITAL] столица после изучения [COLOR:212,115,212,255]Международной Торговли[ENDCOLOR].[NEWLINE]Может строить фермы на клетках пустыни. Клетки пустыни (кроме пойм) приносят +2 [ICON_FOOD] пищи. Рудники в пустыне приносят +2 [ICON_GOLD] золота.[NEWLINE]Здания [ICON_DISTRICT_COMMERCIAL_HUB] центра коммерции можно покупать за [ICON_Faith] веру со скидкой 20%.[NEWLINE][ICON_BULLET]Привязка: Т1 пустыня, Т5 ресурсы, улучшаемые шахтами.</Text>
+            <Text> Центры городов получают +2 к [ICON_Faith] вере, если находятся на клетке пустыни или если это [ICON_CAPITAL] столица после изучения [COLOR:212,115,212,255]Международной Торговли[ENDCOLOR].[NEWLINE]Может строить фермы на клетках пустыни. Клетки пустыни (кроме пойм) приносят +2 [ICON_FOOD] пищи. Рудники в пустыне приносят +2 [ICON_GOLD] золота.[NEWLINE]Здания [ICON_DISTRICT_COMMERCIAL_HUB] центра коммерции можно покупать за [ICON_Faith] веру со скидкой 20%.[NEWLINE][ICON_BULLET]Привязка: Т1 пустыня, Т5 ресурсы, улучшаемые шахтами.</Text>
         </Replace>
         <!-- = leader ability (Mansa Musa) - Манса Муса = -->
         <Replace Tag="LOC_TRAIT_LEADER_SAHEL_MERCHANTS_DESCRIPTION" Language="ru_RU">
@@ -1293,7 +1293,7 @@
         </Replace>
         <!-- = unique district - Сугуба = -->
         <Replace Tag="LOC_DISTRICT_SUGUBA_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Мали, заменяет собой [ICON_DISTRICT_COMMERCIAL_HUB] центр коммерции. В этом городе юниты, здания и районы при покупке за [ICON_GOLD] золото или за [ICON_FAITH] веру обходятся на 10% дешевле.[NEWLINE][NEWLINE]+1 [ICON_Gold] золота за соседство с рекой или оазисом. +1 [ICON_Gold] золота за соседство с [ICON_DISTRICT_CITYCENTER] центром города.  +1 [ICON_Gold] золота за каждые два соседних района.</Text>
+            <Text>Уникальный район Мали, заменяет собой [ICON_DISTRICT_COMMERCIAL_HUB] центр коммерции. В этом городе юниты, здания и районы при покупке за [ICON_GOLD] золото или за [ICON_FAITH] веру обходятся на 10% дешевле.[NEWLINE][NEWLINE]+1 [ICON_Gold] золота за соседство с рекой или оазисом. +1 [ICON_Gold] золота за соседство с  центром города.  +1 [ICON_Gold] золота за каждые два соседних района.</Text>
         </Replace>
         <Replace Tag="LOC_SUGUBA_RIVER_GOLD" Language="ru_RU">
             <Text>+{1_num} [ICON_GOLD] золота от реки.</Text>
@@ -1349,7 +1349,7 @@
         <!-- == MAYA - Майя == -->
         <!-- = civilization ability = -->
         <Replace Tag="LOC_TRAIT_CIVILIZATION_MAYAB_DESCRIPTION" Language="ru_RU">
-            <Text>Селение рядом с пресной водой и побережьем не дает дополнительного [ICON_HOUSING] жилья. [ICON_CAPITAL] Столица получает +1 [ICON_HOUSING] жилья.[NEWLINE][NEWLINE]Каждая ферма дает дополнительные +1 ед. [ICON_HOUSING] жилья, +1 [ICON_PRODuction] производства для каждой соседней [ICON_DISTRICT_CAMPUS] обсерватории и +1 [ICON_GOLD] золота.[NEWLINE]Плантации рядом с [ICON_DISTRICT_CAMPUS] обсерваторией получают +1 [Icon_Science] науки (бонус увеличивается до +2 после изучения [COLOR_FLOAT_SCIENCE]образования[ENDCOLOR]).[NEWLINE]+1 [ICON_AMENITIES] довольства за каждый редкий ресурс рядом с [ICON_DISTRICT_CITYCENTER] городским центром.[NEWLINE][ICON_BULLET]Особая привязка "Водобоязнь": Т3 редкие ресурсы, улучшаемые плантациями, Т4 бананы.</Text>
+            <Text>Селение рядом с пресной водой и побережьем не дает дополнительного [ICON_HOUSING] жилья. [ICON_CAPITAL] Столица получает +1 [ICON_HOUSING] жилья.[NEWLINE][NEWLINE]Каждая ферма дает дополнительные +1 ед. [ICON_HOUSING] жилья, +1 [ICON_PRODuction] производства для каждой соседней [ICON_DISTRICT_CAMPUS] обсерватории и +1 [ICON_GOLD] золота.[NEWLINE]Плантации рядом с [ICON_DISTRICT_CAMPUS] обсерваторией получают +1 [Icon_Science] науки (бонус увеличивается до +2 после изучения [COLOR_FLOAT_SCIENCE]образования[ENDCOLOR]).[NEWLINE]+1 [ICON_AMENITIES] довольства за каждый редкий ресурс рядом с  городским центром.[NEWLINE][ICON_BULLET]Особая привязка "Водобоязнь": Т3 редкие ресурсы, улучшаемые плантациями, Т4 бананы.</Text>
         </Replace>
         <!-- = leader ability (Lady Six Sky) - Иш-Вак-Чан-Ахав = -->
         <Replace Tag="LOC_TRAIT_LEADER_MUTAL_DESCRIPTION" Language="ru_RU">
@@ -1475,7 +1475,7 @@
         </Replace>
         <!-- = unique improvement Нубийская пирамида = -->
         <Replace Tag="LOC_IMPROVEMENT_PYRAMID_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение, открывается в социальном институте [COLOR:212,115,212,255]Мастерство[ENDCOLOR]. +2 [ICON_FOOD] пищи и +2 [ICON_Faith] веры.[NEWLINE]Нубийские районы получают стандартный бонус за соседство с Нубийской пирамидой. [NEWLINE][NEWLINE]Дополнительный доход от соседства с районами : +1 [ICON_Food] пищи от [ICON_DISTRICT_CITYCENTER] центра города,[NEWLINE]+1 [ICON_SCIENCE] науки от [ICON_DISTRICT_CAMPUS] кампуса,[NEWLINE]+1 [ICON_PRODUCTION] производства от [ICON_DISTRICT_INDUSTRIAL_ZONE] промышленной зоны, [ICON_DISTRICT_ENCAMPMENT] военного лагеря и [ICON_DISTRICT_AERODROME] аэродрома,[NEWLINE]+1 [ICON_CULTURE] культуры от [ICON_DISTRICT_THEATER] театральной площади,[NEWLINE]+1 [ICON_FAITH] веры от [ICON_DISTRICT_HOLYSITE] священного места,[NEWLINE]+1 [ICON_GOLD] золота от [ICON_DISTRICT_COMMERCIAL_HUB] центра коммерции и [ICON_DISTRICT_HARBOR] гавани,[NEWLINE]+1 [ICON_CULTURE] культуры и +2 [ICON_Gold] золота от [ICON_DISTRICT] правительственной площади и [ICON_DISTRICT] дипломатического квартала.[NEWLINE][NEWLINE]Можно построить в пустыне, пустынных холмах, поймах, равнинах, равнинных холмах, лугах, холмах на лугах. Одна пирамида на город, нельзя построить рядом с другой пирамидой.</Text>
+            <Text>Уникальное улучшение, открывается в социальном институте [COLOR:212,115,212,255]Мастерство[ENDCOLOR]. +2 [ICON_FOOD] пищи и +2 [ICON_Faith] веры.[NEWLINE]Нубийские районы получают стандартный бонус за соседство с Нубийской пирамидой. [NEWLINE][NEWLINE]Дополнительный доход от соседства с районами : +1 [ICON_Food] пищи от  центра города,[NEWLINE]+1 [ICON_SCIENCE] науки от [ICON_DISTRICT_CAMPUS] кампуса,[NEWLINE]+1 [ICON_PRODUCTION] производства от [ICON_DISTRICT_INDUSTRIAL_ZONE] промышленной зоны, [ICON_DISTRICT_ENCAMPMENT] военного лагеря и [ICON_DISTRICT_AERODROME] аэродрома,[NEWLINE]+1 [ICON_CULTURE] культуры от [ICON_DISTRICT_THEATER] театральной площади,[NEWLINE]+1 [ICON_FAITH] веры от [ICON_DISTRICT_HOLYSITE] священного места,[NEWLINE]+1 [ICON_GOLD] золота от [ICON_DISTRICT_COMMERCIAL_HUB] центра коммерции и [ICON_DISTRICT_HARBOR] гавани,[NEWLINE]+1 [ICON_CULTURE] культуры и +2 [ICON_Gold] золота от [ICON_DISTRICT] правительственной площади и [ICON_DISTRICT] дипломатического квартала.[NEWLINE][NEWLINE]Можно построить в пустыне, пустынных холмах, поймах, равнинах, равнинных холмах, лугах, холмах на лугах. Одна пирамида на город, нельзя построить рядом с другой пирамидой.</Text>
         </Replace>
 
         <!-- == OTTOMANS Османы == -->
@@ -1541,7 +1541,7 @@
         </Replace>
         <!-- = unique improvement Пайридаэза = -->
         <Replace Tag="LOC_IMPROVEMENT_PAIRIDAEZA_DESCRIPTION" Language="ru_RU">
-            <Text>Позволяет строителям строить паридаэзу (Уникально для Персии).[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры, +2 [ICON_GOLD] золота и +1 [ICON_HOUSING] жилья. +1 престижа всем соседним клеткам.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры за каждое соседнее [ICON_DISTRICT_HOLYSITE] священное место, [ICON_DISTRICT_CAMPUS] кампус, [ICON_DISTRICT_THEATER] театральную площадь и [ICON_DISTRICT_CITYCENTER] центр города. +1 [ICON_GOLD] золота за каждый соседний [ICON_DISTRICT_COMMERCIAL_HUB] центр коммерции, [ICON_DISTRICT_HARBOR] гавань, [ICON_DISTRICT_INDUSTRIAL_ZONE] промышленную зону и [ICON_DISTRICT_CITYCENTER] центр города. Дополнительно +1 [ICON_PRODUCTION] производства и +1 [ICON_Culture] культуры после открытия социального института «[COLOR:212,115,212,255]Дипломатическая служба[ENDCOLOR]». Даёт [ICON_Tourism] туризм после открытия [COLOR_FLOAT_SCIENCE]Полёта[ENDCOLOR].[NEWLINE][NEWLINE]Нельзя построить на клетках снега, тундры или поймы. Нельзя построить рядом с другой паридаэзой.</Text>
+            <Text>Позволяет строителям строить паридаэзу (Уникально для Персии).[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры, +2 [ICON_GOLD] золота и +1 [ICON_HOUSING] жилья. +1 престижа всем соседним клеткам.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] культуры за каждое соседнее [ICON_DISTRICT_HOLYSITE] священное место, [ICON_DISTRICT_CAMPUS] кампус, [ICON_DISTRICT_THEATER] театральную площадь и  центр города. +1 [ICON_GOLD] золота за каждый соседний [ICON_DISTRICT_COMMERCIAL_HUB] центр коммерции, [ICON_DISTRICT_HARBOR] гавань, [ICON_DISTRICT_INDUSTRIAL_ZONE] промышленную зону и  центр города. Дополнительно +1 [ICON_PRODUCTION] производства и +1 [ICON_Culture] культуры после открытия социального института «[COLOR:212,115,212,255]Дипломатическая служба[ENDCOLOR]». Даёт [ICON_Tourism] туризм после открытия [COLOR_FLOAT_SCIENCE]Полёта[ENDCOLOR].[NEWLINE][NEWLINE]Нельзя построить на клетках снега, тундры или поймы. Нельзя построить рядом с другой паридаэзой.</Text>
         </Replace>
 
         <!-- == PHOENICIA Финикия == -->
@@ -1637,7 +1637,7 @@
         </Replace>
         <!-- = leader ability (Trajan) Траян = -->
         <Replace Tag="LOC_TRAIT_LEADER_TRAJANS_COLUMN_DESCRIPTION" Language="ru_RU">
-            <Text>После открытия [COLOR:212,115,212,255]ранней империи[ENDCOLOR] все основанные города получают самое дешёвое открытое, но непостроенное здание в [ICON_DISTRICT_CITYCENTER] центре города.</Text>
+            <Text>После открытия [COLOR:212,115,212,255]ранней империи[ENDCOLOR] все основанные города получают самое дешёвое открытое, но непостроенное здание в  центре города.</Text>
         </Replace>
         <!-- = leader ability (Julius Caesar) Цезарь = -->
         <Replace Tag="LOC_TRAIT_LEADER_CAESAR_DESCRIPTION" Language="ru_RU">
@@ -1657,7 +1657,7 @@
         </Replace>
         <!-- = unique district Бани = -->
         <Replace Tag="LOC_DISTRICT_BATH_EXPANSION2_ALT_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный римский район, способствующий росту города. Заменяет собой [ICON_DISTRICT_AQUEDUCT] акведук, дешевле в строительстве.[NEWLINE][NEWLINE]Поставляет в город пресную воду из соседней реки, озера, оазиса или с гор. Города без начального доступа к пресной воде получают до 6 [ICON_Housing] ед. жилья. Города с изначальным доступом к пресной воде получают +2 [ICON_Housing] к жилью. +1 [ICON_Amenities] к довольству, если построен рядом с геотермальными полями. [ICON_DISTRICT_BATH] Бани всегда дают дополнительный бонус +2 [ICON_Housing] к жилью, а так же получают стандартный [ICON_CULTURE] культурный бонус соседства (+1 [ICON_CULTURE] за каждый соседний район). Предотвращает потери [ICON_Food] пищи во время засухи. Можно построить только рядом с [ICON_DISTRICT_CITYCENTER] центром города. Военные инженеры могут использовать один заряд на постройку 20% [ICON_DISTRICT_BATH] бань. </Text>
+            <Text>Уникальный римский район, способствующий росту города. Заменяет собой [ICON_DISTRICT_AQUEDUCT] акведук, дешевле в строительстве.[NEWLINE][NEWLINE]Поставляет в город пресную воду из соседней реки, озера, оазиса или с гор. Города без начального доступа к пресной воде получают до 6 [ICON_Housing] ед. жилья. Города с изначальным доступом к пресной воде получают +2 [ICON_Housing] к жилью. +1 [ICON_Amenities] к довольству, если построен рядом с геотермальными полями. [ICON_DISTRICT_BATH] Бани всегда дают дополнительный бонус +2 [ICON_Housing] к жилью, а так же получают стандартный [ICON_CULTURE] культурный бонус соседства (+1 [ICON_CULTURE] за каждый соседний район). Предотвращает потери [ICON_Food] пищи во время засухи. Можно построить только рядом с  центром города. Военные инженеры могут использовать один заряд на постройку 20% [ICON_DISTRICT_BATH] бань. </Text>
         </Replace>
         <!-- Onager Онагр  -->
         <Replace Tag="LOC_UNIT_ROMAN_ONAGER_NAME" Language="ru_RU">
@@ -1670,10 +1670,10 @@
         <!-- == RUSSIA Россия == -->
         <!-- = civilization ability = -->
         <Replace Tag="LOC_TRAIT_CIVILIZATION_MOTHER_RUSSIA_DESCRIPTION" Language="ru_RU">
-            <Text>Получает дополнительные клетки при основании города. +1 [ICON_Production] производства на клетках тундры (кроме [ICON_DISTRICT_CITYCENTER] центра города).[NEWLINE][ICON_DISTRICT_CITYCENTER] Центры городов, в которых построена [ICON_DISTRICT_LAVRA] Лавра получают +1 [icon_food] пищи после постройки храма, если город основан в тундре.[NEWLINE]Юниты не получают урона от снежной бури. Цивилизации ведущие войну с Россией получают +100% урона от снежных бурь на территории России.[NEWLINE][ICON_BULLET]Привязка: Т1 тундра.</Text>
+            <Text>Получает дополнительные клетки при основании города. +1 [ICON_Production] производства на клетках тундры (кроме  центра города).[NEWLINE] Центры городов, в которых построена [ICON_DISTRICT_LAVRA] Лавра получают +1 [icon_food] пищи после постройки храма, если город основан в тундре.[NEWLINE]Юниты не получают урона от снежной бури. Цивилизации ведущие войну с Россией получают +100% урона от снежных бурь на территории России.[NEWLINE][ICON_BULLET]Привязка: Т1 тундра.</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_CIVILIZATION_MOTHER_RUSSIA_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>Получает дополнительные клетки при основании города. +1 [ICON_Production] производства на клетках тундры (кроме [ICON_DISTRICT_CITYCENTER] центра города).[NEWLINE][ICON_DISTRICT_CITYCENTER] Центры городов, в которых построена [ICON_DISTRICT_LAVRA] Лавра получают +1 [icon_food] пищи после постройки храма, если город основан в тундре.[NEWLINE]Юниты не получают урона от снежной бури. Цивилизации ведущие войну с Россией получают +100% урона от снежных бурь на территории России.[NEWLINE][ICON_BULLET]Привязка: Т1 тундра.</Text>
+            <Text>Получает дополнительные клетки при основании города. +1 [ICON_Production] производства на клетках тундры (кроме  центра города).[NEWLINE] Центры городов, в которых построена [ICON_DISTRICT_LAVRA] Лавра получают +1 [icon_food] пищи после постройки храма, если город основан в тундре.[NEWLINE]Юниты не получают урона от снежной бури. Цивилизации ведущие войну с Россией получают +100% урона от снежных бурь на территории России.[NEWLINE][ICON_BULLET]Привязка: Т1 тундра.</Text>
         </Replace>
         <!-- = unique unit Казаки = -->
         <Replace Tag="LOC_UNIT_RUSSIAN_COSSACK_DESCRIPTION" Language="ru_RU">
@@ -1701,10 +1701,10 @@
         </Replace>
         <!-- = unique improvement Поле для гольфа = -->
         <Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение Шотландии.[NEWLINE][NEWLINE]+2 [ICON_GOLD] золота, +1 [ICON_CULTURE] культура, +1 [ICON_AMENITIES] довольства и +1 престижа всем соседним клеткам. +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры, если расположено рядом с [ICON_DISTRICT_CITYCENTER] центром города. +1 [ICON_AMENITIES] довольство и +1 [ICON_CULTURE] культура, если расположено рядом с [ICON_DISTRICT_ENTERTAINMENT] развлекательным комплексом. +1 [ICON_FOOD] пищи и +1 [ICON_PRODUCTION] производства после изучения технологии «[COLOR_FLOAT_SCIENCE]Индустриализация[ENDCOLOR]». Дает дополнительные [ICON_CULTURE] культуру, [ICON_GOLD] золото, [ICON_TOURISM] туризм и [ICON_HOUSING] жилье по мере продвижения по дереву технологий и социальных институтов.[NEWLINE][NEWLINE]Не может быть построено на клетках пустыни и пустынных холмов. Одно улучшение на город. Клетка с полем для гольфа не может быть передана другому городу.</Text>
+            <Text>Уникальное улучшение Шотландии.[NEWLINE][NEWLINE]+2 [ICON_GOLD] золота, +1 [ICON_CULTURE] культура, +1 [ICON_AMENITIES] довольства и +1 престижа всем соседним клеткам. +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры, если расположено рядом с  центром города. +1 [ICON_AMENITIES] довольство и +1 [ICON_CULTURE] культура, если расположено рядом с [ICON_DISTRICT_ENTERTAINMENT] развлекательным комплексом. +1 [ICON_FOOD] пищи и +1 [ICON_PRODUCTION] производства после изучения технологии «[COLOR_FLOAT_SCIENCE]Индустриализация[ENDCOLOR]». Дает дополнительные [ICON_CULTURE] культуру, [ICON_GOLD] золото, [ICON_TOURISM] туризм и [ICON_HOUSING] жилье по мере продвижения по дереву технологий и социальных институтов.[NEWLINE][NEWLINE]Не может быть построено на клетках пустыни и пустынных холмов. Одно улучшение на город. Клетка с полем для гольфа не может быть передана другому городу.</Text>
         </Replace>
         <Replace Tag="LOC_IMPROVEMENT_GOLF_COURSE_XP2_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальное улучшение Шотландии.[NEWLINE][NEWLINE]+2 [ICON_GOLD] золота, +1 [ICON_CULTURE] культура, +1 [ICON_AMENITIES] довольства и +1 престижа всем соседним клеткам. +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры, если расположено рядом с [ICON_DISTRICT_CITYCENTER] центром города. +1 [ICON_AMENITIES] довольство и +1 [ICON_CULTURE] культура, если расположено рядом с [ICON_DISTRICT_ENTERTAINMENT] развлекательным комплексом.[NEWLINE][NEWLINE]Дополнительное +1 [ICON_AMENITIES] довольство после открытия социального института "[COLOR:212,115,212,255]Гильдии[ENDCOLOR]". +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры после открытия социального института "[COLOR:212,115,212,255]Просвещение[ENDCOLOR]". +1 [ICON_FOOD] пищи и +1 [ICON_PRODUCTION] производства после изучения технологии «[COLOR_FLOAT_SCIENCE]Индустриализация[ENDCOLOR]». +1 [ICON_HOUSING] Жилья после открытия социального института "[COLOR:212,115,212,255]Глобализация[ENDCOLOR]". Дает [ICON_TOURISM] туризм после открытия [COLOR_FLOAT_SCIENCE]Полёта[ENDCOLOR].[NEWLINE][NEWLINE]Не может быть построено на клетках пустыни и пустынных холмов. Одно улучшение на город. Клетка с полем для гольфа не может быть передана другому городу.</Text>
+            <Text>Уникальное улучшение Шотландии.[NEWLINE][NEWLINE]+2 [ICON_GOLD] золота, +1 [ICON_CULTURE] культура, +1 [ICON_AMENITIES] довольства и +1 престижа всем соседним клеткам. +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры, если расположено рядом с  центром города. +1 [ICON_AMENITIES] довольство и +1 [ICON_CULTURE] культура, если расположено рядом с [ICON_DISTRICT_ENTERTAINMENT] развлекательным комплексом.[NEWLINE][NEWLINE]Дополнительное +1 [ICON_AMENITIES] довольство после открытия социального института "[COLOR:212,115,212,255]Гильдии[ENDCOLOR]". +1 [ICON_GOLD] золота и +1 [ICON_CULTURE] культуры после открытия социального института "[COLOR:212,115,212,255]Просвещение[ENDCOLOR]". +1 [ICON_FOOD] пищи и +1 [ICON_PRODUCTION] производства после изучения технологии «[COLOR_FLOAT_SCIENCE]Индустриализация[ENDCOLOR]». +1 [ICON_HOUSING] Жилья после открытия социального института "[COLOR:212,115,212,255]Глобализация[ENDCOLOR]". Дает [ICON_TOURISM] туризм после открытия [COLOR_FLOAT_SCIENCE]Полёта[ENDCOLOR].[NEWLINE][NEWLINE]Не может быть построено на клетках пустыни и пустынных холмов. Одно улучшение на город. Клетка с полем для гольфа не может быть передана другому городу.</Text>
         </Replace>
 
         <!-- == SCYTHIA Скифия == -->
@@ -1898,10 +1898,10 @@
             <Text>Столбчатая гробница</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_SUK_PILLAR_TOMB_DESCRIPTION" Language="ru_RU">
-            <Text>+1 [ICON_CULTURE] культуры, +1 лояльности. Если лояльность города уже на максимуме, то дает +1 [icon_culture] культуры.[NEWLINE][NEWLINE]Каждый международный [ICON_TRADEROUTE] торговый путь из этого города получает +2 [ICON_GOLD] золота и +1 [ICON_SCIENCE] науки за каждые два [ICON_DISTRICT] района находящиеся в пределах 2 клеток от [ICON_DISTRICT_CITYCENTER] центра города (максимум для 4 [ICON_DISTRICT] районов).</Text>
+            <Text>+1 [ICON_CULTURE] культуры, +1 лояльности. Если лояльность города уже на максимуме, то дает +1 [icon_culture] культуры.[NEWLINE][NEWLINE]Каждый международный [ICON_TRADEROUTE] торговый путь из этого города получает +2 [ICON_GOLD] золота и +1 [ICON_SCIENCE] науки за каждые два [ICON_DISTRICT] района находящиеся в пределах 2 клеток от  центра города (максимум для 4 [ICON_DISTRICT] районов).</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_SUK_PILLAR_TOMB_XP1_DESCRIPTION" Language="ru_RU">
-            <Text>+1 [ICON_CULTURE] культуры, +1 лояльности. Если лояльность города уже на максимуме, то дает +1 [icon_culture] культуры.[NEWLINE][NEWLINE]Каждый международный [ICON_TRADEROUTE] торговый путь из этого города получает +2 [ICON_GOLD] золота и +1 [ICON_SCIENCE] науки за каждые два [ICON_DISTRICT] района находящиеся в пределах 2 клеток от [ICON_DISTRICT_CITYCENTER] центра города (максимум для 4 [ICON_DISTRICT] районов).</Text>
+            <Text>+1 [ICON_CULTURE] культуры, +1 лояльности. Если лояльность города уже на максимуме, то дает +1 [icon_culture] культуры.[NEWLINE][NEWLINE]Каждый международный [ICON_TRADEROUTE] торговый путь из этого города получает +2 [ICON_GOLD] золота и +1 [ICON_SCIENCE] науки за каждые два [ICON_DISTRICT] района находящиеся в пределах 2 клеток от  центра города (максимум для 4 [ICON_DISTRICT] районов).</Text>
         </Replace>
 
         <!-- TAINO - Таино -->
@@ -2072,7 +2072,7 @@
             <Text>Вершина мира</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_DHARMA_KINGS_DESCRIPTION_XP2" Language="ru_RU">
-            <Text>Жители могут обрабатывать клетки гор. Горные клетки получают доход от районов в пределах 2 клеток: +2 [Icon_Food] Пищи от [ICON_DISTRICT_CITYCENTER] центра города, +1 от остальных районов (от имеющих бонус соседства, например [ICON_DISTRICT_CAMPUS] Кампус, [ICON_DISTRICT_INDUSTRIAL_ZONE] Промышленная зона и т.д.). [NEWLINE]Может покупать здания за веру в районах рядом с горами во всех районах, кроме [ICON_DISTRICT] Правительственной площади. Города с губернатором получают +5% [ICON_FAITH] веры за каждое повышение губернатора.[NEWLINE][ICON_BULLET]Привязка: Т3 Горы (все кроме пустынных).</Text>
+            <Text>Жители могут обрабатывать клетки гор. Горные клетки получают доход от районов в пределах 2 клеток: +2 [Icon_Food] Пищи от  центра города, +1 от остальных районов (от имеющих бонус соседства, например [ICON_DISTRICT_CAMPUS] Кампус, [ICON_DISTRICT_INDUSTRIAL_ZONE] Промышленная зона и т.д.). [NEWLINE]Может покупать здания за веру в районах рядом с горами во всех районах, кроме [ICON_DISTRICT] Правительственной площади. Города с губернатором получают +5% [ICON_FAITH] веры за каждое повышение губернатора.[NEWLINE][ICON_BULLET]Привязка: Т3 Горы (все кроме пустынных).</Text>
         </Replace>
         <!-- Leader Трисонг Децэн -->
         <Replace Tag="LOC_LEADER_SUK_TRISONG_DETSEN_NAME" Language="ru_RU">
@@ -2133,7 +2133,7 @@
             <Text>Охотник на гренландских китов</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_CIVILIZATION_LIME_THULE_HUNTING_BOWHEAD_DESCRIPTION" Language="ru_RU">
-            <Text>Рабочие могут создавать ресурс [ICON_RESOURCE_WHALES] китов, расходуя 1 население в городе.[NEWLINE]Клетки тундры рядом с Охотничим домом получают +1 [ICON_FOOD] пищи, за пределом [ICON_DISTRICT_CITYCENTER] центра города получают дополнительную пищу после открытия [COLOR_FLOAT_SCIENCE]мореходства[ENDCOLOR], +2 [ICON_FOOD] пищи если это снег.[NEWLINE]Рыбацкие суда и лагеря рядом с охотничим домом получают +1 [ICON_FOOD] пищу и +1 [ICON_PRODUCTION] производство.</Text>
+            <Text>Рабочие могут создавать ресурс [ICON_RESOURCE_WHALES] китов, расходуя 1 население в городе.[NEWLINE]Клетки тундры рядом с Охотничим домом получают +1 [ICON_FOOD] пищи, за пределом  центра города получают дополнительную пищу после открытия [COLOR_FLOAT_SCIENCE]мореходства[ENDCOLOR], +2 [ICON_FOOD] пищи если это снег.[NEWLINE]Рыбацкие суда и лагеря рядом с охотничим домом получают +1 [ICON_FOOD] пищу и +1 [ICON_PRODUCTION] производство.</Text>
         </Replace>
         <!-- Civilization ability -->
         <Replace Tag="LOC_TRAIT_LEADER_LIME_THULE_DAVE_HEART_NOT_STONE_NAME" Language="ru_RU">
@@ -2184,7 +2184,7 @@
         </Replace>
         <!-- = unique district Тань = -->
         <Replace Tag="LOC_DISTRICT_THANH_DESCRIPTION" Language="ru_RU">
-            <Text>Уникальный район Вьетнама, заменяющий [ICON_DISTRICT_ENCAMPMENT] военный лагерь. +2 [ICON_CULTURE] культуры за соседство с другими районами. После изучения [COLOR_FLOAT_SCIENCE]Авиации[ENDCOLOR] [ICON_TOURISM] туризм равный [ICON_CULTURE] культуре. Район не требует населения, дешевле в постройке, не может быть построен рядом с [ICON_DISTRICT_CITYCENTER] центром города, не производит [ICON_GreatPerson] очки великих людей, не является специализированным районом.[NEWLINE]Активирует культурный захват.</Text>
+            <Text>Уникальный район Вьетнама, заменяющий [ICON_DISTRICT_ENCAMPMENT] военный лагерь. +2 [ICON_CULTURE] культуры за соседство с другими районами. После изучения [COLOR_FLOAT_SCIENCE]Авиации[ENDCOLOR] [ICON_TOURISM] туризм равный [ICON_CULTURE] культуре. Район не требует населения, дешевле в постройке, не может быть построен рядом с  центром города, не производит [ICON_GreatPerson] очки великих людей, не является специализированным районом.[NEWLINE]Активирует культурный захват.</Text>
         </Replace>
 
         <!-- == ZULU Зулусы == -->
@@ -6641,7 +6641,7 @@
             <Text>+25% к [ICON_Production] производству всех боевых юнитов в этом городе, если он принадлежит Османам. Если работает в [ICON_Capital] столице государства-союзника, то приносит дополнительно 0,5 очка союза за ход.</Text>
         </Replace>
         <Replace Tag="LOC_GOVERNOR_PROMOTION_CAPOU_AGHA_DESCRIPTION" Language="ru_RU">
-            <Text>Ваши юниты в радиусе 10 клеток от [ICON_DISTRICT_CITYCENTER] центра города получают +1 [ICON_Movement] очко перемещения. Все дружественные юниты в бою на территории города получают +3 [ICON_Strength] к боевой мощи.</Text>
+            <Text>Ваши юниты в радиусе 10 клеток от  центра города получают +1 [ICON_Movement] очко перемещения. Все дружественные юниты в бою на территории города получают +3 [ICON_Strength] к боевой мощи.</Text>
         </Replace>
         <Replace Tag="LOC_GOVERNOR_PROMOTION_SERASKER_DESCRIPTION" Language="ru_RU">
             <Text>Ваши боевые юниты в радиусе 10 клеток от города получают +10 к [ICON_Strength] боевой мощи при атаке укреплённых районов.</Text>
@@ -6688,7 +6688,7 @@
             <Text>Удар лапы ягуара</Text>
         </Replace>
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_FALL_DESC" Language="ru_RU">
-            <Text>+30% к [ICON_PRODUCTION] производству зданий в [ICON_DISTRICT_COMMERCIAL_HUB] центрах коммерции, [ICON_DISTRICT_HARBOR] гаванях и [ICON_DISTRICT_CITYCENTER] центрах городов в радиусе 20 клеток.</Text>
+            <Text>+30% к [ICON_PRODUCTION] производству зданий в [ICON_DISTRICT_COMMERCIAL_HUB] центрах коммерции, [ICON_DISTRICT_HARBOR] гаванях и  центрах городов в радиусе 20 клеток.</Text>
         </Replace>
 
         <Replace Tag="LOC_GOV_PROMO_LIME_TEO_OWL_EMISSARY_EXPEDITION_NAME" Language="ru_RU"> <!-- R1 -->
@@ -6773,7 +6773,7 @@
         </Replace>
         <!-- == Lady of the Reeds and Marshes - Госпожа тростника и топей == -->
         <Replace Tag="LOC_BELIEF_LADY_OF_THE_REEDS_AND_MARSHES_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>+1 [ICON_Production] производства на болотах и оазисах, а также на обработанных клетках поймы (включая [ICON_DISTRICT_CITYCENTER] центр города на таких клетках).</Text>
+            <Text>+1 [ICON_Production] производства на болотах и оазисах, а также на обработанных клетках поймы (включая  центр города на таких клетках).</Text>
         </Replace>
         <!-- == Sacred Path - Священный путь == -->
         <Replace Tag="LOC_BELIEF_SACRED_PATH_DESCRIPTION" Language="ru_RU">
@@ -6802,7 +6802,7 @@
         </Replace>
         <!-- == Earth Goddess - Богиня земли == -->
         <Replace Tag="LOC_BELIEF_EARTH_GODDESS_EXPANSION2_DESCRIPTION" Language="ru_RU">
-            <Text>+1 вера [ICON_Faith] на всех клетках с престижем Притягивающий и выше, кроме [ICON_DISTRICT_CITYCENTER] центра города.</Text>
+            <Text>+1 вера [ICON_Faith] на всех клетках с престижем Притягивающий и выше, кроме  центра города.</Text>
         </Replace>
         <!-- == Богиня охоты - Goddess of the Hunt == -->
         <Replace Tag="LOC_BELIEF_GODDESS_OF_THE_HUNT_DESCRIPTION" Language="ru_RU">
@@ -7248,7 +7248,7 @@
             <Text>+20% [ICON_Culture] культуры в этом городе. 1 бесплатное [ICON_CivicBoosted] вдохновение Эпохи атома. Можно построить только на ровном участке, рядом с [ICON_DISTRICT_THEATER] театральной площадью.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_ST_BASILS_CATHEDRAL_DESCRIPTION" Language="ru_RU">
-            <Text>Дает 1 [ICON_GreatWork_Relic] реликвию и 3 [ICON_GreatWork_Relic] ячейки для реликвий. +100% [ICON_Tourism] религиозного туризма в этом городе. +1 [ICON_Food] пищи, +1 [ICON_Production] производства, и +1 [ICON_Culture] культуры на всех клетках тундры в этом городе.[NEWLINE][NEWLINE]Можно построить только рядом с [ICON_DISTRICT_CITYCENTER] центром города.</Text>
+            <Text>Дает 1 [ICON_GreatWork_Relic] реликвию и 3 [ICON_GreatWork_Relic] ячейки для реликвий. +100% [ICON_Tourism] религиозного туризма в этом городе. +1 [ICON_Food] пищи, +1 [ICON_Production] производства, и +1 [ICON_Culture] культуры на всех клетках тундры в этом городе.[NEWLINE][NEWLINE]Можно построить только рядом с  центром города.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_CRISTO_REDENTOR_DESCRIPTION" Language="ru_RU">
             <Text>Дает 1 [ICON_GreatWork_Relic] реликвию. [ICON_Tourism] Туризм от [ICON_GreatWork_Relic] реликвий и [ICON_DISTRICT_HOLYSITE] священных мест не уменьшается из-за цивилизаций, открывших соц. институт «[COLOR:212,115,212,255]Просвещение[ENDCOLOR]». +100% [ICON_Tourism] туризма от морских курортов вашей цивилизации.[NEWLINE][NEWLINE]Можно построить только на холмах.</Text>
@@ -7266,7 +7266,7 @@
             <Text>+2 ячейки шедевра (любого типа).[NEWLINE]+1 [ICON_ENVOY] посол после постройки чуда света – в том числе Ападаны – в этом городе.[NEWLINE][NEWLINE]Можно построить только рядом с Вашей [ICON_CAPITAL] столицей.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_EIFFEL_TOWER_DESCRIPTION" Language="ru_RU">
-            <Text>Все клетки земель вашей цивилизации получают +2 к престижу. Снижает влияние иностранного туризма на вашу цивилизацию на 25%. Можно построить только на ровном участке, рядом с [ICON_DISTRICT_CITYCENTER] городским центром.</Text>
+            <Text>Все клетки земель вашей цивилизации получают +2 к престижу. Снижает влияние иностранного туризма на вашу цивилизацию на 25%. Можно построить только на ровном участке, рядом с  городским центром.</Text>
         </Replace>
         <Replace Tag="LOC_BUILDING_VENETIAN_ARSENAL_DESCRIPTION" Language="ru_RU">
             <Text>+75% [ICON_Production] производства при создании морских юнитов.[NEWLINE][NEWLINE]Можно построить только на клетке побережья рядом с [ICON_DISTRICT_INDUSTRIAL_ZONE] промышленной зоной.</Text>
@@ -9258,7 +9258,7 @@
             <Text>[COLOR:47,216,92]Повышенная доходность[NEWLINE]центров городов[ENDCOLOR]</Text>
         </Replace>
         <Replace Tag="BBCC_SETTING_DESC" Language="ru_RU">
-            <Text>На какие [ICON_DISTRICT_CITYCENTER] центры городов должна влиять эта настройка?</Text>
+            <Text>На какие  центры городов должна влиять эта настройка?</Text>
         </Replace>
         <Replace Tag="LOC_BBG_FRONT_BBCC_SETTING_M1_NAME" Language="ru_RU">
             <Text>Отключено</Text>
@@ -9289,19 +9289,19 @@
             <Text>Standard</Text>
         </Replace>
         <Replace Tag="LOC_BBG_FRONT_BBCC_SETTING_YIELD_0_DESC" Language="ru_RU">
-            <Text>Гарантирует +2 [ICON_FOOD] и +2 [ICON_PRODUCTION], если [ICON_DISTRICT_CITYCENTER] центр города не находится на ресурсе (Кроме [ICON_RESOURCE_WHEAT] пшеницы и [ICON_RESOURCE_STONE] камня на плоской клетке).</Text>
+            <Text>Гарантирует +2 [ICON_FOOD] и +2 [ICON_PRODUCTION], если  центр города не находится на ресурсе (Кроме [ICON_RESOURCE_WHEAT] пшеницы и [ICON_RESOURCE_STONE] камня на плоской клетке).</Text>
         </Replace>
         <Replace Tag="LOC_BBG_FRONT_BBCC_SETTING_YIELD_1_NAME" Language="ru_RU">
             <Text>No RNG</Text>
         </Replace>
         <Replace Tag="LOC_BBG_FRONT_BBCC_SETTING_YIELD_1_DESC" Language="ru_RU">
-            <Text>Гарантирует +3 [ICON_FOOD] и +1 [ICON_PRODUCTION], если город расположен на ровной клетке.[NEWLINE]Гарантирует +2 [ICON_FOOD] и +2 [ICON_PRODUCTION], если город расположен на холме.[NEWLINE][ICON_DISTRICT_CITYCENTER] Центр города всегда получает ТОЛЬКО гарантированный доход (Если город находится на ресурсе, весь доход от ресурсов удаляется).</Text>
+            <Text>Гарантирует +3 [ICON_FOOD] и +1 [ICON_PRODUCTION], если город расположен на ровной клетке.[NEWLINE]Гарантирует +2 [ICON_FOOD] и +2 [ICON_PRODUCTION], если город расположен на холме.[NEWLINE] Центр города всегда получает ТОЛЬКО гарантированный доход (Если город находится на ресурсе, весь доход от ресурсов удаляется).</Text>
         </Replace>
         <Replace Tag="LOC_BBG_FRONT_BBCC_SETTING_YIELD_2_NAME" Language="ru_RU">
             <Text>Maximum</Text>
         </Replace>
         <Replace Tag="LOC_BBG_FRONT_BBCC_SETTING_YIELD_2_DESC" Language="ru_RU">
-            <Text>Гарантирует +3 [ICON_FOOD] и +1 [ICON_PRODUCTION], если город расположен на ровной клетке.[NEWLINE]Гарантирует +2 [ICON_FOOD] и +2 [ICON_PRODUCTION], если город расположен на холме.[NEWLINE][ICON_DISTRICT_CITYCENTER] Центр города получает максимальный доход между гарантированным доходом и базовым доходом клетки. (Например, при основании города на клетке холма с [ICON_RESOURCE_SHEEP] овцой 3[ICON_FOOD]/1[ICON_Production] [ICON_DISTRICT_CITYCENTER] центр города будет иметь 3[ICON_FOOD] от овцы (так как это больше, чем гарантированный доход в 2[ICON_FOOD]) и 2[ICON_Production] от гарантированного дохода (так как это больше [ICON_Production], чем приносит клетка с овцой))</Text>
+            <Text>Гарантирует +3 [ICON_FOOD] и +1 [ICON_PRODUCTION], если город расположен на ровной клетке.[NEWLINE]Гарантирует +2 [ICON_FOOD] и +2 [ICON_PRODUCTION], если город расположен на холме.[NEWLINE] Центр города получает максимальный доход между гарантированным доходом и базовым доходом клетки. (Например, при основании города на клетке холма с [ICON_RESOURCE_SHEEP] овцой 3[ICON_FOOD]/1[ICON_Production]  центр города будет иметь 3[ICON_FOOD] от овцы (так как это больше, чем гарантированный доход в 2[ICON_FOOD]) и 2[ICON_Production] от гарантированного дохода (так как это больше [ICON_Production], чем приносит клетка с овцой))</Text>
         </Replace>
         <Replace Tag="LOC_GAME_BBM_EXTRA_HILLS_NAME" Language="ru_RU">
             <Text>Дополнительные холмы</Text>
