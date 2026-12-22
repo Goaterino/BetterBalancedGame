@@ -99,15 +99,27 @@ INSERT OR IGNORE INTO TypeTags (Type, Tag) VALUES
 
 INSERT INTO UnitAbilities (UnitAbilityType, Name, Description) VALUES
     ('BBG_ABILITY_TEUTONIC_KNIGHT', 'LOC_BBG_ABILITY_TEUTONIC_KNIGHT_NAME', 'LOC_BBG_ABILITY_TEUTONIC_KNIGHT_DESC');
+-- 22/12/26 Fix: same structure as Crusade (JUST_WAR_COMBAT_BONUS). REQUIRES_UNIT_NEAR_ENEMY_RELIGIOUS_CITY needs the religion as owner,
+-- so the bonus is attached to the unit by the religion instead of being a condition on the unit ability.
+-- Given through every follower belief: a religion always has exactly one, so the bonus is never doubled (same as Kongo).
+-- The unit ability is only kept to display its description.
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_REQUIRES_UNIT_IS_TEUTONIC_KNIGHT', 'REQUIREMENT_UNIT_TYPE_MATCHES');
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_REQUIRES_UNIT_IS_TEUTONIC_KNIGHT', 'UnitType', 'UNIT_TEUTONIC_KNIGHT');
 INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
     ('BBG_TEUTONIC_KNIGHT_CRUSADE_REQSET', 'REQUIREMENTSET_TEST_ALL');
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_TEUTONIC_KNIGHT_CRUSADE_REQSET', 'BBG_REQUIRES_UNIT_IS_TEUTONIC_KNIGHT'),
+    ('BBG_TEUTONIC_KNIGHT_CRUSADE_REQSET', 'REQUIRES_PLAYER_FOUNDED_RELIGION'),
     ('BBG_TEUTONIC_KNIGHT_CRUSADE_REQSET', 'REQUIRES_UNIT_NEAR_ENEMY_RELIGIOUS_CITY');
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
-    ('BBG_TEUTONIC_KNIGHT_CRUSADE', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH', 'BBG_TEUTONIC_KNIGHT_CRUSADE_REQSET');
+    ('BBG_TEUTONIC_KNIGHT_CRUSADE', 'MODIFIER_ALL_UNITS_ATTACH_MODIFIER', 'BBG_TEUTONIC_KNIGHT_CRUSADE_REQSET'),
+    ('BBG_TEUTONIC_KNIGHT_CRUSADE_MODIFIER', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH', NULL);
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
-    ('BBG_TEUTONIC_KNIGHT_CRUSADE', 'Amount', 2);
+    ('BBG_TEUTONIC_KNIGHT_CRUSADE', 'ModifierId', 'BBG_TEUTONIC_KNIGHT_CRUSADE_MODIFIER'),
+    ('BBG_TEUTONIC_KNIGHT_CRUSADE_MODIFIER', 'Amount', 2);
 INSERT INTO ModifierStrings (ModifierId, Context, Text) VALUES
-    ('BBG_TEUTONIC_KNIGHT_CRUSADE', 'Preview', 'LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW');
-INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId) VALUES
-    ('BBG_ABILITY_TEUTONIC_KNIGHT', 'BBG_TEUTONIC_KNIGHT_CRUSADE');
+    ('BBG_TEUTONIC_KNIGHT_CRUSADE_MODIFIER', 'Preview', 'LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW');
+INSERT INTO BeliefModifiers (BeliefType, ModifierID)
+    SELECT BeliefType, 'BBG_TEUTONIC_KNIGHT_CRUSADE' FROM Beliefs WHERE BeliefClassType='BELIEF_CLASS_FOLLOWER';
