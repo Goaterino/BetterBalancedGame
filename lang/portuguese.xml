@@ -146,7 +146,7 @@
 		</Replace>
 		<!-- = unique unit = -->
 		<Replace Tag="LOC_UNIT_DIGGER_DESCRIPTION" Language="pt_BR">
-			<Text>Unidade de combate corpo a corpo da Era Moderna exclusiva da Austrália, substituindo a Infantaria.[NEWLINE][NEWLINE][ICON_STRENGTH] +3 de Força base. +10 de [ICON_STRENGTH] Força de combate em terrenos costeiros. +5 de [ICON_STRENGTH] Força de combate em território neutro ou estrangeiro.</Text>
+			<Text>Unidade de combate corpo a corpo da Era Moderna exclusiva da Austrália, substituindo a Infantaria.[NEWLINE][NEWLINE][ICON_STRENGTH] +3 de Força base. +5 de [ICON_STRENGTH] Força de combate em terrenos costeiros. +3 de [ICON_STRENGTH] Força de combate em território neutro ou estrangeiro.</Text>
 		</Replace>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_OUTBACK_STATION_DESCRIPTION" Language="pt_BR">
