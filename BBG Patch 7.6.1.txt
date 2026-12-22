@@ -5,6 +5,8 @@ Fixes
    * Ice Hockey Rink: the +2 Culture if adjacent to an Entertainment Complex was applied before Urbanization
 * Germany (Barbarossa)
    * Teutonic Knight: the +2 Combat Strength near an enemy city following your Religion now works like Crusade. You must have founded the Religion
+* Great People
+   * Subotai: the bonus Great General points of the Encampment and its buildings are now doubled by Pingala's Grants promotion
 * Mapuche
    * Chemamull: the +1 Food with Diplomatic Service was not applied
 * Persia

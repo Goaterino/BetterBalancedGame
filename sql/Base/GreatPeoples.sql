@@ -206,8 +206,9 @@ INSERT INTO GreatPersonIndividualBirthModifiers (GreatPersonIndividualType, Modi
     ('GREAT_PERSON_INDIVIDUAL_BBG_WALLENSTEIN', 'GREATPERSON_MOVEMENT_AOE_RENAISSANCE_LAND');
 
 -- Subotai : the Encampment and its buildings generate +100% Great General points (= their own base points added a second time)
+-- 22/12/26 Fix: points given to the district (same effect as Oracle) instead of the city, otherwise Pingala's Grants promotion does not double them
 INSERT INTO Modifiers (ModifierId, ModifierType, Permanent)
-    SELECT 'BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 1;
+    SELECT 'BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'MODIFIER_PLAYER_DISTRICT_ADJUST_GREAT_PERSON_POINTS', 1;
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'GreatPersonClassType', 'GREAT_PERSON_CLASS_GENERAL'),
     ('BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'Amount', 1);
@@ -215,7 +216,7 @@ INSERT INTO GreatPersonIndividualActionModifiers (GreatPersonIndividualType, Mod
     ('GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI', 'BBG_GREATPERSON_SUBOTAI_DISTRICT_GPP', 'GREAT_PERSON_ACTION_ATTACHMENT_TARGET_DISTRICT_IN_TILE');
 -- every building of the encampment (or of an encampment replacement) generating great general points
 INSERT INTO Modifiers (ModifierId, ModifierType, Permanent, SubjectRequirementSetId)
-    SELECT 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'MODIFIER_SINGLE_CITY_ADJUST_GREAT_PERSON_POINT', 1, 'BBG_UTILS_CITY_HAS_' || b.BuildingType
+    SELECT 'BBG_GREATPERSON_SUBOTAI_GPP_' || b.BuildingType, 'MODIFIER_PLAYER_DISTRICT_ADJUST_GREAT_PERSON_POINTS', 1, 'BBG_UTILS_CITY_HAS_' || b.BuildingType
     FROM Building_GreatPersonPoints g JOIN Buildings b ON b.BuildingType=g.BuildingType
     WHERE g.GreatPersonClassType='GREAT_PERSON_CLASS_GENERAL'
         AND (b.PrereqDistrict='DISTRICT_ENCAMPMENT' OR b.PrereqDistrict IN (SELECT CivUniqueDistrictType FROM DistrictReplaces WHERE ReplacesDistrictType='DISTRICT_ENCAMPMENT'));
