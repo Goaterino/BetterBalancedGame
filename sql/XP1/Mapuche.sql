@@ -96,5 +96,8 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_LAUTARO_ABILITY', 'BBG_LAUTARO_ENCAMPMENT_APPEAL_GIVER');
 
 -- 10/12/26 Chemamull +1 food with Diplomatic Service
+-- 21/12/26 Fix: a base row (0) is needed for this yield, otherwise the bonus yield is not applied
+INSERT OR IGNORE INTO Improvement_YieldChanges (ImprovementType, YieldType, YieldChange) VALUES
+    ('IMPROVEMENT_CHEMAMULL', 'YIELD_FOOD', 0);
 INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqCivic) VALUES
     (26102, 'IMPROVEMENT_CHEMAMULL', 'YIELD_FOOD', 1, 'CIVIC_DIPLOMATIC_SERVICE');

@@ -154,6 +154,10 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
 -- 10/12/26 Recon units +50% -> +75% xp
 UPDATE ModifierArguments SET Value=75 WHERE ModifierId='BBG_SCOTLAND_XP_RECON_MODIFIER' AND Name='Amount';
 -- 10/12/26 Golf Courses +1 food and +1 production with Industrialization
+-- 21/12/26 Fix: a base row (0) is needed for these yields, otherwise the bonus yields are not applied
+INSERT OR IGNORE INTO Improvement_YieldChanges (ImprovementType, YieldType, YieldChange) VALUES
+    ('IMPROVEMENT_GOLF_COURSE', 'YIELD_FOOD', 0),
+    ('IMPROVEMENT_GOLF_COURSE', 'YIELD_PRODUCTION', 0);
 INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqTech) VALUES
     (26103, 'IMPROVEMENT_GOLF_COURSE', 'YIELD_FOOD', 1, 'TECH_INDUSTRIALIZATION');
 INSERT INTO Improvement_BonusYieldChanges (Id, ImprovementType, YieldType, BonusYieldChange, PrereqTech) VALUES
