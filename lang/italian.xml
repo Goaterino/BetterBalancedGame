@@ -2519,7 +2519,7 @@
 			<Text>Fornisce +3 [ICON_TOURISM] Turismo.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_STADIUM_EXPANSION1_DESCRIPTION" Language="it_IT">
-			<Text>Il bonus all'[ICON_AMENITIES] Attrattiva si estende a ogni Centro cittadino entro 6 caselle. Questo bonus si applica una sola volta a ogni città: la presenza di più copie di quest'edificio entro 6 caselle da un Centro cittadino non fornisce bonus aggiuntivi. +6 [ICON_Tourism] Turismo se la [ICON_CITIZEN] Popolazione di questa città è pari o superiore a 10; diventa +15 [ICON_Tourism] Turismo quando è pari o superiore a 20.</Text>
+			<Text>Il bonus all'[ICON_AMENITIES] Attrattiva si estende a ogni Centro cittadino entro 6 caselle. Questo bonus si applica una sola volta a ogni città: la presenza di più copie di quest'edificio entro 6 caselle da un Centro cittadino non fornisce bonus aggiuntivi. +6 [ICON_Tourism] Turismo (+15 se la città è alimentata da [ICON_POWER] Energia).</Text>
 		</Replace>
 		<!-- == Government Plaza Buildings == -->
 		<Replace Tag="LOC_BUILDING_GOV_TALL_DESCRIPTION" Language="it_IT">

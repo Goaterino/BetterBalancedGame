@@ -2016,7 +2016,7 @@
 			<Text>Otorga +3 a Turismo [ICON_TOURISM].</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_STADIUM_EXPANSION1_DESCRIPTION" Language="es_ES">
-			<Text>Servicios [ICON_Amenities] extra se extienden a cada centro de ciudad dentro de 6 casillas. Este bonus se aplica una vez sola a la ciudad, y varias copias de este edificio dentro de 6 casillas del centro de ciudad no otorgan servicios adicionales. +6 a Turismo [ICON_Tourism] si la Población [ICON_CITIZEN] es 10 o mayor y +15 a Turismo [ICON_Tourism] si la Población [ICON_CITIZEN] es 20 o mayor.</Text>
+			<Text>Servicios [ICON_Amenities] extra se extienden a cada centro de ciudad dentro de 6 casillas. Este bonus se aplica una vez sola a la ciudad, y varias copias de este edificio dentro de 6 casillas del centro de ciudad no otorgan servicios adicionales. +6 a Turismo [ICON_Tourism] (+15 si la ciudad recibe Energía [ICON_POWER]).</Text>
 		</Replace>
 		<!-- == Government Plaza Buildings == -->
 		<Replace Tag="LOC_BUILDING_GOV_TALL_DESCRIPTION" Language="es_ES">

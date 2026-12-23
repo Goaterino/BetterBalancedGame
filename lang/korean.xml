@@ -2635,7 +2635,7 @@
 			<Text>[ICON_TOURISM] 관광 +3을 제공합니다.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_STADIUM_EXPANSION1_DESCRIPTION" Language="ko_KR">
-			<Text>6타일 이내의 각 도심부가 [ICON_AMENITIES] 쾌적도 보너스를 받습니다. 이 보너스는 한 도시에 1회만 적용되며, 도심부 6타일 이내에 이 건물 여러 개가 건설되어도 추가 보너스를 제공하지 않습니다. 도시 [ICON_CITIZEN] 인구가 10 이상이면 [ICON_TOURISM] 관광 +6, 20 이상이면 [ICON_TOURISM] 관광 +15를 제공합니다.</Text>
+			<Text>6타일 이내의 각 도심부가 [ICON_AMENITIES] 쾌적도 보너스를 받습니다. 이 보너스는 한 도시에 1회만 적용되며, 도심부 6타일 이내에 이 건물 여러 개가 건설되어도 추가 보너스를 제공하지 않습니다. [ICON_TOURISM] 관광 +6 (도시에 [ICON_POWER] 전력이 공급되면 +15).</Text>
 		</Replace>
 		<!-- == Government Plaza Buildings == -->
 		<Replace Tag="LOC_BUILDING_GOV_TALL_DESCRIPTION" Language="ko_KR">

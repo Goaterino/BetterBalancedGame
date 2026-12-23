@@ -4094,7 +4094,7 @@
 			<Text>+3 [ICON_TOURISM] Tourismus.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_STADIUM_EXPANSION1_DESCRIPTION" Language="de_DE">
-			<Text>Bonus [ICON_AMENITIES] Annehmlichkeiten erstrecken sich auf jedes [ICON_DISTRICT_CITY_CENTER] Stadtzentrum-Bezirk innerhalb von 6 Feldern. Dieser Bonus gilt einmalig für eine [ICON_DISTRICT_CITY_CENTER] Stadt, und mehrere Kopien dieses [ICON_BUILDINGS] Gebäudes innerhalb von 6 Feldern eines [ICON_DISTRICT_CITY_CENTER] Stadtzentrum-Bezirks bieten keine zusätzlichen Boni. +6 [ICON_TOURISM] Tourismus, wenn die Anzahl an [ICON_CITIZEN] Bürgern in der [ICON_DISTRICT_CITY_CENTER] Stadt 10 oder mehr beträgt und +15 [ICON_TOURISM] Tourismus, wenn die Anzahl an [ICON_CITIZEN] Bürgern in der [ICON_DISTRICT_CITY_CENTER] Stadt 20 oder mehr beträgt.</Text>
+			<Text>Bonus [ICON_AMENITIES] Annehmlichkeiten erstrecken sich auf jedes [ICON_DISTRICT_CITY_CENTER] Stadtzentrum-Bezirk innerhalb von 6 Feldern. Dieser Bonus gilt einmalig für eine [ICON_DISTRICT_CITY_CENTER] Stadt, und mehrere Kopien dieses [ICON_BUILDINGS] Gebäudes innerhalb von 6 Feldern eines [ICON_DISTRICT_CITY_CENTER] Stadtzentrum-Bezirks bieten keine zusätzlichen Boni. +6 [ICON_TOURISM] Tourismus (+15, wenn die [ICON_DISTRICT_CITY_CENTER] Stadt mit [ICON_POWER] Energie versorgt ist).</Text>
 		</Replace>
 		
 		<!-- == WATER PARK BUILDINGS - WASSERPARK GEBÄUDE == -->
