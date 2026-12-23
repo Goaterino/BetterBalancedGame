@@ -1124,7 +1124,7 @@
 				<LoadOrder>20000</LoadOrder>
 			</Properties>
 			<Criteria>SVSetting_2</Criteria>
-			<Criteria>xp2</Criteria>
+			<Criteria>XP2</Criteria>
 			<File>sql/victories/new_bbg_sv_2.sql</File>
 		</UpdateDatabase>
 		<UpdateDatabase id="VictoryScienceSetting_1">
@@ -1132,7 +1132,7 @@
 				<LoadOrder>20000</LoadOrder>
 			</Properties>
 			<Criteria>SVSetting_1</Criteria>
-			<Criteria>xp2</Criteria>
+			<Criteria>XP2</Criteria>
 			<File>sql/victories/new_bbg_sv_1.sql</File>
 		</UpdateDatabase>
 		<UpdateDatabase id="VictoryDiploSetting_2">
@@ -1140,7 +1140,7 @@
 				<LoadOrder>20000</LoadOrder>
 			</Properties>
 			<Criteria>DVSetting_2</Criteria>
-			<Criteria>xp2</Criteria>
+			<Criteria>XP2</Criteria>
 			<File>sql/victories/new_bbg_dv_2.sql</File>
 		</UpdateDatabase>
 		<UpdateDatabase id="VictoryDiploSetting_1">
@@ -1148,7 +1148,7 @@
 				<LoadOrder>20000</LoadOrder>
 			</Properties>
 			<Criteria>DVSetting_1</Criteria>
-			<Criteria>xp2</Criteria>
+			<Criteria>XP2</Criteria>
 			<File>sql/victories/new_bbg_dv_1.sql</File>
 		</UpdateDatabase>
 		<UpdateDatabase id="VictoryReligiousSetting_2">
