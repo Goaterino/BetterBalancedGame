@@ -448,3 +448,33 @@ Non listées : 7 variantes sans Gathering Storm (Armagh, Monastère, Acropole, �
 
 - **EN** : Mars Base project
 - **FR** : Projet de base martienne
+
+### 90. `LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME`
+
+- **EN** : Tribal Village
+- **FR** : Village tribal
+
+### 91. `LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC`
+
+- **EN** : -2 build charges (Builder from a tribal village).
+- **FR** : Charges de construction -2 (bâtisseur issu d'un village tribal).
+
+### 92. `LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME`
+
+- **EN** : Tribal Village
+- **FR** : Village tribal
+
+### 93. `LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC`
+
+- **EN** : -1 build charge (Builder from a tribal village).
+- **FR** : Charge de construction -1 (bâtisseur issu d'un village tribal).
+
+### 94. `LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION`
+
+- **EN** : You receive a Builder with 1 base build charge. It does not increase the cost of your next Builders.
+- **FR** : Vous recevez un bâtisseur avec 1 charge de construction de base. Il n'augmente pas le coût des bâtisseurs suivants.
+
+### 95. `LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION`
+
+- **EN** : You receive a Builder with 2 base build charges. It does not increase the cost of your next Builders.
+- **FR** : Vous recevez un bâtisseur avec 2 charges de construction de base. Il n'augmente pas le coût des bâtisseurs suivants.

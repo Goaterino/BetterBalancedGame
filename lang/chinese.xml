@@ -4020,6 +4020,24 @@
         <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="zh_Hans_CN">
         	<Text>劳动力-1（由布狄卡提供）。</Text>
         </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="zh_Hans_CN">
+        	<Text>部落村庄</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="zh_Hans_CN">
+        	<Text>劳动力-2（来自部落村庄的建造者）。</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="zh_Hans_CN">
+        	<Text>部落村庄</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="zh_Hans_CN">
+        	<Text>劳动力-1（来自部落村庄的建造者）。</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="zh_Hans_CN">
+        	<Text>您获得1个拥有1点基础劳动力的建造者。不会提高后续建造者的成本。</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="zh_Hans_CN">
+        	<Text>您获得1个拥有2点基础劳动力的建造者。不会提高后续建造者的成本。</Text>
+        </Replace>
         <Replace Tag="LOC_BUILDING_PORCELAIN_TOWER_QUOTE" Language="zh_Hans_CN">
             <Text>“平原中央矗立着一座高耸的塔楼，即瓷塔；其造价与工艺之精巧，远胜中国其他一切工艺品。中国人借此向世人展现了其古代工匠非凡的创造才能。” ——让·尼霍夫</Text>
         </Replace>

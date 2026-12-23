@@ -7061,6 +7061,24 @@
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="ja_JP">
 			<Text>建設チャージ-1（ブーディカによって付与）。</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="ja_JP">
+			<Text>原住民の集落</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="ja_JP">
+			<Text>建設チャージ-2（原住民の集落で得た労働者）。</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="ja_JP">
+			<Text>原住民の集落</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="ja_JP">
+			<Text>建設チャージ-1（原住民の集落で得た労働者）。</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="ja_JP">
+			<Text>基本建設チャージ1の労働者を得た。次の労働者のコストは増加しない。</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="ja_JP">
+			<Text>基本建設チャージ2の労働者を得た。次の労働者のコストは増加しない。</Text>
+		</Replace>
 		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="ja_JP">
 			<Text>攻撃後に移動が可能。支配領域を無視する。</Text>
 		</Replace>

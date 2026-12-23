@@ -4447,6 +4447,102 @@ function OnGreatPersonActivatedBoudicaEngineer(iPlayerID, iUnitID, iGPIndividual
 	end
 end
 
+-- 23/12/26 small and medium builder goody huts (Base/base.sql : the hut modifier adds 1 to the Marker property instead of granting the unit)
+-- The builder is created here so that it does not raise the cost of the next builders. The Given property counts the builders already created.
+-- The marker may be set before or after UnitTriggerGoodyHut : it is checked in this event, then at the start of each turn.
+-- The Plots property keeps the plots of the huts waiting for their builder. Everything is a player property so it survives reloads.
+local tBBGGoodyBuilders = {
+	{ SubType = "BBG_GOODYHUT_SMALL_BUILDER", Marker = "BBG_GOODY_SMALL_BUILDER", Given = "BBG_GOODY_SMALL_BUILDER_GIVEN", Plots = "BBG_GOODY_SMALL_BUILDER_PLOTS", Ability = "BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES" },
+	{ SubType = "BBG_GOODYHUT_MEDIUM_BUILDER", Marker = "BBG_GOODY_MEDIUM_BUILDER", Given = "BBG_GOODY_MEDIUM_BUILDER_GIVEN", Plots = "BBG_GOODY_MEDIUM_BUILDER_PLOTS", Ability = "BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES" }
+}
+
+-- Closest city to the hut (lowest city ID if tied), the capital if the hut plot is unknown
+function BBGGetGoodyBuilderCity(pPlayer, iHutPlot)
+	local pHutPlot = nil
+	if iHutPlot ~= nil then
+		pHutPlot = Map.GetPlotByIndex(iHutPlot)
+	end
+	if pHutPlot == nil then
+		return pPlayer:GetCities():GetCapitalCity()
+	end
+	local pBestCity = nil
+	local iBestDistance = nil
+	for _, pCity in pPlayer:GetCities():Members() do
+		local iDistance = Map.GetPlotDistance(pHutPlot:GetX(), pHutPlot:GetY(), pCity:GetX(), pCity:GetY())
+		if pBestCity == nil or iDistance < iBestDistance or (iDistance == iBestDistance and pCity:GetID() < pBestCity:GetID()) then
+			pBestCity = pCity
+			iBestDistance = iDistance
+		end
+	end
+	return pBestCity
+end
+
+-- Always in the City Center, even if there is already a civilian unit (stacking is accepted)
+function BBGCreateGoodyBuilder(iPlayerID, tTier, iHutPlot)
+	local pCity = BBGGetGoodyBuilderCity(Players[iPlayerID], iHutPlot)
+	if pCity == nil then
+		return false
+	end
+	local pUnit = UnitManager.InitUnit(iPlayerID, "UNIT_BUILDER", pCity:GetX(), pCity:GetY())
+	if pUnit == nil then
+		return false
+	end
+	pUnit:GetAbility():ChangeAbilityCount(tTier.Ability, 1)
+	print("BBG - Goody hut builder", tTier.SubType, iPlayerID, pCity:GetX(), pCity:GetY())
+	return true
+end
+
+-- If the player has no city or the unit is not created, the builder is not counted as given and is retried at the start of the next turn
+function BBGGiveGoodyBuilders(iPlayerID)
+	local pPlayer = Players[iPlayerID]
+	for _, tTier in ipairs(tBBGGoodyBuilders) do
+		local nMarker = pPlayer:GetProperty(tTier.Marker) or 0
+		local nGiven = pPlayer:GetProperty(tTier.Given) or 0
+		while nGiven < nMarker do
+			local tPlots = pPlayer:GetProperty(tTier.Plots) or {}
+			if not BBGCreateGoodyBuilder(iPlayerID, tTier, tPlots[1]) then
+				break
+			end
+			nGiven = nGiven + 1
+			pPlayer:SetProperty(tTier.Given, nGiven)
+			if #tPlots > 0 then
+				table.remove(tPlots, 1)
+				pPlayer:SetProperty(tTier.Plots, tPlots)
+			end
+		end
+	end
+end
+
+-- The third parameter is the index of the hut subtype (used the same way in the Pirates and Red Death scenarios)
+function OnUnitTriggerGoodyHutBuilder(iPlayerID, iUnitID, iGoodyHutSubType)
+	local pPlayer = Players[iPlayerID]
+	if pPlayer == nil then
+		return
+	end
+	for _, tTier in ipairs(tBBGGoodyBuilders) do
+		local tSubType = GameInfo.GoodyHutSubTypes[tTier.SubType]
+		if tSubType ~= nil and tSubType.Index == iGoodyHutSubType then
+			local pUnit = UnitManager.GetUnit(iPlayerID, iUnitID)
+			local pPlot = nil
+			if pUnit ~= nil then
+				pPlot = Map.GetPlot(pUnit:GetX(), pUnit:GetY())
+			end
+			if pPlot ~= nil then
+				local tPlots = pPlayer:GetProperty(tTier.Plots) or {}
+				table.insert(tPlots, pPlot:GetIndex())
+				pPlayer:SetProperty(tTier.Plots, tPlots)
+			end
+		end
+	end
+	BBGGiveGoodyBuilders(iPlayerID)
+end
+
+function OnGameTurnStartedGoodyBuilders(iTurn)
+	for _, iPlayerID in ipairs(PlayerManager.GetAliveMajorIDs()) do
+		BBGGiveGoodyBuilders(iPlayerID)
+	end
+end
+
 function Initialize()
 	--print("BBG - Gameplay Script Launched")
 	local currentTurn = Game.GetCurrentGameTurn()
@@ -4475,6 +4571,8 @@ function Initialize()
 	GameEvents.CityConquered.Add(OnCityConqueredCaptureWarWeariness);
 	GameEvents.UnitCreated.Add(OnUnitCreatedBoudicaEngineer);
 	GameEvents.OnGreatPersonActivated.Add(OnGreatPersonActivatedBoudicaEngineer);
+	GameEvents.UnitTriggerGoodyHut.Add(OnUnitTriggerGoodyHutBuilder);
+	GameEvents.OnGameTurnStarted.Add(OnGameTurnStartedGoodyBuilders);
 	--print("BBG Barb Hooks Added")
 	--print("BBG Domination Victory Hook Added")
 	-- monk spread

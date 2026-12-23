@@ -4455,6 +4455,24 @@
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="it_IT">
 			<Text>-1 carica di costruzione (fornita da Budicca).</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="it_IT">
+			<Text>Villaggio tribale</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="it_IT">
+			<Text>-2 cariche di costruzione (Costruttore di un villaggio tribale).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="it_IT">
+			<Text>Villaggio tribale</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="it_IT">
+			<Text>-1 carica di costruzione (Costruttore di un villaggio tribale).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="it_IT">
+			<Text>Ricevi un Costruttore con 1 carica di costruzione di base. Non aumenta il costo dei Costruttori successivi.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="it_IT">
+			<Text>Ricevi un Costruttore con 2 cariche di costruzione di base. Non aumenta il costo dei Costruttori successivi.</Text>
+		</Replace>
 		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="it_IT">
 			<Text>Può muoversi dopo aver attaccato. Ignora la Zona di controllo.</Text>
 		</Replace>

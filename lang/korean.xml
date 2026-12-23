@@ -6173,6 +6173,24 @@
 	    <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="ko_KR">
 	    	<Text>건설 횟수 -1 (부디카 효과).</Text>
 	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="ko_KR">
+	    	<Text>부족 마을</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="ko_KR">
+	    	<Text>건설 횟수 -2 (부족 마을에서 얻은 건설자).</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="ko_KR">
+	    	<Text>부족 마을</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="ko_KR">
+	    	<Text>건설 횟수 -1 (부족 마을에서 얻은 건설자).</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="ko_KR">
+	    	<Text>기본 건설 횟수가 1회인 건설자를 획득하였습니다. 다음 건설자의 비용이 증가하지 않습니다.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="ko_KR">
+	    	<Text>기본 건설 횟수가 2회인 건설자를 획득하였습니다. 다음 건설자의 비용이 증가하지 않습니다.</Text>
+	    </Replace>
 	    <Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="ko_KR">
 	    	<Text>공격 후에 이동할 수 있습니다. 통제 지역을 무시합니다.</Text>
 	    </Replace>

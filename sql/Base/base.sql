@@ -283,7 +283,21 @@ UPDATE GoodyHutSubTypes SET Turn=62 WHERE ModifierID='GOODY_SCIENCE_GRANT_ONE_TE
 -- 02/01/26 Builder reverted to turn 1
 UPDATE GoodyHutSubTypes SET Turn=20 WHERE ModifierID='GOODY_SURVIVORS_ADD_POPULATION';
 -- 20/12/26 Builder delayed to turn 15 (online speed)
-UPDATE GoodyHutSubTypes SET Turn=30 WHERE ModifierID='GOODY_SURVIVORS_GRANT_BUILDER';
+-- 23/12/26 Builder split in 3 tiers (weight 35 -> 19/11/5): 1 charge from turn 1, 2 charges from turn 11, regular builder from turn 21 (online speed)
+-- Only the regular builder raises the cost of the next ones: a unit granted by a modifier does, a unit created by lua does not.
+-- So the small and medium tiers only add 1 to a player property, and bbg_script.lua creates the builder (charges: abilities in Base/Units.sql)
+UPDATE GoodyHutSubTypes SET Turn=42, Weight=5 WHERE ModifierID='GOODY_SURVIVORS_GRANT_BUILDER';
+INSERT INTO GoodyHutSubTypes (GoodyHut, SubTypeGoodyHut, Description, Weight, Turn, MinOneCity, RequiresUnit, ModifierID) VALUES
+    ('GOODYHUT_SURVIVORS', 'BBG_GOODYHUT_SMALL_BUILDER', 'LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION', 19, 0, 1, 1, 'BBG_GOODY_SURVIVORS_SMALL_BUILDER'),
+    ('GOODYHUT_SURVIVORS', 'BBG_GOODYHUT_MEDIUM_BUILDER', 'LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION', 11, 22, 1, 1, 'BBG_GOODY_SURVIVORS_MEDIUM_BUILDER');
+INSERT INTO Modifiers (ModifierId, ModifierType, RunOnce, Permanent) VALUES
+    ('BBG_GOODY_SURVIVORS_SMALL_BUILDER', 'MODIFIER_PLAYER_ADJUST_PROPERTY', 1, 1),
+    ('BBG_GOODY_SURVIVORS_MEDIUM_BUILDER', 'MODIFIER_PLAYER_ADJUST_PROPERTY', 1, 1);
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_GOODY_SURVIVORS_SMALL_BUILDER', 'Key', 'BBG_GOODY_SMALL_BUILDER'),
+    ('BBG_GOODY_SURVIVORS_SMALL_BUILDER', 'Amount', 1),
+    ('BBG_GOODY_SURVIVORS_MEDIUM_BUILDER', 'Key', 'BBG_GOODY_MEDIUM_BUILDER'),
+    ('BBG_GOODY_SURVIVORS_MEDIUM_BUILDER', 'Amount', 1);
 
 
 --=======================================================================

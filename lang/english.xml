@@ -4953,6 +4953,24 @@
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="en_US">
 			<Text>-1 build charge (granted by Boudica).</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="en_US">
+			<Text>Tribal Village</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="en_US">
+			<Text>-2 build charges (Builder from a tribal village).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="en_US">
+			<Text>Tribal Village</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="en_US">
+			<Text>-1 build charge (Builder from a tribal village).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="en_US">
+			<Text>You receive a Builder with 1 base build charge. It does not increase the cost of your next Builders.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="en_US">
+			<Text>You receive a Builder with 2 base build charges. It does not increase the cost of your next Builders.</Text>
+		</Replace>
 		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="en_US">
 			<Text>Can move after attacking. Ignores Zone of Control.</Text>
 		</Replace>

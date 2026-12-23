@@ -11130,6 +11130,24 @@
 	    <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="de_DE">
 	    	<Text>-1 Bau-Ladung (gewährt durch Boudicca).</Text>
 	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="de_DE">
+	    	<Text>Alte Ruinen</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="de_DE">
+	    	<Text>-2 Bau-Ladungen (Handwerker aus alten Ruinen).</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="de_DE">
+	    	<Text>Alte Ruinen</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="de_DE">
+	    	<Text>-1 Bau-Ladung (Handwerker aus alten Ruinen).</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="de_DE">
+	    	<Text>Ihr erhaltet einen Handwerker mit 1 Bau-Ladung (Grundwert). Er erhöht nicht die Kosten Eurer nächsten Handwerker.</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="de_DE">
+	    	<Text>Ihr erhaltet einen Handwerker mit 2 Bau-Ladungen (Grundwert). Er erhöht nicht die Kosten Eurer nächsten Handwerker.</Text>
+	    </Replace>
 		
 		<!-- = Diplo Text = -->
 		

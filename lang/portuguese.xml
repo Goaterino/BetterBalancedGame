@@ -7484,5 +7484,23 @@
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="pt_BR">
 			<Text>Carga de construção -1 (concedida por Boudica).</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="pt_BR">
+			<Text>Aldeia tribal</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="pt_BR">
+			<Text>Cargas de construção -2 (Construtor de uma aldeia tribal).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="pt_BR">
+			<Text>Aldeia tribal</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="pt_BR">
+			<Text>Carga de construção -1 (Construtor de uma aldeia tribal).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="pt_BR">
+			<Text>Você recebeu um Construtor com 1 carga de construção base. Ele não aumenta o custo dos próximos Construtores.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="pt_BR">
+			<Text>Você recebeu um Construtor com 2 cargas de construção base. Ele não aumenta o custo dos próximos Construtores.</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

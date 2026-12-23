@@ -8707,6 +8707,24 @@
         <Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="ru_RU">
             <Text>-1 [ICON_Charges] заряд строительства (Боудикка).</Text>
         </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="ru_RU">
+            <Text>Племенное поселение</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="ru_RU">
+            <Text>-2 [ICON_Charges] заряда строительства (Строители из племенного поселения).</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="ru_RU">
+            <Text>Племенное поселение</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="ru_RU">
+            <Text>-1 [ICON_Charges] заряд строительства (Строители из племенного поселения).</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="ru_RU">
+            <Text>Вы получаете Строителей с 1 базовым [ICON_Charges] зарядом строительства. Они не увеличивают стоимость следующих Строителей.</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="ru_RU">
+            <Text>Вы получаете Строителей с 2 базовыми [ICON_Charges] зарядами строительства. Они не увеличивают стоимость следующих Строителей.</Text>
+        </Replace>
         <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_BBG_SUBOTAI_NAME" Language="ru_RU">
             <Text>Субэдэй</Text>
         </Replace>

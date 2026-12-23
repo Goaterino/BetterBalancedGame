@@ -10910,6 +10910,24 @@
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="fr_FR">
 			<Text>Charge de construction -1 (octroyé par Boudica).</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="fr_FR">
+			<Text>Village tribal</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="fr_FR">
+			<Text>Charges de construction -2 (bâtisseur issu d'un village tribal).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="fr_FR">
+			<Text>Village tribal</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="fr_FR">
+			<Text>Charge de construction -1 (bâtisseur issu d'un village tribal).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="fr_FR">
+			<Text>Vous recevez un bâtisseur avec 1 charge de construction de base. Il n'augmente pas le coût des bâtisseurs suivants.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="fr_FR">
+			<Text>Vous recevez un bâtisseur avec 2 charges de construction de base. Il n'augmente pas le coût des bâtisseurs suivants.</Text>
+		</Replace>
 		<Replace Tag="LOC_ABILITY_SIEGE_RANGED_DEFENSE_NAME" Language="fr_FR">
 			<Text>Défense de siège</Text>
 		</Replace>

@@ -1351,6 +1351,24 @@
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="pl_PL">
 			<Text>-1 punkt potencjału budowlanego (zapewniony przez Budykę).</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="pl_PL">
+			<Text>Plemienna wioska</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="pl_PL">
+			<Text>-2 punkty potencjału budowlanego (Budowniczowie z plemiennej wioski).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="pl_PL">
+			<Text>Plemienna wioska</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="pl_PL">
+			<Text>-1 punkt potencjału budowlanego (Budowniczowie z plemiennej wioski).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="pl_PL">
+			<Text>Otrzymujesz Budowniczych z 1 bazowym punktem potencjału budowlanego. Nie zwiększają oni kosztu kolejnych Budowniczych.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="pl_PL">
+			<Text>Otrzymujesz Budowniczych z 2 bazowymi punktami potencjału budowlanego. Nie zwiększają oni kosztu kolejnych Budowniczych.</Text>
+		</Replace>
 		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="pl_PL">
 			<Text>Możliwość wykonania ruchu po ataku. Ignoruje strefę kontroli.</Text>
 		</Replace>

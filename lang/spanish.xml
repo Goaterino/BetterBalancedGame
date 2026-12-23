@@ -3641,6 +3641,24 @@
 		<Replace Tag="LOC_BBG_ABILITY_BOUDICA_ENGINEER_CHARGES_DESC" Language="es_ES">
 			<Text>-1 carga de construcción (otorgada por Boadicea).</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_NAME" Language="es_ES">
+			<Text>Aldea tribal</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_SMALL_BUILDER_CHARGES_DESC" Language="es_ES">
+			<Text>-2 cargas de construcción (constructor de una aldea tribal).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_NAME" Language="es_ES">
+			<Text>Aldea tribal</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_GOODY_MEDIUM_BUILDER_CHARGES_DESC" Language="es_ES">
+			<Text>-1 carga de construcción (constructor de una aldea tribal).</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_SMALL_BUILDER_DESCRIPTION" Language="es_ES">
+			<Text>Recibes un constructor con 1 carga de construcción base. No aumenta el coste de tus próximos constructores.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_GOODYHUT_MEDIUM_BUILDER_DESCRIPTION" Language="es_ES">
+			<Text>Recibes un constructor con 2 cargas de construcción base. No aumenta el coste de tus próximos constructores.</Text>
+		</Replace>
 		<Replace Tag="LOC_PROMOTION_GUERRILLA_DESCRIPTION" Language="es_ES">
 			<Text>Puede moverse después de atacar. Ignora la Zona de control.</Text>
 		</Replace>
