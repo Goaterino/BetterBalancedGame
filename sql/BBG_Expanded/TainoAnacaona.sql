@@ -246,6 +246,10 @@ DELETE FROM Modifiers WHERE ModifierId='MODIFIER_CVS_TAINO_UU_DISABLE_SCOUT';
 INSERT INTO TypeTags (Type, Tag) VALUES
     ('UNIT_CVS_TAINO_UU', 'CLASS_MALUS_CITY_CENTER');
 
+-- 23/12/26 Discipline +1 sight : the Macana is a recon unit without the CLASS_RECON tag, so it could not receive the "ready" ability (see Base/Policies.sql)
+INSERT INTO TypeTags (Type, Tag) VALUES
+    ('BBG_DISCIPLINE_READY_ABILITY', 'CLASS_CVS_TAINO_UU');
+
 -- Macana like oki : 15 and +5 vs stronger units
 UPDATE Units SET Combat=15 WHERE UnitType='UNIT_CVS_TAINO_UU';
 -- 06/07/26 oligarchy rework 
