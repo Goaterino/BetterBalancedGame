@@ -4698,10 +4698,10 @@
 		<!-- == TRADE - COMMERCIALES == -->
 		<!-- = Bandar Brunei = -->
 		<Replace Tag="LOC_CIVILIZATION_JAKARTA_BONUS" Language="fr_FR">
-			<Text>[ICON_GOLD] Or +1 pour toutes les [ICON_TRADEROUTE] routes commerciales traversant ou arrivant à vos [ICON_TRADINGPOST] comptoirs commerciaux étrangers. [ICON_GOLD] Or +2 pour les [ICON_TRADEROUTE] routes commerciales.</Text>
+			<Text>[ICON_GOLD] Or +1 pour toutes les [ICON_TRADEROUTE] routes commerciales traversant ou arrivant à vos [ICON_TRADINGPOST] comptoirs commerciaux étrangers. [ICON_GOLD] Or +2 pour les [ICON_TRADEROUTE] routes commerciales internationales.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_JAKARTA_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_GOLD] Or +1 pour toutes les [ICON_TRADEROUTE] routes commerciales traversant ou arrivant à vos [ICON_TRADINGPOST] comptoirs commerciaux étrangers. [ICON_GOLD] Or +2 pour les [ICON_TRADEROUTE] routes commerciales.</Text>
+			<Text>[ICON_GOLD] Or +1 pour toutes les [ICON_TRADEROUTE] routes commerciales traversant ou arrivant à vos [ICON_TRADINGPOST] comptoirs commerciaux étrangers. [ICON_GOLD] Or +2 pour les [ICON_TRADEROUTE] routes commerciales internationales.</Text>
 		</Replace>
 		<!-- = Cahokia = -->
 		<Replace Tag="LOC_CIVILIZATION_CAHOKIA_BONUS" Language="fr_FR">
