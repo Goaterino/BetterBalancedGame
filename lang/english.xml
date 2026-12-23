@@ -1582,6 +1582,131 @@
 		</Replace>
 
 
+		<!-- == BABYLON - ENNIGALDI (BBG Expanded) == -->
+		<Replace Tag="LOC_TRAIT_LEADER_MER_ENNIGALDI_ABILITY_DESCRIPTION" Language="en_US">
+			<Text>Buildings of a type already present in your empire cost 20% less [ICON_Production] Production.</Text>
+		</Replace>
+		<!-- == ARMENIA (BBG Expanded) == -->
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_CVS_ARMENIA_UA_NAME" Language="en_US">
+			<Text>Stone Curtain</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_CVS_ARMENIA_UA_DESCRIPTION" Language="en_US">
+			<Text>+25% base Alliance points.[NEWLINE]+1 [ICON_PRODUCTION] Production from Quarries in cities with a Temple.[NEWLINE][NEWLINE]The first [ICON_GREATPERSON] Great Person of each type you recruit grants +1 [ICON_AMENITIES] Amenity to every matching [ICON_DISTRICT] district in your empire, present and future ([ICON_GREATWRITER] Great Writer only for Theater Squares).[NEWLINE][NEWLINE]Bias: T5 Grassland and Plains Hills, Stone.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_CVS_TIGRANES_II_UA_NAME" Language="en_US">
+			<Text>Seventy Valleys</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_CVS_TIGRANES_II_UA_DESCRIPTION" Language="en_US">
+			<Text>+2 [ICON_STRENGTH] Combat Strength for units on Hills.[NEWLINE][NEWLINE]Upgrading a unit restores its actions for the turn ([ICON_MOVEMENT] Movement and attack).</Text>
+		</Replace>
+		<Replace Tag="LOC_MODIFIER_CVS_TIGRANES_II_UA_HILL_STRENGTH_DESCRIPTION" Language="en_US">
+			<Text>+{1_Amount} [ICON_STRENGTH] Combat Strength on Hills (Seventy Valleys)</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_NAME" Language="en_US">
+			<Text>Seventy Valleys</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_DESC" Language="en_US">
+			<Text>+2 [ICON_STRENGTH] Combat Strength on Hills.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_CVS_ARMENIA_UU_NAME" Language="en_US">
+			<Text>Ayrudzi</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_CVS_ARMENIA_UU_DESCRIPTION" Language="en_US">
+			<Text>Armenian unique Medieval era heavy cavalry unit that replaces the Knight.[NEWLINE][NEWLINE]+3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]May move after attacking if [ICON_MOVEMENT] Movement points remain.[NEWLINE][NEWLINE]May be purchased with [ICON_FAITH] Faith.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_CVS_ARMENIA_UU_NAME" Language="en_US">
+			<Text>Ayrudzi</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_CVS_ARMENIA_UU_DESCRIPTION" Language="en_US">
+			<Text>May move after attacking if [ICON_MOVEMENT] Movement points remain.</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_CVS_ARMENIA_UI_NAME" Language="en_US">
+			<Text>Vank</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_CVS_ARMENIA_UI_DESCRIPTION" Language="en_US">
+			<Text>A district unique to Armenia that replaces the Holy Site district and is cheaper to build.[NEWLINE][NEWLINE]Builders in this city can build Quarries on any land tile, Hills included, without a feature or a resource (Quarry resources excepted).[NEWLINE][NEWLINE][ICON_DISTRICT] Districts adjacent to at least one Vank generate +1 [ICON_GREATPERSON] Great Person point of their type ([ICON_GREATWRITER] Great Writer for Theater Squares). Does not stack.</Text>
+		</Replace>
+		<!-- == ICELAND (BBG Expanded) == -->
+		<!-- = Civilization = -->
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_SAGAS_OF_THE_ICELANDERS_DESCRIPTION" Language="en_US">
+			<Text>+33% [ICON_PRODUCTION] Production toward Preserves (district only).[NEWLINE][NEWLINE]All tiles of cities with a Grove or a Sanctuary receive +1 Appeal (not cumulative).[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Feudalism[ENDCOLOR], Preserve buildings can be purchased with [ICON_GOLD] Gold or [ICON_FAITH] Faith at a 25% discount.[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Medieval Faires[ENDCOLOR], Builders can plant woods.[NEWLINE][NEWLINE]Bias: T4 Woods / -T4 Rainforest, Floodplains.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_SAGAS_OF_THE_ICELANDERS_DESCRIPTION_XP2" Language="en_US">
+			<Text>+33% [ICON_PRODUCTION] Production toward Preserves (district only).[NEWLINE][NEWLINE]All tiles of cities with a Grove or a Sanctuary receive +1 Appeal (not cumulative).[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Feudalism[ENDCOLOR], Preserve buildings can be purchased with [ICON_GOLD] Gold or [ICON_FAITH] Faith at a 25% discount.[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Medieval Faires[ENDCOLOR], Builders can plant woods.[NEWLINE][NEWLINE]Bias: T4 Woods / -T4 Rainforest, Floodplains.</Text>
+		</Replace>
+		<!-- = Leader = -->
+		<Replace Tag="LOC_TRAIT_LEADER_SUK_BOOK_OF_SETTLEMENTS_DESCRIPTION" Language="en_US">
+			<Text>At [COLOR:212,115,212,255]Mysticism[ENDCOLOR], tiles with Breathtaking Appeal provide +1 [ICON_PRODUCTION] Production.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_SUK_BOOK_OF_SETTLEMENTS_XP2_DESCRIPTION" Language="en_US">
+			<Text>At [COLOR:212,115,212,255]Mysticism[ENDCOLOR], tiles with Breathtaking Appeal provide +1 [ICON_PRODUCTION] Production.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_CAPSULE_BODY" Language="en_US">
+			<Text>Embrace new lands with Iceland. Led by Ingólfur, their first settler, you can turn the most beautiful landscapes into thriving cities.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>Iceland is the civ of preserved landscapes. Settle near woods and build Preserves early: their Groves and Sanctuaries raise the Appeal of the whole city, and Breathtaking tiles provide [ICON_PRODUCTION] Production under Ingólfur. Torfbæir relieve the reliance on fresh water and get better with the Appeal of their tile. Later, plant woods to raise Appeal further, and buy your Preserve buildings at a discount. Early on, spread your Huscarls out: they fight better when they are not next to each other.</Text>
+		</Replace>
+		<!-- = Unique district = -->
+		<Replace Tag="LOC_DISTRICT_SUK_TORFBAEIR_DESCRIPTION" Language="en_US">
+			<Text>A district unique to Iceland, replacing the Aqueduct and cheaper to build.[NEWLINE][NEWLINE]Provides yields depending on the Appeal of its tile:[NEWLINE] • Average or lower: +3 [ICON_HOUSING] Housing, +1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production.[NEWLINE] • Charming: +4 [ICON_HOUSING] Housing, +2 [ICON_FOOD] Food and +2 [ICON_PRODUCTION] Production.[NEWLINE] • Breathtaking: +5 [ICON_HOUSING] Housing, +3 [ICON_FOOD] Food and +3 [ICON_PRODUCTION] Production.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] Amenity if adjacent to a Geothermal Fissure. Prevents [ICON_FOOD] Food loss during Drought. Industrial Zones receive standard adjacency from Torfbæir.[NEWLINE][NEWLINE]Must be built adjacent to the City Center. Doesn't need fresh water or a Mountain. Cannot be built on Desert.</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_SUK_TORFBAEIR_XP2_DESCRIPTION" Language="en_US">
+			<Text>A district unique to Iceland, replacing the Aqueduct and cheaper to build.[NEWLINE][NEWLINE]Provides yields depending on the Appeal of its tile:[NEWLINE] • Average or lower: +3 [ICON_HOUSING] Housing, +1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production.[NEWLINE] • Charming: +4 [ICON_HOUSING] Housing, +2 [ICON_FOOD] Food and +2 [ICON_PRODUCTION] Production.[NEWLINE] • Breathtaking: +5 [ICON_HOUSING] Housing, +3 [ICON_FOOD] Food and +3 [ICON_PRODUCTION] Production.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] Amenity if adjacent to a Geothermal Fissure. Prevents [ICON_FOOD] Food loss during Drought. Industrial Zones receive standard adjacency from Torfbæir.[NEWLINE][NEWLINE]Must be built adjacent to the City Center. Doesn't need fresh water or a Mountain. Cannot be built on Desert.</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_SUK_TORFBAEIR_XP2_FRONTEND_DESCRIPTION" Language="en_US">
+			<Text>A district unique to Iceland, replacing the Aqueduct and cheaper to build.[NEWLINE][NEWLINE]Provides yields depending on the Appeal of its tile:[NEWLINE] • Average or lower: +3 [ICON_HOUSING] Housing, +1 [ICON_FOOD] Food and +1 [ICON_PRODUCTION] Production.[NEWLINE] • Charming: +4 [ICON_HOUSING] Housing, +2 [ICON_FOOD] Food and +2 [ICON_PRODUCTION] Production.[NEWLINE] • Breathtaking: +5 [ICON_HOUSING] Housing, +3 [ICON_FOOD] Food and +3 [ICON_PRODUCTION] Production.[NEWLINE][NEWLINE]+1 [ICON_AMENITIES] Amenity if adjacent to a Geothermal Fissure. Prevents [ICON_FOOD] Food loss during Drought. Industrial Zones receive standard adjacency from Torfbæir.[NEWLINE][NEWLINE]Must be built adjacent to the City Center. Doesn't need fresh water or a Mountain. Cannot be built on Desert.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_TORFBAEIR_IZ_PRODUCTION_DESC" Language="en_US">
+			<Text>+{1_num} [ICON_PRODUCTION] Production per adjacent Torfbæir.</Text>
+		</Replace>
+		<!-- = Unique unit = -->
+		<Replace Tag="LOC_UNIT_BBG_HUSCARL_NAME" Language="en_US">
+			<Text>Huscarl</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_BBG_HUSCARL_DESCRIPTION" Language="en_US">
+			<Text>Icelandic unique Ancient era melee unit that replaces the Warrior.[NEWLINE][NEWLINE]+5 [ICON_STRENGTH] Combat Strength when not adjacent to another Huscarl.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_BBG_HUSCARL_NAME" Language="en_US">
+			<Text>Huscarl</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_BBG_HUSCARL_DESCRIPTION" Language="en_US">
+			<Text>+5 [ICON_STRENGTH] Combat Strength when not adjacent to another Huscarl.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_HUSCARL_CS_NOT_ADJACENT_DESC" Language="en_US">
+			<Text>+5 [ICON_STRENGTH] Combat Strength when not adjacent to another Huscarl</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_UNITS_PAGE_UNIT_BBG_HUSCARL_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>The Old Norse word húskarl literally means "house man". It first described a free man in the service of a household, then the armed retainers who lived under the roof of a chieftain or a king, ate at his table and fought at his side.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_UNITS_PAGE_UNIT_BBG_HUSCARL_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>The best known huscarls are those of the Anglo-Scandinavian kings of England in the 11th century. Often shown wielding a long two-handed axe, they fought around King Harold Godwinson at the Battle of Hastings in 1066.</Text>
+		</Replace>
+		<!-- == MALAYSIA (BBG Expanded) == -->
+		<Replace Tag="LOC_TRAIT_CIVILIZATION_CVS_MALAYSIA_UA_DESCRIPTION" Language="en_US">
+			<Text>[ICON_ENVOY] Envoys received from completing a City-State quest are doubled if another civilization is its Suzerain.[NEWLINE]+1 [ICON_TRADEROUTE] Trade Route capacity for each City-State you are the Suzerain of.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
+		</Replace>
+		<Replace Tag="LOC_UNIT_CVS_MALAYSIA_UU_DESCRIPTION" Language="en_US">
+			<Text>Malaysian unique Medieval era naval melee unit that replaces the Cog.[NEWLINE][NEWLINE]Starts with a free [ICON_PROMOTION] Promotion.[NEWLINE]Moving on Ocean tiles costs 1 [ICON_MOVEMENT] Movement.</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_CVS_MALAYSIA_UU_NAME" Language="en_US">
+			<Text>Lancaran</Text>
+		</Replace>
+		<Replace Tag="LOC_ABILITY_CVS_MALAYSIA_UU_DESCRIPTION" Language="en_US">
+			<Text>Starts with a free [ICON_PROMOTION] Promotion. Moving on Ocean tiles costs 1 [ICON_MOVEMENT] Movement.</Text>
+		</Replace>
+		<Replace Tag="LOC_DISTRICT_CVS_MALAYSIA_UI_DESCRIPTION" Language="en_US">
+			<Text>A district unique to Malaysia. Replaces the Harbor district and cheaper to build. Must be built on Coast or Lake Terrain adjacent to land.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture on improved Coast and Lake tiles in this city. Once a Shipyard is built, all Coast and Lake tiles in this city receive this bonus.[NEWLINE][NEWLINE]Establishes a [ICON_TRADINGPOST] Trading Post in the city when completed.</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_CVS_TUN_PERAK_UA_NAME" Language="en_US">
+			<Text>Kingmaker</Text>
+		</Replace>
+		<Replace Tag="LOC_TRAIT_LEADER_CVS_TUN_PERAK_UA_DESCRIPTION" Language="en_US">
+			<Text>One [COLOR:235,184,35,255]Economic[ENDCOLOR] policy slot in each [ICON_GOVERNMENT] government is converted to a Wildcard policy slot.[NEWLINE]+1 [ICON_FAVOR] Diplomatic Favor and +5 [ICON_INFLUENCEPERTURN] Influence points per turn for each Legacy policy card active in your [ICON_GOVERNMENT] government.</Text>
+		</Replace>
+		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_CVS_TUN_PERAK_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>Tun Perak places as much value on diplomacy as he does on the economy. With one Economic policy slot turned into a Wildcard slot in every government, he is versatile enough to support several victory types. Establishing Government Plaza buildings unlocks the Legacy policy cards, and each one placed in his government earns additional Diplomatic Favor and Influence points. The resulting Envoys, along with those doubled by quests completed under the nose of another Suzerain, let him gather City-States, each of which increases his Trade Route capacity. The Dermaga should be built early in coastal cities for its Culture and its Trading Post. He is unlikely to find friends among those competing for the City-States.</Text>
+		</Replace>
 		<!-- == SWAHILI (BBG Expanded) == -->
 		<!-- = Civilization ability -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_CORAL_CONSTRUCTION_NAME" Language="en_US">

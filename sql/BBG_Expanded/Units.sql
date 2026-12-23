@@ -1,1 +1,2 @@
-UPDATE Units SET Combat=42 where UnitType='UNIT_DLV_COG';
+-- The Lancaran (Malaysia) replaces the Cog. Files of a block are loaded in alphabetical order: Malaysia.sql runs before this one.
+UPDATE Units SET Combat=42 where UnitType IN ('UNIT_DLV_COG', 'UNIT_CVS_MALAYSIA_UU');
