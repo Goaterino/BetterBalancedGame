@@ -88,6 +88,12 @@ UPDATE Building_YieldChanges SET YieldChange=8 WHERE BuildingType='BUILDING_POWE
 UPDATE Building_YieldChanges SET YieldChange=6 WHERE BuildingType='BUILDING_POWER_PLANT' AND YieldType='YIELD_SCIENCE';
 -- moved from buildings, because it's GS
 UPDATE Building_YieldChangesBonusWithPower SET YieldChange=12 WHERE BuildingType='BUILDING_STOCK_EXCHANGE' AND YieldType='YIELD_GOLD';
+-- Stadium: +6 tourism, +9 more (15 total) when the city is powered
+-- the ids are the base game ones, they no longer depend on population
+UPDATE ModifierArguments SET Value=6 WHERE ModifierId='STADIUM_10_POPULATION_TOURISM' AND Name='Amount';
+UPDATE Modifiers SET SubjectRequirementSetId=NULL WHERE ModifierId='STADIUM_10_POPULATION_TOURISM';
+UPDATE ModifierArguments SET Value=9 WHERE ModifierId='STADIUM_20_POPULATION_TOURISM' AND Name='Amount';
+UPDATE Modifiers SET SubjectRequirementSetId='CITY_IS_POWERED' WHERE ModifierId='STADIUM_20_POPULATION_TOURISM';
 
 -- 14/10/23 Reduced by 15% from base game
 UPDATE Buildings SET Cost=320 WHERE BuildingType='BUILDING_HANGAR';
