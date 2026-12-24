@@ -289,9 +289,6 @@ UPDATE Units SET Maintenance=6, Cost=460 WHERE UnitType='UNIT_AT_CREW';
 --******                     SIEGE                               ******
 --=======================================================================
 -- UPDATE Units SET Combat=75 WHERE UnitType='UNIT_ROCKET_ARTILLERY';
--- 24/12/26 Artillery 70 melee strength (from 60), Rocket Artillery 80 (from 70)
-UPDATE Units SET Combat=70 WHERE UnitType='UNIT_ARTILLERY';
-UPDATE Units SET Combat=80 WHERE UnitType='UNIT_ROCKET_ARTILLERY';
 INSERT OR IGNORE INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
 	('GRAPE_SHOT_REQUIREMENTS',	'PLAYER_IS_ATTACKER_REQUIREMENTS'),
 	('SHRAPNEL_REQUIREMENTS', 'PLAYER_IS_ATTACKER_REQUIREMENTS');
