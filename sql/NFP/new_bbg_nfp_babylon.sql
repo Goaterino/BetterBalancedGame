@@ -60,11 +60,12 @@ UPDATE ModifierArguments SET Value=15 WHERE ModifierId='MINOR_CIV_AYUTTHAYA_CULT
 
 -- 2020/12/19 - Add Mahavihara faith adjacencies for Lavra as well as Holy Site
 -- https://github.com/iElden/BetterBalancedGame/issues/51
-INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict)
-    VALUES ('BBG_Mahavihara_Lavra_Faith', 'Placeholder','YIELD_FAITH', 1, 1, 'DISTRICT_LAVRA');
+-- 24/12/26 Removed, the game now has its own Mahavihara_Lavra_Faith (Babylon DLC) and both were adding up to +2
+-- INSERT INTO Adjacency_YieldChanges (ID, Description, YieldType, YieldChange, TilesRequired, AdjacentDistrict)
+--     VALUES ('BBG_Mahavihara_Lavra_Faith', 'Placeholder','YIELD_FAITH', 1, 1, 'DISTRICT_LAVRA');
 
-INSERT INTO Improvement_Adjacencies (ImprovementType, YieldChangeId)
-    VALUES ('IMPROVEMENT_MAHAVIHARA','BBG_Mahavihara_Lavra_Faith');
+-- INSERT INTO Improvement_Adjacencies (ImprovementType, YieldChangeId)
+--     VALUES ('IMPROVEMENT_MAHAVIHARA','BBG_Mahavihara_Lavra_Faith');
 
 
 -- 08/03/24 Samarkand dome also gives production

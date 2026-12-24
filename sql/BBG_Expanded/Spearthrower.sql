@@ -104,6 +104,16 @@ INSERT INTO TraitModifiers (TraitType, ModifierId) SELECT
 -- 30/07/25 Unlock at Political, doesn't require population, doesn't give internal yields
 -- 19/08/25 Unlock at State Workshop
 UPDATE Districts SET AllowsHolyCity=0, RequiresPopulation=0, PlunderType='PLUNDER_CULTURE' WHERE DistrictType='DISTRICT_LIME_TEO_TOLLAN';
+-- 24/12/26 Not a specialty district, so no tourism from Digital Democracy (see XP2/Government.sql, loaded before the line above)
+INSERT INTO Requirements (RequirementId, RequirementType, Inverse)
+    SELECT 'BBG_PLAYER_IS_NOT_' || LeaderType || '_REQUIREMENT', 'REQUIREMENT_PLAYER_LEADER_TYPE_MATCHES', 1 FROM CivilizationLeaders WHERE CivilizationType='CIVILIZATION_LIME_TEOTIHUACAN';
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT 'BBG_PLAYER_IS_NOT_' || LeaderType || '_REQUIREMENT', 'LeaderType', LeaderType FROM CivilizationLeaders WHERE CivilizationType='CIVILIZATION_LIME_TEOTIHUACAN';
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_PLAYER_DISTRICT_DIPLOMATIC_QUARTER_IS_SPECIALTY_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT 'BBG_PLAYER_DISTRICT_DIPLOMATIC_QUARTER_IS_SPECIALTY_REQSET', 'BBG_PLAYER_IS_NOT_' || LeaderType || '_REQUIREMENT' FROM CivilizationLeaders WHERE CivilizationType='CIVILIZATION_LIME_TEOTIHUACAN';
+UPDATE Modifiers SET OwnerRequirementSetId='BBG_PLAYER_DISTRICT_DIPLOMATIC_QUARTER_IS_SPECIALTY_REQSET' WHERE ModifierId='BBG_DIGITAL_DEMOCRACY_TOURISM_DISTRICT_DIPLOMATIC_QUARTER_MODIFIER';
 DELETE FROM District_GreatPersonPoints WHERE DistrictType='DISTRICT_LIME_TEO_TOLLAN' AND GreatPersonClassType='GREAT_PERSON_CLASS_PROPHET';
 DELETE FROM District_Adjacencies WHERE YieldChangeId LIKE 'TeotihuacanTollan%';
 

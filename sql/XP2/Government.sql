@@ -115,39 +115,19 @@ INSERT INTO GovernmentModifiers (GovernmentType, ModifierId)
 
 -- 16/04/23 synthetic technocracy +50% toward many districts/buildings (list in the created table)
 -- 18/12/25 Increased to 100%
-CREATE TABLE TmpSyntheticTechnocracyDistricts(DistrictType PRIMARY KEY NOT NULL);
-INSERT INTO TmpSyntheticTechnocracyDistricts(DistrictType) VALUES
-    ('DISTRICT_SPACEPORT'),
-    ('DISTRICT_INDUSTRIAL_ZONE'),
-    ('DISTRICT_HANSA'),
-    ('DISTRICT_OPPIDUM'),
-    ('DISTRICT_CAMPUS'),
-    ('DISTRICT_OBSERVATORY'),
-    ('DISTRICT_SEOWON'),
-    ('DISTRICT_HARBOR'),
-    ('DISTRICT_COTHON'),
-    ('DISTRICT_ROYAL_NAVY_DOCKYARD');
--- Districts
-INSERT INTO Modifiers (ModifierId, ModifierType)
-    SELECT 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_DISTRICT', 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION' FROM TmpSyntheticTechnocracyDistricts;
-INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_DISTRICT', 'DistrictType', TmpSyntheticTechnocracyDistricts.DistrictType FROM TmpSyntheticTechnocracyDistricts;
-INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_DISTRICT', 'Amount', 100 FROM TmpSyntheticTechnocracyDistricts;
--- Buildings
-INSERT INTO Modifiers (ModifierId, ModifierType)
-    SELECT 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_BUILDING', 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_PRODUCTION' FROM TmpSyntheticTechnocracyDistricts;
-INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_BUILDING', 'DistrictType', TmpSyntheticTechnocracyDistricts.DistrictType FROM TmpSyntheticTechnocracyDistricts;
-INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_BUILDING', 'Amount', 100 FROM TmpSyntheticTechnocracyDistricts;
---Attaching Modifiers to Gov
-INSERT INTO GovernmentModifiers (GovernmentType, ModifierId)
-    SELECT 'GOVERNMENT_SYNTHETIC_TECHNOCRACY', 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_DISTRICT' FROM TmpSyntheticTechnocracyDistricts;
-INSERT INTO GovernmentModifiers (GovernmentType, ModifierId)
-    SELECT 'GOVERNMENT_SYNTHETIC_TECHNOCRACY', 'BBG_TECHNOCRACY_SYNTHETIC_' || TmpSyntheticTechnocracyDistricts.DistrictType || '_BONUS_PRODUCTION_BUILDING' FROM TmpSyntheticTechnocracyDistricts;
-
-DROP TABLE TmpSyntheticTechnocracyDistricts;
+-- 24/12/26 Only toward Spaceports, and only if the city has an IZ and a Campus (unique replacements count too)
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_CITY_HAS_INDUSTRIAL_ZONE_AND_CAMPUS_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_CITY_HAS_INDUSTRIAL_ZONE_AND_CAMPUS_REQSET', 'BBG_CITY_HAS_DISTRICT_INDUSTRIAL_ZONE_REQUIREMENT'),
+    ('BBG_CITY_HAS_INDUSTRIAL_ZONE_AND_CAMPUS_REQSET', 'BBG_CITY_HAS_DISTRICT_CAMPUS_REQUIREMENT');
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
+    ('BBG_TECHNOCRACY_SYNTHETIC_SPACEPORT_BONUS_PRODUCTION', 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION', 'BBG_CITY_HAS_INDUSTRIAL_ZONE_AND_CAMPUS_REQSET');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_TECHNOCRACY_SYNTHETIC_SPACEPORT_BONUS_PRODUCTION', 'DistrictType', 'DISTRICT_SPACEPORT'),
+    ('BBG_TECHNOCRACY_SYNTHETIC_SPACEPORT_BONUS_PRODUCTION', 'Amount', 100);
+INSERT INTO GovernmentModifiers (GovernmentType, ModifierId) VALUES
+    ('GOVERNMENT_SYNTHETIC_TECHNOCRACY', 'BBG_TECHNOCRACY_SYNTHETIC_SPACEPORT_BONUS_PRODUCTION');
 
 DELETE FROM GovernmentModifiers WHERE ModifierId IN ('CORPORATE_LIBERTARIANISM_SCIENCE_PENALTY', 'SYNTHETIC_TECHNOCRACY_TOURISM_PENALTY', 'DIGITAL_DEMOCRACY_COMBAT_STRENGTH_PENALTY');
 
@@ -160,12 +140,35 @@ DELETE FROM GovernmentModifiers WHERE ModifierId IN ('CORPORATE_LIBERTARIANISM_S
 
 -- 07/06/23 digital democracy gives 2 tourism per district 
 -- Districts.TraitType IS NULL remove the creation of modifier for unique district (they work with the original one)
+-- 24/12/26 Only specialty districts (RequiresPopulation=1), like the culture from the top ability
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
-    SELECT 'BBG_DIGITAL_DEMOCRACY_TOURISM_' || DistrictType || '_MODIFIER', 'MODIFIER_PLAYER_DISTRICTS_ADJUST_TOURISM_CHANGE', 'BBG_DISTRICT_IS_' || DistrictType || '_REQSET' FROM Districts WHERE DistrictType NOT IN ('DISTRICT_CITY_CENTER', 'DISTRICT_WONDER') AND Districts.TraitType IS NULL;
+    SELECT 'BBG_DIGITAL_DEMOCRACY_TOURISM_' || DistrictType || '_MODIFIER', 'MODIFIER_PLAYER_DISTRICTS_ADJUST_TOURISM_CHANGE', 'BBG_DISTRICT_IS_' || DistrictType || '_REQSET' FROM Districts WHERE RequiresPopulation=1 AND TraitType IS NULL;
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT 'BBG_DIGITAL_DEMOCRACY_TOURISM_' || DistrictType || '_MODIFIER', 'Amount', 2 FROM Districts WHERE DistrictType NOT IN ('DISTRICT_CITY_CENTER', 'DISTRICT_WONDER') AND Districts.TraitType IS NULL;
+    SELECT 'BBG_DIGITAL_DEMOCRACY_TOURISM_' || DistrictType || '_MODIFIER', 'Amount', 2 FROM Districts WHERE RequiresPopulation=1 AND TraitType IS NULL;
 INSERT INTO GovernmentModifiers (GovernmentType, ModifierId)
-    SELECT 'GOVERNMENT_DIGITAL_DEMOCRACY', 'BBG_DIGITAL_DEMOCRACY_TOURISM_' || DistrictType || '_MODIFIER' FROM Districts WHERE DistrictType NOT IN ('DISTRICT_CITY_CENTER', 'DISTRICT_WONDER') AND Districts.TraitType IS NULL;
+    SELECT 'GOVERNMENT_DIGITAL_DEMOCRACY', 'BBG_DIGITAL_DEMOCRACY_TOURISM_' || DistrictType || '_MODIFIER' FROM Districts WHERE RequiresPopulation=1 AND TraitType IS NULL;
+-- Some unique districts are not specialty but replace one (Thanh, Street Carnival) : their leaders don't get the modifier of the replaced district.
+-- Don't exclude them by district type : a requirement on a unique district also matches the district it replaces.
+-- Don't use the civ trait either : the inverse of REQUIREMENT_PLAYER_HAS_CIVILIZATION_OR_LEADER_TRAIT doesn't work (tested in game)
+-- Same thing for the Tollan in BBG_Expanded/Spearthrower.sql (it stops being a specialty district there)
+INSERT INTO Requirements (RequirementId, RequirementType, Inverse)
+    SELECT DISTINCT 'BBG_PLAYER_IS_NOT_' || l.LeaderType || '_REQUIREMENT', 'REQUIREMENT_PLAYER_LEADER_TYPE_MATCHES', 1 FROM Districts d JOIN DistrictReplaces r ON r.CivUniqueDistrictType=d.DistrictType
+    JOIN CivilizationTraits t ON t.TraitType=d.TraitType JOIN CivilizationLeaders l ON l.CivilizationType=t.CivilizationType
+    WHERE d.RequiresPopulation=0 AND r.ReplacesDistrictType IN (SELECT DistrictType FROM Districts WHERE RequiresPopulation=1);
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT DISTINCT 'BBG_PLAYER_IS_NOT_' || l.LeaderType || '_REQUIREMENT', 'LeaderType', l.LeaderType FROM Districts d JOIN DistrictReplaces r ON r.CivUniqueDistrictType=d.DistrictType
+    JOIN CivilizationTraits t ON t.TraitType=d.TraitType JOIN CivilizationLeaders l ON l.CivilizationType=t.CivilizationType
+    WHERE d.RequiresPopulation=0 AND r.ReplacesDistrictType IN (SELECT DistrictType FROM Districts WHERE RequiresPopulation=1);
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT DISTINCT 'BBG_PLAYER_' || r.ReplacesDistrictType || '_IS_SPECIALTY_REQSET', 'REQUIREMENTSET_TEST_ALL' FROM Districts d JOIN DistrictReplaces r ON r.CivUniqueDistrictType=d.DistrictType
+    JOIN CivilizationTraits t ON t.TraitType=d.TraitType JOIN CivilizationLeaders l ON l.CivilizationType=t.CivilizationType
+    WHERE d.RequiresPopulation=0 AND r.ReplacesDistrictType IN (SELECT DistrictType FROM Districts WHERE RequiresPopulation=1);
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT DISTINCT 'BBG_PLAYER_' || r.ReplacesDistrictType || '_IS_SPECIALTY_REQSET', 'BBG_PLAYER_IS_NOT_' || l.LeaderType || '_REQUIREMENT' FROM Districts d JOIN DistrictReplaces r ON r.CivUniqueDistrictType=d.DistrictType
+    JOIN CivilizationTraits t ON t.TraitType=d.TraitType JOIN CivilizationLeaders l ON l.CivilizationType=t.CivilizationType
+    WHERE d.RequiresPopulation=0 AND r.ReplacesDistrictType IN (SELECT DistrictType FROM Districts WHERE RequiresPopulation=1);
+UPDATE Modifiers SET OwnerRequirementSetId=(SELECT RequirementSetId FROM RequirementSets WHERE ModifierId='BBG_DIGITAL_DEMOCRACY_TOURISM_' || substr(RequirementSetId, 12, length(RequirementSetId)-31) || '_MODIFIER' AND RequirementSetId LIKE 'BBG_PLAYER_DISTRICT_%_IS_SPECIALTY_REQSET')
+    WHERE ModifierId LIKE 'BBG_DIGITAL_DEMOCRACY_TOURISM_DISTRICT_%_MODIFIER';
 
 -- 18/12/25 Tourism from other players is reduced by 50% versus your civilization.
 INSERT INTO Modifiers (ModifierId, ModifierType) VALUES

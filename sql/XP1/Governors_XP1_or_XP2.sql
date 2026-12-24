@@ -381,12 +381,23 @@ UPDATE ModifierArguments SET Value=3 WHERE ModifierId='GARRISON_COMMANDER_ADJUST
 -- RI Defense Logistics : +25% production towards military units in this city       
 DELETE FROM GovernorPromotionModifiers WHERE GovernorPromotionType='GOVERNOR_PROMOTION_DEFENSE_LOGISTICS';
 
-INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
-    ('BBG_VIKTOR_PRODUCTION_UNITS', 'MODIFIER_SINGLE_CITY_ADJUST_UNIT_PRODUCTION_MODIFIER');
-INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
-    ('BBG_VIKTOR_PRODUCTION_UNITS', 'Amount', 25);
-INSERT INTO GovernorPromotionModifiers (GovernorPromotionType, ModifierId) VALUES
-    ('GOVERNOR_PROMOTION_DEFENSE_LOGISTICS', 'BBG_VIKTOR_PRODUCTION_UNITS');
+-- 24/12/26 Only military and support units (was on every unit, civilians included)
+-- military : one modifier per promotion class, so support units can't get the bonus twice
+INSERT INTO Modifiers (ModifierId, ModifierType)
+    SELECT DISTINCT 'BBG_VIKTOR_PRODUCTION_' || PromotionClass, 'MODIFIER_SINGLE_CITY_ADJUST_MILITARY_UNITS_PRODUCTION' FROM Units
+    WHERE FormationClass IN ('FORMATION_CLASS_LAND_COMBAT', 'FORMATION_CLASS_NAVAL', 'FORMATION_CLASS_AIR') AND PromotionClass IS NOT NULL;
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT DISTINCT 'BBG_VIKTOR_PRODUCTION_' || PromotionClass, 'PromotionClass', PromotionClass FROM Units
+    WHERE FormationClass IN ('FORMATION_CLASS_LAND_COMBAT', 'FORMATION_CLASS_NAVAL', 'FORMATION_CLASS_AIR') AND PromotionClass IS NOT NULL;
+-- support : one modifier per unit
+INSERT INTO Modifiers (ModifierId, ModifierType)
+    SELECT 'BBG_VIKTOR_PRODUCTION_' || UnitType, 'MODIFIER_SINGLE_CITY_ADJUST_UNIT_PRODUCTION' FROM Units WHERE FormationClass='FORMATION_CLASS_SUPPORT';
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_VIKTOR_PRODUCTION_' || UnitType, 'UnitType', UnitType FROM Units WHERE FormationClass='FORMATION_CLASS_SUPPORT';
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT ModifierId, 'Amount', 25 FROM Modifiers WHERE ModifierId LIKE 'BBG_VIKTOR_PRODUCTION_%';
+INSERT INTO GovernorPromotionModifiers (GovernorPromotionType, ModifierId)
+    SELECT 'GOVERNOR_PROMOTION_DEFENSE_LOGISTICS', ModifierId FROM Modifiers WHERE ModifierId LIKE 'BBG_VIKTOR_PRODUCTION_%';
 
 -- LII Embrasure : City cannot be sieged. +1 attack for city.
 DELETE FROM GovernorPromotionPrereqs WHERE GovernorPromotionType='GOVERNOR_PROMOTION_EMBRASURE'; 

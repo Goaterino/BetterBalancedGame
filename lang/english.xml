@@ -436,13 +436,13 @@
 		</Replace>
 		<!-- = leader ability = -->
 		<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="en_US">
-			<Text>Your [ICON_TRADEROUTE] Trade Routes to your own cities provide +2 Loyalty per turn for the origin city. [ICON_TRADEROUTE] Trade Routes to foreign cities or from foreign cities provide +2 [ICON_CULTURE] Culture to you and +2 [ICON_CULTURE] Culture for the sender. +3 [ICON_STRENGTH] Combat Strength for all naval units when defending on a Polder improvement. Dutch campuses provide +1 [ICON_GREATADMIRAL] Great Admiral point.</Text>
+			<Text>Your [ICON_TRADEROUTE] Trade Routes to your own cities provide +2 Loyalty per turn for the origin city. [ICON_TRADEROUTE] Trade Routes to foreign cities or from foreign cities provide +2 [ICON_CULTURE] Culture to you and +2 [ICON_CULTURE] Culture for the sender. +3 [ICON_STRENGTH] Combat Strength for all naval units when attacking or defending on a Polder improvement. Dutch campuses provide +1 [ICON_GREATADMIRAL] Great Admiral point.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_POLDER_DEFENSIVE_CS" Language="en_US">
-			<Text>+3 when defending on Polder (Radio Oranje)</Text>
+			<Text>+3 when attacking or defending on Polder (Radio Oranje)</Text>
 		</Row>
 		<Row Tag="LOC_BBG_POLDER_DEFENSIVE_CS_DESC" Language="en_US">
-			<Text>+3 [ICON_STRENGTH] Combat Strength when defending on Polder improvements.</Text>
+			<Text>+3 [ICON_STRENGTH] Combat Strength when attacking or defending on Polder improvements.</Text>
 		</Row>
 		<!-- = unique improvement = -->
 		<Replace Tag="LOC_IMPROVEMENT_POLDER_DESCRIPTION" Language="en_US">
@@ -508,10 +508,10 @@
 		</Replace>
 		<!-- = leader ability (Victoria - Age of Empire) = -->
 		<Replace Tag="LOC_TRAIT_LEADER_PAX_BRITANNICA_DESCRIPTION" Language="en_US">
-			<Text>Cities settled 10 or more tiles from your capital receive a free melee unit. Constructing Royal Navy Dockyard grants you the strongest naval unit you can build. Naval melee units may escort civilian units at their higher movement speed. Gain the Redcoat unique unit when the Military Science technology is researched.[NEWLINE]Lighthouse grants +1 [ICON_GREATADMIRAL] Great Admiral point per turn.</Text>
+			<Text>Cities founded or captured 10 or more tiles from your capital receive a free melee unit. Constructing Royal Navy Dockyard grants you the strongest naval unit you can build. Naval melee units may escort civilian units at their higher movement speed. Gain the Redcoat unique unit when the Military Science technology is researched.[NEWLINE]Lighthouse grants +1 [ICON_GREATADMIRAL] Great Admiral point per turn.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_PAX_BRITANNICA_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Cities settled 10 or more tiles from your capital receive a free melee unit. Constructing Royal Navy Dockyard grants you the strongest naval unit you can build. Naval melee units may escort civilian units at their higher movement speed. Gain the Redcoat unique unit when the Military Science technology is researched.[NEWLINE]Lighthouse grants +1 [ICON_GREATADMIRAL] Great Admiral point per turn.</Text>
+			<Text>Cities founded or captured 10 or more tiles from your capital receive a free melee unit. Constructing Royal Navy Dockyard grants you the strongest naval unit you can build. Naval melee units may escort civilian units at their higher movement speed. Gain the Redcoat unique unit when the Military Science technology is researched.[NEWLINE]Lighthouse grants +1 [ICON_GREATADMIRAL] Great Admiral point per turn.</Text>
 		</Replace>
 		<Row Tag="LOC_BBG_ABILITY_AOE_MELEE_NAVAL_ESCORT_CIVILIANS_DESC" Language="en_US">
 			<Text>Can escort civilian units at their higher [ICON_MOVEMENT] movement speed.</Text>
@@ -1713,10 +1713,10 @@
 			<Text>Coral Construction</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_CORAL_CONSTRUCTION_DESCRIPTION" Language="en_US">
-			<Text>Coastal cities gain +25% [ICON_PRODUCTION] Production toward districts.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production for unimproved reef tiles with Sailing.[NEWLINE][NEWLINE]Bias: T1 Coast.</Text>
+			<Text>Cities adjacent to a Coast or Lake tile gain +25% [ICON_PRODUCTION] Production toward districts.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production for unimproved reef tiles with Sailing.[NEWLINE][NEWLINE]Bias: T1 Coast.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_CORAL_CONSTRUCTION_DESCRIPTION_XP1" Language="en_US">
-			<Text>Coastal cities gain +25% [ICON_PRODUCTION] Production toward districts.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production for unimproved reef tiles with Sailing.[NEWLINE][NEWLINE]Bias: T1 Coast.</Text>
+			<Text>Cities adjacent to a Coast or Lake tile gain +25% [ICON_PRODUCTION] Production toward districts.[NEWLINE][NEWLINE]+1 [ICON_PRODUCTION] Production for unimproved reef tiles with Sailing.[NEWLINE][NEWLINE]Bias: T1 Coast.</Text>
 		</Replace>
 		<!-- = Leader ability -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_HUSUNI_KUBWA_NAME" Language="en_US">
@@ -2043,7 +2043,7 @@
 			<Text>Urban Barrage</Text>
 		</Row>
 		<Row Tag="LOC_BBG_ABILITY_ARTILLERY_DEFENSIBLE_DISTRICTS_DESC" Language="en_US">
-			<Text>+5 [ICON_STRENGTH] Combat Strength against City Centers.</Text>
+			<Text>+5 [ICON_STRENGTH] Combat Strength against defensible districts (City Centers and Encampments).</Text>
 		</Row>
 		<!-- = Rocket Artillery = -->
 		<Replace Tag="LOC_UNIT_ROCKET_ARTILLERY_DESCRIPTION" Language="en_US">
@@ -2436,7 +2436,7 @@
 			<Text>+2 [ICON_GOLD] Gold per turn for each [ICON_CITIZEN] Citizen in the city and +1 [ICON_TRADEROUTE] Trade Route capacity while established in any city.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_CONTRACTOR_DESCRIPTION" Language="en_US">
-			<Text>Allows the city to purchase districts with [ICON_GOLD] Gold. 50% [ICON_GOLD] Gold discount on purchasing buildings and support units in the city.</Text>
+			<Text>Allows the city to purchase districts with [ICON_GOLD] Gold. 50% discount on purchasing buildings with [ICON_GOLD] Gold or [ICON_FAITH] Faith, and support units with [ICON_GOLD] Gold, in the city.</Text>
 		</Replace>	
 		<Row Tag="LOC_GOVERNOR_PROMOTION_MERCHANT_INVESTOR_NAME" Language="en_US">
 			<Text>Foreign Exchange</Text>
@@ -2456,7 +2456,7 @@
 			<Text>City gains an additional [ICON_RANGED] Ranged Strike per turn. City cannot be put under siege.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_DEFENSE_LOGISTICS_DESCRIPTION" Language="en_US">
-			<Text>+25% [ICON_PRODUCTION] Production toward military units in this city.</Text>
+			<Text>+25% [ICON_PRODUCTION] Production toward military and support units in this city.</Text>
 		</Replace>
 		<Replace Tag="LOC_GOVERNOR_PROMOTION_EDUCATOR_ARMS_RACE_PROPONENT_DESCRIPTION" Language="en_US">
 			<Text>Military units trained in this city start with a [ICON_PROMOTION] free promotion that do not already start with a [ICON_PROMOTION] free promotion. Units trained in this city do not cost Strategic Resources. +50% [ICON_PRODUCTION] Production toward nuclear weapon projects.</Text>
@@ -2896,7 +2896,7 @@
 			<Text>Awards 1 Relic [ICON_GreatWork_Relic]. Holy City and [ICON_GreatWork_Relic] Relic [ICON_TOURISM] Tourism is not diminished by other civilizations who have researched The Enlightenment civic. +100% [ICON_TOURISM] Tourism from Seaside Resorts across your civilization.[NEWLINE][NEWLINE]Must be built on Hills.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_EIFFEL_TOWER_DESCRIPTION" Language="en_US">
-			<Text>All tiles in your civilization gain +2 Appeal. Tourism other players receive against you is reduced by 25% versus your civilization. Must be built on flat land adjacent to the City Center.</Text>
+			<Text>All tiles in your civilization gain +2 Appeal. [ICON_TOURISM] Tourism from other civilizations against yours is reduced by 25%. Must be built on flat land adjacent to the City Center.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_ETEMENANKI_DESCRIPTION" Language="en_US">
 			<Text>+1 [ICON_SCIENCE] Science and +1 [ICON_PRODUCTION] Production to all Marsh tiles in your empire. +1 [ICON_PRODUCTION] Production on all Floodplains in this city. +1 [ICON_SCIENCE] Science on Floodplains improved with a Farm for this city.[NEWLINE][NEWLINE]Must be built on Floodplains or Marsh.</Text>
@@ -2923,7 +2923,7 @@
 			<Text>+1 [ICON_AMENITIES] Amenity from entertainment for each Lake tile within one tile of Huey Teocalli. +1 [ICON_FOOD] Food, +1 [ICON_PRODUCTION] Production, +2 [ICON_CULTURE] Culture for each Lake tile in your empire.[NEWLINE][NEWLINE]Must be built on a Lake tile adjacent to land.</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_JEBEL_BARKAL_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Awards 6 [ICON_RESOURCE_IRON] Iron per turn. Improved strategic resources within 4 tiles of this wonder provide +1 [ICON_AMENITIES] Amenity and +1 [ICON_PRODUCTION] Production.[NEWLINE][NEWLINE]Must be built on a Hill adjacent to an Iron Mine.</Text>
+			<Text>Awards 6 [ICON_RESOURCE_IRON] Iron per turn. Improved strategic resources within 4 tiles of this wonder provide +1 [ICON_AMENITIES] Amenity and +1 [ICON_PRODUCTION] Production.[NEWLINE][NEWLINE]Must be built on a Hill adjacent to an [ICON_RESOURCE_IRON] Iron resource and to a Mine (they can be on two different tiles).</Text>
 		</Replace>
 		<Replace Tag="LOC_BUILDING_KOTOKU_IN_DESCRIPTION" Language="en_US">
 			<Text>+20% [ICON_FAITH] Faith in this city. Grants 4 Warrior Monks. Allows purchasing of Warrior Monks in this city regardless of city's Religion.[NEWLINE][NEWLINE]Must be built adjacent to a Holy Site district with a Temple.</Text>
@@ -3332,7 +3332,7 @@
 			<Text>Your Builders can now make Colossal Head improvements.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food +2 [ICON_FAITH] Faith, and +.5 [ICON_HOUSING] Housing. +1 [ICON_FAITH] Faith for every 2 adjacent Rainforest or Woods, increasing to +1 [ICON_FAITH] Faith for each adjacent Rainforest or Woods after researching Humanism. [ICON_TOURISM] Tourism from [ICON_FAITH] Faith after researching Flight. Cannot be built on Snow or Snow Hills.</Text>
 		</Replace>
 		<Replace Tag="LOC_LEADER_TRAIT_LA_VENTA_EXPANSION2_DESCRIPTION" Language="en_US">
-			<Text>Your Builders can now make Colossal Head improvements.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food +2 [ICON_FAITH] Faith, and +1 [ICON_HOUSING] Housing. +1 [ICON_FAITH] Faith for every 2 adjacent Rainforest or Woods, increasing to +1 [ICON_FAITH] Faith for each adjacent Rainforest or Woods after researching Humanism. [ICON_TOURISM] Tourism from [ICON_FAITH] Faith after researching Flight. Cannot be built on Snow or Snow Hills.</Text>
+			<Text>Your Builders can now make Colossal Head improvements.[NEWLINE][NEWLINE]+1 [ICON_FOOD] Food +2 [ICON_FAITH] Faith, and +0.5 [ICON_HOUSING] Housing. +1 [ICON_FAITH] Faith for every 2 adjacent Rainforest or Woods, increasing to +1 [ICON_FAITH] Faith for each adjacent Rainforest or Woods after researching Humanism. [ICON_TOURISM] Tourism from [ICON_FAITH] Faith after researching Flight. Cannot be built on Snow or Snow Hills.</Text>
 		</Replace>
 		<!-- = Vatican City = -->
 		<Replace Tag="LOC_CIVILIZATION_VATICAN_CITY_BONUS" Language="en_US">
@@ -4172,7 +4172,7 @@
 		</Replace>
 		<!-- = Communications Office = -->	
 		<Replace Tag="LOC_POLICY_COMMUNICATIONS_OFFICE_DESCRIPTION" Language="en_US">
-			<Text>[ICON_GOVERNOR] Governors provide +2 Loyalty per turn to their city, per Promotion the [ICON_GOVERNOR] Governor has.</Text>
+			<Text>[ICON_GOVERNOR] Governors provide +2 Loyalty per turn to their city, and +2 more for each additional Promotion the [ICON_GOVERNOR] Governor has.</Text>
 		</Replace>
 		<!-- = Containment = -->	
 		<Replace Tag="LOC_POLICY_CONTAINMENT_DESCRIPTION" Language="en_US">
@@ -4192,7 +4192,7 @@
 		</Replace>
 		<!-- = Praetorium = -->
 		<Replace Tag="LOC_POLICY_PRAETORIUM_DESCRIPTION" Language="en_US">
-			<Text>[ICON_GOVERNOR] Governors provide +4 Loyalty per turn to their city. Governors in conquered cities provide +20% [ICON_PRODUCTION] Production.</Text>
+			<Text>[ICON_GOVERNOR] Governors provide +4 Loyalty per turn to their city. +20% [ICON_PRODUCTION] Production in all cities you did not found, with or without a [ICON_GOVERNOR] Governor.</Text>
 		</Replace>
 		<!-- = Raj = -->
 		<Replace Tag="LOC_POLICY_RAJ_DESCRIPTION_XP2" Language="en_US">

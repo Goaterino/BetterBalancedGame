@@ -22,10 +22,11 @@ UPDATE ModifierArguments SET Value='-15' WHERE ModifierId='TRAIT_DIMINISH_LOYALT
 -- 19/12/25 Combat bonus reduced to 3 (there is 2 here idk which one work : flemme)
 -- 14/07/26 revert (beta)
 -- 29/08/26 revert to 3
+-- 24/12/26 also against Free Cities (base game set : Free City OR Golden Age, so never +6)
 INSERT INTO Modifiers(ModifierId, ModifierType, Permanent) VALUES
     ('TRAIT_TOQUI_COMBAT_BONUS_ABILITY_VS_GOLDEN_AGE_CIV', 'MODIFIER_PLAYER_UNITS_GRANT_ABILITY', 1);   
 INSERT INTO Modifiers(ModifierId, ModifierType, SubjectRequirementSetId) VALUES
-    ('MOD_ABILITY_MAPUCHE', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH', 'OPPONENT_IS_IN_GOLDEN_AGE_REQUIREMENTS');  
+    ('MOD_ABILITY_MAPUCHE', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH', 'OPPONENT_IS_IN_GOLDEN_AGE_FREE_CITY_REQUIREMENTS');  
 INSERT INTO ModifierArguments(ModifierId, Name, Value) VALUES
     ('TRAIT_TOQUI_COMBAT_BONUS_ABILITY_VS_GOLDEN_AGE_CIV', 'AbilityType', 'ABILITY_TRAIT_MAPUCHE'),
     ('MOD_ABILITY_MAPUCHE', 'Amount', 3);

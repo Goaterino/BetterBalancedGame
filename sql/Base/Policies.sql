@@ -325,6 +325,10 @@ INSERT INTO ObsoletePolicies (PolicyType, ObsoletePolicy) VALUES
 -- 28/11/24 offices also gives production
 INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
     ('POLICY_COLONIAL_OFFICES', 'COLONIALTAXES_FOREIGNPRODUCTION');
+-- 24/12/26 taxes also gives offices' growth (+15%) and loyalty (+3)
+INSERT INTO PolicyModifiers (PolicyType, ModifierId) VALUES
+    ('POLICY_COLONIAL_TAXES', 'COLONIALOFFICES_FOREIGNGROWTH'),
+    ('POLICY_COLONIAL_TAXES', 'COLONIALOFFICES_FOREIGNIDENTITY');
 
 -- 15/12/24 Veterancy now obsolete at mobi replaced by arms race that also give production to aerodrome and its building
 -- 18/12/25 Renamed Military Command Center

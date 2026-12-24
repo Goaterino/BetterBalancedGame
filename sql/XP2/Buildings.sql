@@ -227,5 +227,11 @@ INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
     ('BUILDING_GREAT_BATH', 'BBG_GREAT_BATH_FOOD_PLAINS_FLOODPLAINS'),
     ('BUILDING_GREAT_BATH', 'BBG_GREAT_BATH_FOOD_GRASS_FLOODPLAINS'),
     ('BUILDING_GREAT_BATH', 'BBG_GREAT_BATH_FOOD_FLOODPLAINS');
-    
-    
+
+-- 24/12/26 Eiffel Tower : tourism from other players is reduced by 25% (same effect as Digital Democracy)
+INSERT INTO Modifiers (ModifierId, ModifierType) VALUES
+    ('BBG_EIFFEL_TOWER_REDUCE_OPPONENT_TOURISM', 'MODIFIER_PLAYER_ADJUST_OVERALL_TOURISM_REDUCTION');
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
+    ('BBG_EIFFEL_TOWER_REDUCE_OPPONENT_TOURISM', 'Modifier', 25);
+INSERT INTO BuildingModifiers (BuildingType, ModifierId) VALUES
+    ('BUILDING_EIFFEL_TOWER', 'BBG_EIFFEL_TOWER_REDUCE_OPPONENT_TOURISM');

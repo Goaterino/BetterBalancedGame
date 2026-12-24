@@ -93,6 +93,12 @@ INSERT INTO TraitModifiers(TraitType, ModifierId) VALUES
 -- Caesar 100% bonus xp
 -- 26/02/25 50% base scaling at +100% in medieval era
 -- 19/12/25 Changed to only heavy cav, melee and siege
+-- 24/12/26 Ranged added, and same units for both tiers (medieval one was on all combat units)
+-- CLASS_RANGED is also on recon units (Ranger), so ranged units get their own tag
+INSERT INTO Tags (Tag, Vocabulary) VALUES
+    ('CLASS_BBG_CAESAR_XP_RANGED', 'ABILITY_CLASS');
+INSERT INTO TypeTags (Type, Tag)
+    SELECT UnitType, 'CLASS_BBG_CAESAR_XP_RANGED' FROM Units WHERE PromotionClass='PROMOTION_CLASS_RANGED';
 INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES
     ('TRAIT_LEADER_CAESAR', 'BBG_CAESAR_XP_BASE_TRAIT');
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId) VALUES
@@ -104,6 +110,7 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
 INSERT INTO TypeTags (Type, Tag) VALUES
     ('BBG_CAESAR_XP_BONUS_BASE_ABILITY', 'CLASS_MELEE'),
     ('BBG_CAESAR_XP_BONUS_BASE_ABILITY', 'CLASS_SIEGE'),
+    ('BBG_CAESAR_XP_BONUS_BASE_ABILITY', 'CLASS_BBG_CAESAR_XP_RANGED'),
     ('BBG_CAESAR_XP_BONUS_BASE_ABILITY', 'CLASS_HEAVY_CAVALRY');
 INSERT INTO Types (Type, Kind) VALUES
     ('BBG_CAESAR_XP_BONUS_BASE_ABILITY', 'KIND_ABILITY');
@@ -120,7 +127,10 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
     ('BBG_CAESAR_XP_MEDIEVAL_TRAIT', 'AbilityType', 'BBG_CAESAR_XP_BONUS_MEDIEVAL_ABILITY'),
     ('BBG_CAESAR_XP_MEDIEVAL_MODIFIER', 'Amount', 100);
 INSERT INTO TypeTags (Type, Tag) VALUES
-    ('BBG_CAESAR_XP_BONUS_MEDIEVAL_ABILITY', 'CLASS_ALL_COMBAT_UNITS');
+    ('BBG_CAESAR_XP_BONUS_MEDIEVAL_ABILITY', 'CLASS_MELEE'),
+    ('BBG_CAESAR_XP_BONUS_MEDIEVAL_ABILITY', 'CLASS_SIEGE'),
+    ('BBG_CAESAR_XP_BONUS_MEDIEVAL_ABILITY', 'CLASS_BBG_CAESAR_XP_RANGED'),
+    ('BBG_CAESAR_XP_BONUS_MEDIEVAL_ABILITY', 'CLASS_HEAVY_CAVALRY');
 INSERT INTO Types (Type, Kind) VALUES
     ('BBG_CAESAR_XP_BONUS_MEDIEVAL_ABILITY', 'KIND_ABILITY');
 INSERT INTO UnitAbilities (UnitAbilityType, Name, Description, Inactive) VALUES

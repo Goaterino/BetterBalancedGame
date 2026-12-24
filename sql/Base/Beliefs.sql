@@ -724,6 +724,16 @@ UPDATE ModifierArguments SET Value='3' WHERE ModifierId='TITHE_GOLD_FOLLOWER_MOD
 UPDATE ModifierArguments SET Value='4' WHERE ModifierId='WORLD_CHURCH_CULTURE_FOREIGN_FOLLOWER_MODIFIER' AND Name='PerXItems';
 -- Zen Meditation now only requires 1 District to get the +1 Amentity
 UPDATE RequirementArguments SET Value='1' WHERE RequirementId='REQUIRES_CITY_HAS_2_SPECIALTY_DISTRICTS' AND Name='Amount';
+-- 24/12/26 Liberalism shared this requirement, it now has its own and needs 2 districts again
+INSERT INTO Requirements (RequirementId, RequirementType) VALUES
+    ('BBG_REQUIRES_CITY_HAS_2_SPECIALTY_DISTRICTS', 'REQUIREMENT_CITY_HAS_X_SPECIALTY_DISTRICTS');
+INSERT INTO RequirementArguments (RequirementId, Name, Value) VALUES
+    ('BBG_REQUIRES_CITY_HAS_2_SPECIALTY_DISTRICTS', 'Amount', '2');
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType) VALUES
+    ('BBG_CITY_HAS_2_SPECIALTY_DISTRICTS_REQSET', 'REQUIREMENTSET_TEST_ALL');
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId) VALUES
+    ('BBG_CITY_HAS_2_SPECIALTY_DISTRICTS_REQSET', 'BBG_REQUIRES_CITY_HAS_2_SPECIALTY_DISTRICTS');
+UPDATE Modifiers SET SubjectRequirementSetId='BBG_CITY_HAS_2_SPECIALTY_DISTRICTS_REQSET' WHERE ModifierId='LIBERALISM_SPECIALTYAMENITY';
 
 -- Warrior Monks +5 Combat Strength
 -- 23/04/2021: Implemented by Firaxis
