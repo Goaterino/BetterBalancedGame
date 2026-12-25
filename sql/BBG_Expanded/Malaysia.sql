@@ -122,6 +122,29 @@ INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId)
     WHERE ModifierId IN ('BBG_MALAYSIA_LANCARAN_FREE_PROMOTION', 'BBG_MALAYSIA_LANCARAN_OCEAN_MOVEMENT')
     AND EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
 
+-- +3 Combat Strength for the turn if it starts it on an ocean tile: ability given and removed in lua/BBG_Expanded/Malaysia.lua
+INSERT INTO Types (Type, Kind)
+    SELECT 'BBG_ABILITY_LANCARAN_OCEAN_START', 'KIND_ABILITY'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
+INSERT INTO TypeTags (Type, Tag)
+    SELECT 'BBG_ABILITY_LANCARAN_OCEAN_START', 'CLASS_CVS_MALAYSIA_UU'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
+INSERT INTO UnitAbilities (UnitAbilityType, Name, Description, Inactive)
+    SELECT 'BBG_ABILITY_LANCARAN_OCEAN_START', 'LOC_BBG_ABILITY_LANCARAN_OCEAN_START_NAME', 'LOC_BBG_ABILITY_LANCARAN_OCEAN_START_DESC', 1
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
+INSERT INTO Modifiers (ModifierId, ModifierType)
+    SELECT 'BBG_LANCARAN_OCEAN_START_COMBAT', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_LANCARAN_OCEAN_START_COMBAT', 'Amount', 3
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
+INSERT INTO ModifierStrings (ModifierId, Context, Text)
+    SELECT 'BBG_LANCARAN_OCEAN_START_COMBAT', 'Preview', 'LOC_BBG_LANCARAN_OCEAN_START_COMBAT_DESC'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
+INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId)
+    SELECT 'BBG_ABILITY_LANCARAN_OCEAN_START', 'BBG_LANCARAN_OCEAN_START_COMBAT'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_MALAYSIA_UU');
+
 -- ------------------------------------------------------------------------
 -- Dermaga
 -- ------------------------------------------------------------------------

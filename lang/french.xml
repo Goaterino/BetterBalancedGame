@@ -1909,13 +1909,22 @@
 			<Text>Lancaran</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_CVS_MALAYSIA_UU_DESCRIPTION" Language="fr_FR">
-			<Text>Unité navale de combat rapproché de l'ère médiévale exclusive à la Malaisie, remplaçant la Cogue.[NEWLINE][NEWLINE]Commence avec une [ICON_PROMOTION] promotion gratuite.[NEWLINE]Traverser les cases d'océan coûte 1 [ICON_MOVEMENT] PM.</Text>
+			<Text>Unité navale de combat rapproché de l'ère médiévale exclusive à la Malaisie, remplaçant la Cogue.[NEWLINE][NEWLINE]Commence avec une [ICON_PROMOTION] promotion gratuite.[NEWLINE]Traverser les cases d'océan coûte 1 [ICON_MOVEMENT] PM.[NEWLINE][ICON_STRENGTH] Puissance de combat +3 pendant tout le tour si elle commence son tour sur une case d'océan.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_MALAYSIA_UU_NAME" Language="fr_FR">
 			<Text>Lancaran</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_MALAYSIA_UU_DESCRIPTION" Language="fr_FR">
 			<Text>Commence avec une [ICON_PROMOTION] promotion gratuite. Traverser les cases d'océan coûte 1 [ICON_MOVEMENT] PM.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_LANCARAN_OCEAN_START_NAME" Language="fr_FR">
+			<Text>Lancaran</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_LANCARAN_OCEAN_START_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +3 pour ce tour, commencé sur une case d'océan.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_LANCARAN_OCEAN_START_COMBAT_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} pour avoir commencé le tour sur l'océan (Lancaran)</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_CVS_MALAYSIA_UI_NAME" Language="fr_FR">
 			<Text>Dermaga</Text>

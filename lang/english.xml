@@ -1723,13 +1723,22 @@
 			<Text>[ICON_ENVOY] Envoys received from completing a City-State quest are doubled if another civilization is its Suzerain.[NEWLINE]+1 [ICON_TRADEROUTE] Trade Route capacity for each City-State you are the Suzerain of.[NEWLINE][ICON_BULLET]Bias: T1 Coast.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_CVS_MALAYSIA_UU_DESCRIPTION" Language="en_US">
-			<Text>Malaysian unique Medieval era naval melee unit that replaces the Cog.[NEWLINE][NEWLINE]Starts with a free [ICON_PROMOTION] Promotion.[NEWLINE]Moving on Ocean tiles costs 1 [ICON_MOVEMENT] Movement.</Text>
+			<Text>Malaysian unique Medieval era naval melee unit that replaces the Cog.[NEWLINE][NEWLINE]Starts with a free [ICON_PROMOTION] Promotion.[NEWLINE]Moving on Ocean tiles costs 1 [ICON_MOVEMENT] Movement.[NEWLINE]+3 [ICON_STRENGTH] Combat Strength for the whole turn if it starts the turn on an Ocean tile.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_MALAYSIA_UU_NAME" Language="en_US">
 			<Text>Lancaran</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_MALAYSIA_UU_DESCRIPTION" Language="en_US">
 			<Text>Starts with a free [ICON_PROMOTION] Promotion. Moving on Ocean tiles costs 1 [ICON_MOVEMENT] Movement.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_LANCARAN_OCEAN_START_NAME" Language="en_US">
+			<Text>Lancaran</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_ABILITY_LANCARAN_OCEAN_START_DESC" Language="en_US">
+			<Text>+3 [ICON_STRENGTH] Combat Strength for this turn: started it on an Ocean tile.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_LANCARAN_OCEAN_START_COMBAT_DESC" Language="en_US">
+			<Text>+{1_Amount} [ICON_STRENGTH] Combat Strength for starting the turn on Ocean (Lancaran)</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_CVS_MALAYSIA_UI_DESCRIPTION" Language="en_US">
 			<Text>A district unique to Malaysia. Replaces the Harbor district and cheaper to build. Must be built on Coast or Lake Terrain adjacent to land.[NEWLINE][NEWLINE]+1 [ICON_CULTURE] Culture on improved Coast and Lake tiles in this city. Once a Shipyard is built, all Coast and Lake tiles in this city receive this bonus.[NEWLINE][NEWLINE]Establishes a [ICON_TRADINGPOST] Trading Post in the city when completed.</Text>

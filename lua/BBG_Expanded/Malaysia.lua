@@ -1,9 +1,12 @@
 -- Malaysia: envoys received from a city-state quest are doubled if another civilization is its suzerain.
 -- No synchronous event tells that a quest is completed. The active quests are remembered in player properties:
 -- when an envoy arrives while a remembered quest is no longer active, this envoy is the reward of the quest.
+-- Lancaran: +3 Combat Strength for the whole turn if it starts the turn on an ocean tile.
 
 local CIVILIZATION = "CIVILIZATION_CVS_MALAYSIA"
 local QUEST_PREFIX = "BBG_MALAYSIA_QUEST_"
+local LANCARAN = "UNIT_CVS_MALAYSIA_UU"
+local LANCARAN_ABILITY = "BBG_ABILITY_LANCARAN_OCEAN_START"
 
 local tPlayers = {}
 for _, iPlayerID in ipairs(PlayerManager.GetWasEverAliveIDs()) do
@@ -59,7 +62,33 @@ function BBG_Malaysia_OnPlayerGaveInfluenceToken(iMajorID, iMinorID, iAmount, iP
 	bGivingEnvoy = false
 end
 
+-- The ability is only updated here, so it lasts the whole turn wherever the unit moves.
+-- All units are checked: a Lancaran upgraded during the turn must lose the ability too.
+local function RefreshLancarans()
+	local kLancaran = GameInfo.Units[LANCARAN]
+	local kOcean = GameInfo.Terrains["TERRAIN_OCEAN"]
+	if kLancaran == nil or kOcean == nil or GameInfo.UnitAbilities[LANCARAN_ABILITY] == nil then return end
+	for _, iPlayerID in ipairs(tPlayers) do
+		local pPlayer = Players[iPlayerID]
+		if pPlayer:IsAlive() then
+			for _, pUnit in pPlayer:GetUnits():Members() do
+				local iWanted = 0
+				if pUnit:GetType() == kLancaran.Index then
+					local pPlot = Map.GetPlot(pUnit:GetX(), pUnit:GetY())
+					if pPlot ~= nil and pPlot:GetTerrainType() == kOcean.Index then iWanted = 1 end
+				end
+				local pAbilities = pUnit:GetAbility()
+				local iCount = pAbilities:GetAbilityCount(LANCARAN_ABILITY)
+				if iCount ~= iWanted then
+					pAbilities:ChangeAbilityCount(LANCARAN_ABILITY, iWanted - iCount)
+				end
+			end
+		end
+	end
+end
+
 GameEvents.OnPlayerGaveInfluenceToken.Add(BBG_Malaysia_OnPlayerGaveInfluenceToken)
 GameEvents.OnGameTurnStarted.Add(RefreshAllQuests)
+GameEvents.OnGameTurnStarted.Add(RefreshLancarans)
 GameEvents.PlayerTurnStarted.Add(RefreshAllQuests)
 GameEvents.PlayerTurnStartComplete.Add(RefreshAllQuests)
