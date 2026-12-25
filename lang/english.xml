@@ -684,7 +684,7 @@
 		</Replace>
 		<!-- = unique building = -->
 		<Replace Tag="LOC_BUILDING_TSIKHE_DESCRIPTION_XP2" Language="en_US">
-			<Text>A building unique to Georgia which replaces and is stronger than Ancient Walls.[NEWLINE][NEWLINE]+4 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture.[NEWLINE]+1 [ICON_TOURISM] Tourism with Conservation (+3 in a [ICON_GLORY_GOLDEN_AGE] Golden or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age).[NEWLINE]+1 [ICON_GreatProphet] Great Prophet points.[NEWLINE]+3 [ICON_FAITH] Faith when in a [ICON_GLORY_GOLDEN_AGE] Golden or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age.</Text>
+			<Text>A building unique to Georgia which replaces and is stronger than Ancient Walls.[NEWLINE][NEWLINE]+4 [ICON_FAITH] Faith and +1 [ICON_CULTURE] Culture.[NEWLINE]+1 [ICON_TOURISM] Tourism with Conservation (an additional +3 in a [ICON_GLORY_GOLDEN_AGE] Golden or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age).[NEWLINE]+1 [ICON_GreatProphet] Great Prophet points.[NEWLINE]+3 [ICON_FAITH] Faith when in a [ICON_GLORY_GOLDEN_AGE] Golden or [ICON_GLORY_SUPER_GOLDEN_AGE] Heroic Age.</Text>
 		</Replace>
 
 		<!-- == GERMANY == -->
@@ -2050,13 +2050,13 @@
 		<!-- == Naval Carrier Units== -->
 		<!-- = Aircraft Carrier = -->
 		<Replace Tag="LOC_UNIT_AIRCRAFT_CARRIER_DESCRIPTION" Language="en_US">
-			<Text>Atomic era melee naval unit that can transport air units. Receives +25 [ICON_AntiAir_Large] Anti-Air Defense Strength if adjacent to a unit with Anti-Air Defense Strength.</Text>
+			<Text>Atomic era melee naval unit that can transport air units. Receives +25 [ICON_STRENGTH] Combat Strength when defending against aircraft if adjacent to a unit with Anti-Air Defense Strength.</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_STRENGTH_NEXT_TO_ANTI_AIR_NAME" Language="en_US">
 			<Text>Carrier Formation</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_STRENGTH_NEXT_TO_ANTI_AIR_DESC" Language="en_US">
-			<Text>+25 [ICON_AntiAir_Large] Anti-Air Defense Strength if adjacent to a unit with Anti-Air Defense Strength.</Text>
+			<Text>+25 [ICON_STRENGTH] Combat Strength when defending against aircraft if adjacent to a unit with Anti-Air Defense Strength.</Text>
 		</Replace>
 		<!-- == Siege Units == -->
 		<!-- = Catapult = -->
