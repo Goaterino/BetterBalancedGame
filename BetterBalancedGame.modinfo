@@ -15,15 +15,15 @@
 <!-- <Mod id="cb84075d-5007-4207-b662-c35a5f7be288" version="70511"> -->
  
 <!-- WIP ModID -->
-<Mod id="cb84075d-5007-4207-b662-c35a5f7be254" version="70601">
+<Mod id="cb84075d-5007-4207-b662-c35a5f7be254" version="70602">
 	<Properties>
-		<Name>Better Balanced Game 7.6.1 (beta)</Name>
+		<Name>Better Balanced Game 7.6.2 (beta)</Name>
 		<Description>
-			BETA build of Better Balanced Game 7.6.1
+			BETA build of Better Balanced Game 7.6.2
 		</Description>
 		<Teaser>Mod to balance multiplayer game.</Teaser>
 		<Authors>github.com/Goaterino</Authors>
-		<Version>70601</Version>
+		<Version>70602</Version>
 		<SpecialThanks>abstr, acsess, Apeul, Bastik, Bobnotarobot, Calcifer, codenaugh, coloo, D. / Jack The Narrator, Hej, Facu, FaelSCCP, FlashyFeeds, fl0r3k, GLaYD, goldfire, iElden, Ignasiuz, keride, Kid, Klas, MarsLife(puj), Moumoulax, Onyxum, OSCAR., Pebbleton, priz, robal, seed.of.apricot, Sent Kurokawa, _vadya_queen, VioletXU1534, Vodairo, wazabaza, WhySoHate, Ybanca, Yenaleesternberg, ZhenjaMax, 3JIO6HbIU_Kycb, Goaterino</SpecialThanks>
 		<CompatibleVersions>2.0</CompatibleVersions>
 	</Properties>
