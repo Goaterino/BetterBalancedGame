@@ -1665,10 +1665,10 @@
 		<!-- == ICELAND (BBG Expanded) == -->
 		<!-- = Civilization = -->
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_SAGAS_OF_THE_ICELANDERS_DESCRIPTION" Language="en_US">
-			<Text>+33% [ICON_PRODUCTION] Production toward Preserves (district only).[NEWLINE][NEWLINE]All tiles of cities with a Grove or a Sanctuary receive +1 Appeal (not cumulative).[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Feudalism[ENDCOLOR], Preserve buildings can be purchased with [ICON_GOLD] Gold or [ICON_FAITH] Faith at a 25% discount.[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Medieval Faires[ENDCOLOR], Builders can plant woods.[NEWLINE][NEWLINE]Bias: T4 Woods / -T4 Rainforest, Floodplains.</Text>
+			<Text>+33% [ICON_PRODUCTION] Production toward Preserves and their buildings.[NEWLINE][NEWLINE]All tiles of cities with a Grove or a Sanctuary receive +1 Appeal (not cumulative).[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Medieval Faires[ENDCOLOR], Builders can plant woods.[NEWLINE][NEWLINE]Bias: T4 Woods / -T4 Rainforest, Floodplains.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_SAGAS_OF_THE_ICELANDERS_DESCRIPTION_XP2" Language="en_US">
-			<Text>+33% [ICON_PRODUCTION] Production toward Preserves (district only).[NEWLINE][NEWLINE]All tiles of cities with a Grove or a Sanctuary receive +1 Appeal (not cumulative).[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Feudalism[ENDCOLOR], Preserve buildings can be purchased with [ICON_GOLD] Gold or [ICON_FAITH] Faith at a 25% discount.[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Medieval Faires[ENDCOLOR], Builders can plant woods.[NEWLINE][NEWLINE]Bias: T4 Woods / -T4 Rainforest, Floodplains.</Text>
+			<Text>+33% [ICON_PRODUCTION] Production toward Preserves and their buildings.[NEWLINE][NEWLINE]All tiles of cities with a Grove or a Sanctuary receive +1 Appeal (not cumulative).[NEWLINE][NEWLINE]At [COLOR:212,115,212,255]Medieval Faires[ENDCOLOR], Builders can plant woods.[NEWLINE][NEWLINE]Bias: T4 Woods / -T4 Rainforest, Floodplains.</Text>
 		</Replace>
 		<!-- = Leader = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_BOOK_OF_SETTLEMENTS_DESCRIPTION" Language="en_US">
@@ -1681,7 +1681,7 @@
 			<Text>Embrace new lands with Iceland. Led by Ingólfur, their first settler, you can turn the most beautiful landscapes into thriving cities.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_DETAILED_BODY" Language="en_US">
-			<Text>Iceland is the civ of preserved landscapes. Settle near woods and build Preserves early: their Groves and Sanctuaries raise the Appeal of the whole city, and Breathtaking tiles provide [ICON_PRODUCTION] Production under Ingólfur. Torfbæir relieve the reliance on fresh water and get better with the Appeal of their tile. Later, plant woods to raise Appeal further, and buy your Preserve buildings at a discount. Early on, spread your Huscarls out: they fight better when they are not next to each other.</Text>
+			<Text>Iceland is the civ of preserved landscapes. Settle near woods and build Preserves early: their Groves and Sanctuaries raise the Appeal of the whole city, and Breathtaking tiles provide [ICON_PRODUCTION] Production under Ingólfur. Torfbæir relieve the reliance on fresh water and get better with the Appeal of their tile. Later, plant woods to raise Appeal further. Early on, spread your Huscarls out: they fight better when they are not next to each other.</Text>
 		</Replace>
 		<!-- = Unique district = -->
 		<Replace Tag="LOC_DISTRICT_SUK_TORFBAEIR_DESCRIPTION" Language="en_US">

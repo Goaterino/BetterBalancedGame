@@ -1818,10 +1818,10 @@
 			<Text>Sagas des Islandais</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_SAGAS_OF_THE_ICELANDERS_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_PRODUCTION] Production +33% pour construire les Réserves (quartier uniquement).[NEWLINE][NEWLINE]Attrait +1 sur toutes les cases des villes avec un Bosquet ou un Sanctuaire (non cumulable).[NEWLINE][NEWLINE]À la [COLOR:212,115,212,255]Féodalité[ENDCOLOR], les bâtiments de la Réserve peuvent être achetés avec de l'[ICON_GOLD] Or ou de la [ICON_FAITH] Foi, et leur coût d'achat est réduit de 25%.[NEWLINE][NEWLINE]Les [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR] permettent aux Bâtisseurs de planter des bois.[NEWLINE][NEWLINE]Bias : T4 Bois / -T4 Forêts tropicales, Plaines inondables.</Text>
+			<Text>[ICON_PRODUCTION] Production +33% pour construire les Réserves et leurs bâtiments.[NEWLINE][NEWLINE]Attrait +1 sur toutes les cases des villes avec un Bosquet ou un Sanctuaire (non cumulable).[NEWLINE][NEWLINE]Les [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR] permettent aux Bâtisseurs de planter des bois.[NEWLINE][NEWLINE]Bias : T4 Bois / -T4 Forêts tropicales, Plaines inondables.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_SAGAS_OF_THE_ICELANDERS_DESCRIPTION_XP2" Language="fr_FR">
-			<Text>[ICON_PRODUCTION] Production +33% pour construire les Réserves (quartier uniquement).[NEWLINE][NEWLINE]Attrait +1 sur toutes les cases des villes avec un Bosquet ou un Sanctuaire (non cumulable).[NEWLINE][NEWLINE]À la [COLOR:212,115,212,255]Féodalité[ENDCOLOR], les bâtiments de la Réserve peuvent être achetés avec de l'[ICON_GOLD] Or ou de la [ICON_FAITH] Foi, et leur coût d'achat est réduit de 25%.[NEWLINE][NEWLINE]Les [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR] permettent aux Bâtisseurs de planter des bois.[NEWLINE][NEWLINE]Bias : T4 Bois / -T4 Forêts tropicales, Plaines inondables.</Text>
+			<Text>[ICON_PRODUCTION] Production +33% pour construire les Réserves et leurs bâtiments.[NEWLINE][NEWLINE]Attrait +1 sur toutes les cases des villes avec un Bosquet ou un Sanctuaire (non cumulable).[NEWLINE][NEWLINE]Les [COLOR:212,115,212,255]Foires Médiévales[ENDCOLOR] permettent aux Bâtisseurs de planter des bois.[NEWLINE][NEWLINE]Bias : T4 Bois / -T4 Forêts tropicales, Plaines inondables.</Text>
 		</Replace>
 		<!-- = Leader = -->
 		<Replace Tag="LOC_LEADER_SUK_INGOLFUR_NAME" Language="fr_FR">
@@ -1840,7 +1840,7 @@
 			<Text>Partez à la découverte de nouvelles terres avec l'Islande. Guidé par Ingólfur, son premier colon, vous ferez des plus beaux paysages des villes prospères.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_DETAILED_BODY" Language="fr_FR">
-			<Text>L'Islande est la civilisation des paysages préservés. Installez-vous près des bois et construisez tôt des Réserves : leurs Bosquets et Sanctuaires augmentent l'Attrait de toute la ville, et les cases à l'Attrait époustouflant fournissent de la [ICON_PRODUCTION] Production grâce à Ingólfur. Les Torfbæir vous libèrent de la dépendance à l'eau douce et s'améliorent avec l'Attrait de leur case. Plus tard, plantez des bois pour augmenter encore l'Attrait et achetez les bâtiments de vos Réserves à prix réduit. En début de partie, espacez vos Huscarls : ils se battent mieux lorsqu'ils ne sont pas côte à côte.</Text>
+			<Text>L'Islande est la civilisation des paysages préservés. Installez-vous près des bois et construisez tôt des Réserves : leurs Bosquets et Sanctuaires augmentent l'Attrait de toute la ville, et les cases à l'Attrait époustouflant fournissent de la [ICON_PRODUCTION] Production grâce à Ingólfur. Les Torfbæir vous libèrent de la dépendance à l'eau douce et s'améliorent avec l'Attrait de leur case. Plus tard, plantez des bois pour augmenter encore l'Attrait. En début de partie, espacez vos Huscarls : ils se battent mieux lorsqu'ils ne sont pas côte à côte.</Text>
 		</Replace>
 		<!-- = Unique district = -->
 		<Replace Tag="LOC_DISTRICT_SUK_TORFBAEIR_NAME" Language="fr_FR">

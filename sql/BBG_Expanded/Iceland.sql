@@ -70,7 +70,8 @@ INSERT INTO TraitModifiers (TraitType, ModifierId)
 -- ==========================================================
 -- The Preserve comes from a DLC, its bonuses are also guarded by the district and its buildings.
 
--- +33% production toward the Preserve (district only)
+-- +33% production toward the Preserve and its buildings
+-- 26/12/26 Buildings included, replaces the faith purchase and the 25% discount at feudalism
 INSERT INTO Modifiers (ModifierId, ModifierType)
     SELECT 'BBG_ICELAND_PRESERVE_PRODUCTION', 'MODIFIER_PLAYER_CITIES_ADJUST_DISTRICT_PRODUCTION'
     FROM Districts WHERE DistrictType='DISTRICT_PRESERVE'
@@ -79,6 +80,14 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT ModifierId, 'DistrictType', 'DISTRICT_PRESERVE' FROM Modifiers WHERE ModifierId='BBG_ICELAND_PRESERVE_PRODUCTION';
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT ModifierId, 'Amount', 33 FROM Modifiers WHERE ModifierId='BBG_ICELAND_PRESERVE_PRODUCTION';
+INSERT INTO Modifiers (ModifierId, ModifierType)
+    SELECT 'BBG_ICELAND_PRESERVE_BUILDINGS_PRODUCTION', 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_PRODUCTION'
+    FROM Districts WHERE DistrictType='DISTRICT_PRESERVE'
+    AND EXISTS (SELECT 1 FROM Traits WHERE TraitType='TRAIT_CIVILIZATION_BBG_SAGAS_OF_THE_ICELANDERS');
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT ModifierId, 'DistrictType', 'DISTRICT_PRESERVE' FROM Modifiers WHERE ModifierId='BBG_ICELAND_PRESERVE_BUILDINGS_PRODUCTION';
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT ModifierId, 'Amount', 33 FROM Modifiers WHERE ModifierId='BBG_ICELAND_PRESERVE_BUILDINGS_PRODUCTION';
 
 -- +1 appeal on all the tiles of cities with a Grove or a Sanctuary : a single modifier, not cumulative
 INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
@@ -96,22 +105,6 @@ INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT ModifierId, 'Amount', 1 FROM Modifiers WHERE ModifierId='BBG_ICELAND_PRESERVE_BUILDINGS_APPEAL';
 
--- At feudalism, Preserve buildings can also be bought with faith (gold is already possible for everyone) and cost 25% less gold or faith
-INSERT INTO Modifiers (ModifierId, ModifierType, OwnerRequirementSetId)
-    SELECT 'BBG_ICELAND_PRESERVE_FAITH_PURCHASE', 'MODIFIER_PLAYER_CITIES_ENABLE_BUILDING_FAITH_PURCHASE', 'BBG_UTILS_PLAYER_HAS_CIVIC_FEUDALISM_REQSET'
-    FROM Districts WHERE DistrictType='DISTRICT_PRESERVE'
-    AND EXISTS (SELECT 1 FROM Traits WHERE TraitType='TRAIT_CIVILIZATION_BBG_SAGAS_OF_THE_ICELANDERS');
-INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT ModifierId, 'DistrictType', 'DISTRICT_PRESERVE' FROM Modifiers WHERE ModifierId='BBG_ICELAND_PRESERVE_FAITH_PURCHASE';
-INSERT INTO Modifiers (ModifierId, ModifierType, OwnerRequirementSetId)
-    SELECT 'BBG_ICELAND_CHEAPER_PURCHASE_' || BuildingType, 'MODIFIER_PLAYER_CITIES_ADJUST_BUILDING_PURCHASE_COST', 'BBG_UTILS_PLAYER_HAS_CIVIC_FEUDALISM_REQSET'
-    FROM Buildings WHERE BuildingType IN ('BUILDING_GROVE', 'BUILDING_SANCTUARY')
-    AND EXISTS (SELECT 1 FROM Traits WHERE TraitType='TRAIT_CIVILIZATION_BBG_SAGAS_OF_THE_ICELANDERS');
-INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT m.ModifierId, 'BuildingType', b.BuildingType FROM Modifiers m JOIN Buildings b ON m.ModifierId='BBG_ICELAND_CHEAPER_PURCHASE_' || b.BuildingType;
-INSERT INTO ModifierArguments (ModifierId, Name, Value)
-    SELECT m.ModifierId, 'Amount', 25 FROM Modifiers m JOIN Buildings b ON m.ModifierId='BBG_ICELAND_CHEAPER_PURCHASE_' || b.BuildingType;
-
 -- Builders can plant woods at medieval faires (same as Teddy Bull Moose). The modifier type comes from the Vietnam DLC.
 INSERT INTO Modifiers (ModifierId, ModifierType)
     SELECT 'BBG_ICELAND_PLANT_MEDIEVAL_WOODS', ModifierType
@@ -125,10 +118,8 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value)
 INSERT INTO TraitModifiers (TraitType, ModifierId)
     SELECT 'TRAIT_CIVILIZATION_BBG_SAGAS_OF_THE_ICELANDERS', ModifierId FROM Modifiers WHERE ModifierId IN (
         'BBG_ICELAND_PRESERVE_PRODUCTION',
+        'BBG_ICELAND_PRESERVE_BUILDINGS_PRODUCTION',
         'BBG_ICELAND_PRESERVE_BUILDINGS_APPEAL',
-        'BBG_ICELAND_PRESERVE_FAITH_PURCHASE',
-        'BBG_ICELAND_CHEAPER_PURCHASE_BUILDING_GROVE',
-        'BBG_ICELAND_CHEAPER_PURCHASE_BUILDING_SANCTUARY',
         'BBG_ICELAND_PLANT_MEDIEVAL_WOODS');
 
 -- ==========================================================
