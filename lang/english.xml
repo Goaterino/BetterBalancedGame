@@ -1633,28 +1633,31 @@
 			<Text>Seventy Valleys</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_CVS_TIGRANES_II_UA_DESCRIPTION" Language="en_US">
-			<Text>+2 [ICON_STRENGTH] Combat Strength for units on Hills.[NEWLINE][NEWLINE]Upgrading a unit restores its actions for the turn ([ICON_MOVEMENT] Movement and attack).</Text>
+			<Text>+2 [ICON_STRENGTH] Combat Strength when fighting on Hills.[NEWLINE][NEWLINE]Upgrading a unit restores its actions for the turn ([ICON_MOVEMENT] Movement and attack).</Text>
 		</Replace>
 		<Replace Tag="LOC_MODIFIER_CVS_TIGRANES_II_UA_HILL_STRENGTH_DESCRIPTION" Language="en_US">
-			<Text>+{1_Amount} [ICON_STRENGTH] Combat Strength on Hills (Seventy Valleys)</Text>
+			<Text>+{1_Amount} [ICON_STRENGTH] Combat Strength when fighting on Hills (Seventy Valleys)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_NAME" Language="en_US">
 			<Text>Seventy Valleys</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_DESC" Language="en_US">
-			<Text>+2 [ICON_STRENGTH] Combat Strength on Hills.</Text>
+			<Text>+2 [ICON_STRENGTH] Combat Strength when fighting on Hills.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_CVS_ARMENIA_UU_NAME" Language="en_US">
 			<Text>Ayrudzi</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_CVS_ARMENIA_UU_DESCRIPTION" Language="en_US">
-			<Text>Armenian unique Medieval era heavy cavalry unit that replaces the Knight.[NEWLINE][NEWLINE]+3 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]May move after attacking if [ICON_MOVEMENT] Movement points remain.[NEWLINE][NEWLINE]May be purchased with [ICON_FAITH] Faith.</Text>
+			<Text>Armenian unique Medieval era heavy cavalry unit that replaces the Knight.[NEWLINE][NEWLINE]+2 [ICON_STRENGTH] Combat Strength.[NEWLINE][NEWLINE]+5 [ICON_STRENGTH] Combat Strength against cavalry units.[NEWLINE][NEWLINE]May be purchased with [ICON_FAITH] Faith.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_ARMENIA_UU_NAME" Language="en_US">
 			<Text>Ayrudzi</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_ARMENIA_UU_DESCRIPTION" Language="en_US">
-			<Text>May move after attacking if [ICON_MOVEMENT] Movement points remain.</Text>
+			<Text>+5 [ICON_STRENGTH] Combat Strength against cavalry units.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_AYRUDZI_COMBAT_VS_CAVALRY_DESC" Language="en_US">
+			<Text>+{1_Amount} [ICON_STRENGTH] Combat Strength against cavalry units (Ayrudzi)</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_CVS_ARMENIA_UI_NAME" Language="en_US">
 			<Text>Vank</Text>

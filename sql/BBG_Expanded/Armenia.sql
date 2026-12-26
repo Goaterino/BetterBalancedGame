@@ -19,7 +19,7 @@ INSERT INTO LeaderTraits (LeaderType, TraitType)
     SELECT 'LEADER_CVS_TIGRANES_II', 'TRAIT_LEADER_BBG_TIGRANES_II_UA'
     WHERE EXISTS (SELECT 1 FROM Leaders WHERE LeaderType='LEADER_CVS_TIGRANES_II');
 
--- +2 Combat Strength for units on Hills
+-- +2 Combat Strength when fighting on Hills
 INSERT INTO Types (Type, Kind)
     SELECT 'BBG_ABILITY_TIGRANES_HILLS_COMBAT', 'KIND_ABILITY'
     WHERE EXISTS (SELECT 1 FROM Leaders WHERE LeaderType='LEADER_CVS_TIGRANES_II');
@@ -29,8 +29,9 @@ INSERT INTO TypeTags (Type, Tag)
 INSERT INTO UnitAbilities (UnitAbilityType, Name, Description, Inactive)
     SELECT 'BBG_ABILITY_TIGRANES_HILLS_COMBAT', 'LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_NAME', 'LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_DESC', 1
     WHERE EXISTS (SELECT 1 FROM Leaders WHERE LeaderType='LEADER_CVS_TIGRANES_II');
--- Owner requirement, not Subject: the subject plot is the defender's one, so a melee attacker on Hills had no bonus
-INSERT INTO Modifiers (ModifierId, ModifierType, OwnerRequirementSetId)
+-- Subject requirement, same as Menelik: the plot taken into account is the one of the attacked unit
+-- 26/12/26 Subject instead of Owner, which used the plot of the Armenian unit even when attacking
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_TIGRANES_HILLS_COMBAT', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH', 'PLOT_IS_HILLS_REQUIREMENTS'
     WHERE EXISTS (SELECT 1 FROM Leaders WHERE LeaderType='LEADER_CVS_TIGRANES_II');
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
@@ -117,9 +118,10 @@ INSERT INTO ModifierArguments (ModifierId, Name, Value)
 -- ==================
 -- ==== AYRUDZI =====
 -- ==================
--- Heavy cavalry replacing the Knight: 53 combat, 220 production, 10 iron
--- Move after attacking (ability) and Faith purchase (trait) are kept from the original unit.
-UPDATE Units SET Combat=53, Cost=220, BaseMoves=4, Maintenance=4, PrereqTech='TECH_STIRRUPS', PrereqCivic=NULL, StrategicResource='RESOURCE_IRON',
+-- Heavy cavalry replacing the Knight: 52 combat, 220 production, 10 iron
+-- Faith purchase (trait) is kept from the original unit.
+-- 26/12/26 52 combat (from 53), +5 against cavalry units, no more move after attacking
+UPDATE Units SET Combat=52, Cost=220, BaseMoves=4, Maintenance=4, PrereqTech='TECH_STIRRUPS', PrereqCivic=NULL, StrategicResource='RESOURCE_IRON',
     PromotionClass='PROMOTION_CLASS_HEAVY_CAVALRY', ObsoleteTech=NULL, MandatoryObsoleteTech='TECH_COMBUSTION'
     WHERE UnitType='UNIT_CVS_ARMENIA_UU';
 INSERT OR REPLACE INTO Units_XP2 (UnitType, ResourceCost)
@@ -128,6 +130,20 @@ UPDATE UnitReplaces SET ReplacesUnitType='UNIT_KNIGHT' WHERE CivUniqueUnitType='
 UPDATE UnitUpgrades SET UpgradeUnit='UNIT_CUIRASSIER' WHERE Unit='UNIT_CVS_ARMENIA_UU';
 UPDATE TypeTags SET Tag='CLASS_HEAVY_CAVALRY' WHERE Type='UNIT_CVS_ARMENIA_UU' AND Tag='CLASS_LIGHT_CAVALRY';
 DELETE FROM UnitAiInfos WHERE UnitType='UNIT_CVS_ARMENIA_UU' AND AiType='UNITAI_EXPLORE';
+DELETE FROM UnitAbilityModifiers WHERE UnitAbilityType='ABILITY_CVS_ARMENIA_UU' AND ModifierId='MODIFIER_CVS_ARMENIA_UU_ATTACK_MOVE';
+-- Same requirement set as the anti-cavalry bonus: light, heavy and ranged cavalry
+INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
+    SELECT 'BBG_AYRUDZI_COMBAT_VS_CAVALRY', 'MODIFIER_UNIT_ADJUST_COMBAT_STRENGTH', 'ANTI_CAVALRY_OPPONENT_REQUIREMENTS'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_ARMENIA_UU');
+INSERT INTO ModifierArguments (ModifierId, Name, Value)
+    SELECT 'BBG_AYRUDZI_COMBAT_VS_CAVALRY', 'Amount', 5
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_ARMENIA_UU');
+INSERT INTO ModifierStrings (ModifierId, Context, Text)
+    SELECT 'BBG_AYRUDZI_COMBAT_VS_CAVALRY', 'Preview', 'LOC_BBG_AYRUDZI_COMBAT_VS_CAVALRY_DESC'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_ARMENIA_UU');
+INSERT INTO UnitAbilityModifiers (UnitAbilityType, ModifierId)
+    SELECT 'ABILITY_CVS_ARMENIA_UU', 'BBG_AYRUDZI_COMBAT_VS_CAVALRY'
+    WHERE EXISTS (SELECT 1 FROM UnitAbilities WHERE UnitAbilityType='ABILITY_CVS_ARMENIA_UU');
 
 -- ==================
 -- ====== VANK ======

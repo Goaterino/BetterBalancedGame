@@ -1771,28 +1771,31 @@
 			<Text>Soixante-dix vallées</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_CVS_TIGRANES_II_UA_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +2 pour les unités sur une case de collines.[NEWLINE][NEWLINE]Améliorer une unité lui rend ses actions du tour ([ICON_MOVEMENT] PM et attaque).</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +2 lorsque le combat se déroule sur une case de collines.[NEWLINE][NEWLINE]Améliorer une unité lui rend ses actions du tour ([ICON_MOVEMENT] PM et attaque).</Text>
 		</Replace>
 		<Replace Tag="LOC_MODIFIER_CVS_TIGRANES_II_UA_HILL_STRENGTH_DESCRIPTION" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} sur les collines (Soixante-dix vallées)</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} lorsque le combat se déroule sur une case de collines (Soixante-dix vallées)</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_NAME" Language="fr_FR">
 			<Text>Soixante-dix vallées</Text>
 		</Replace>
 		<Replace Tag="LOC_BBG_ABILITY_TIGRANES_HILLS_COMBAT_DESC" Language="fr_FR">
-			<Text>[ICON_STRENGTH] Puissance de combat +2 sur les collines.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +2 lorsque le combat se déroule sur une case de collines.</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_CVS_ARMENIA_UU_NAME" Language="fr_FR">
 			<Text>Ayrudzi</Text>
 		</Replace>
 		<Replace Tag="LOC_UNIT_CVS_ARMENIA_UU_DESCRIPTION" Language="fr_FR">
-			<Text>Unité de cavalerie lourde de l'ère médiévale exclusive à l'Arménie, remplaçant le Chevalier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +3.[NEWLINE][NEWLINE]Peut se déplacer après avoir attaqué s'il lui reste des [ICON_MOVEMENT] PM.[NEWLINE][NEWLINE]Peut être acheté contre de la [ICON_FAITH] Foi.</Text>
+			<Text>Unité de cavalerie lourde de l'ère médiévale exclusive à l'Arménie, remplaçant le Chevalier.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de base +2.[NEWLINE][NEWLINE][ICON_STRENGTH] Puissance de combat +5 contre les unités de cavalerie.[NEWLINE][NEWLINE]Peut être acheté contre de la [ICON_FAITH] Foi.</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_ARMENIA_UU_NAME" Language="fr_FR">
 			<Text>Ayrudzi</Text>
 		</Replace>
 		<Replace Tag="LOC_ABILITY_CVS_ARMENIA_UU_DESCRIPTION" Language="fr_FR">
-			<Text>Peut se déplacer après avoir attaqué s'il lui reste des [ICON_MOVEMENT] PM.</Text>
+			<Text>[ICON_STRENGTH] Puissance de combat +5 contre les unités de cavalerie.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_AYRUDZI_COMBAT_VS_CAVALRY_DESC" Language="fr_FR">
+			<Text>[ICON_STRENGTH] Puissance de combat +{1_Amount} contre les unités de cavalerie (Ayrudzi)</Text>
 		</Replace>
 		<Replace Tag="LOC_DISTRICT_CVS_ARMENIA_UI_NAME" Language="fr_FR">
 			<Text>Vank</Text>
