@@ -799,6 +799,8 @@ UPDATE ModifierArguments SET Value='7' WHERE ModifierId='TORTOISE_DEFENSE_BONUS_
 
 -- Machine Gun delayed to Plastics
 UPDATE Units SET PrereqTech='TECH_PLASTICS' WHERE UnitType='UNIT_MACHINE_GUN';
+-- Hwacha was obsolete at Advanced Ballistics, where the Machine Gun used to unlock : same obsolescence as the Field Cannon
+UPDATE Units SET MandatoryObsoleteTech='TECH_TELECOMMUNICATIONS' WHERE UnitType='UNIT_KOREAN_HWACHA';
 
 -- Siege Tower : no longer lets units ignore walls, it now fully damages walls like the Battering Ram
 DELETE FROM TypeTags WHERE Tag='CLASS_SIEGE_TOWER' AND Type LIKE 'ABILITY_BYPASS_WALLS%';
