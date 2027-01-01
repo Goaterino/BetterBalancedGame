@@ -1704,7 +1704,7 @@
 			<Text>세계의 지붕</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_DHARMA_KINGS_DESCRIPTION_XP2" Language="ko_KR">
-			<Text>시민을 산 타일에 배치할 수 있습니다. 산 타일은 2타일 내에 도심부가 존재하는 경우 [ICON_Food] 식량 +2, 전문 특수지구가 존재하는 경우 해당 특수지구에 해당하는 산출량 +1을 얻습니다. 산 옆에 지은 특수지구의 건물을 [ICON_Faith] 신앙으로 구매할 수 있습니다(정부 청사 제외). 총독이 배치된 도시는 총독 진급당 5%의 [ICON_Faith] 신앙을 추가로 얻습니다.[NEWLINE][NEWLINE][ICON_BULLET]시작지점: 3순위 초원, 평원, 툰드라 산.</Text>
+			<Text>시민을 산 타일에 배치할 수 있습니다. 산 타일은 2타일 내에 도심부가 존재하는 경우 [ICON_Food] 식량 +2, 전문 특수지구가 존재하는 경우 해당 특수지구에 해당하는 산출량 +1을 얻습니다. 산 옆에 지은 특수지구의 건물을 [ICON_Faith] 신앙으로 구매할 수 있습니다(정부 청사 제외). 총독이 배치된 도시는 총독 진급당 5%의 [ICON_Faith] 신앙을 추가로 얻습니다.[NEWLINE][NEWLINE][ICON_BULLET]시작지점: 3순위 초원 및 평원 산.</Text>
 		</Replace>
 		<!-- = leader ability Trisong -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_CAPTURE_OF_CHANGAN_NAME" Language="ko_KR">

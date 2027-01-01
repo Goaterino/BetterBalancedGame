@@ -1671,7 +1671,7 @@
 			<Text>Teto do Mundo</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_DHARMA_KINGS_DESCRIPTION_XP2" Language="pt_BR">
-			<Text>Paineis de montanha ganham bônus adicionais para cada distrito em um raio de 2 paineis:[NEWLINE] • [ICON_FOOD] +2 Alimento por Centro da Cidade.[NEWLINE] • [ICON_PRODUCTION] +1 Produção por Zona Industrial.[NEWLINE] • [ICON_GOLD] +1 Ouro por Porto e Hub Comercial.[NEWLINE] • [ICON_SCIENCE] +1 Ciência por Campus.[NEWLINE] • [ICON_CULTURE] +1 Cultura por Teatro.[NEWLINE] • [ICON_FAITH] +1 Fé por Santuário.[NEWLINE][NEWLINE]Pode comprar edifícios em distritos adjacentes a montanhas com [ICON_FAITH] Fé, exceto no Edifício Administrativo.[NEWLINE][NEWLINE][ICON_FAITH] +5% de Fé em cidades com [ICON_GOVERNOR] Governador por cada promoção.[NEWLINE][NEWLINE]Tendência de Nascimento: T3 Montanhas (de planície, pradaria e tundra).</Text>
+			<Text>Paineis de montanha ganham bônus adicionais para cada distrito em um raio de 2 paineis:[NEWLINE] • [ICON_FOOD] +2 Alimento por Centro da Cidade.[NEWLINE] • [ICON_PRODUCTION] +1 Produção por Zona Industrial.[NEWLINE] • [ICON_GOLD] +1 Ouro por Porto e Hub Comercial.[NEWLINE] • [ICON_SCIENCE] +1 Ciência por Campus.[NEWLINE] • [ICON_CULTURE] +1 Cultura por Teatro.[NEWLINE] • [ICON_FAITH] +1 Fé por Santuário.[NEWLINE][NEWLINE]Pode comprar edifícios em distritos adjacentes a montanhas com [ICON_FAITH] Fé, exceto no Edifício Administrativo.[NEWLINE][NEWLINE][ICON_FAITH] +5% de Fé em cidades com [ICON_GOVERNOR] Governador por cada promoção.[NEWLINE][NEWLINE]Tendência de Nascimento: T3 Montanhas (de planície e pradaria).</Text>
 		</Replace>
 		<!-- = Habilidade de líder = --> <!-- BBG expanded -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_CAPTURE_OF_CHANGAN_NAME" Language="pt_BR">
