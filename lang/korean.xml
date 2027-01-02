@@ -6236,6 +6236,12 @@
 	    <Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="ko_KR">
 	    	<Text>십자군의 열정: +{1_Amount}</Text>
 	    </Replace>
+	    <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="ko_KR">
+	    	<Text>노숙림</Text>
+	    </Replace>
+	    <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="ko_KR">
+	    	<Text>이차림</Text>
+	    </Replace>
 
 		<Replace Tag="LOC_BBG_ABILITY_HEAVY_CAVALRY_VS_MELEE_DESC" Language="ko_KR">
 			<Text>근접 유닛 상대로 [ICON_Strength] 전투력 +3.</Text>

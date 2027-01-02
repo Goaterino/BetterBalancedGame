@@ -1417,6 +1417,12 @@
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="pl_PL">
 			<Text>Zapał krzyżowca: +{1_Amount}</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="pl_PL">
+			<Text>Las pierwotny</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="pl_PL">
+			<Text>Las wtórny</Text>
+		</Replace>
 		<Replace Tag="LOC_UNIT_ENGLISH_REDCOAT_DESCRIPTION" Language="pl_PL">
 			<Text>Jednostka epoki przemysłowej dostępna wyłącznie dla Anglii, gdy jej przywódczynią jest Wiktoria. +5 do [ICON_Strength] siły bojowej podczas walki na kontynencie innym niż ten, na którym znajduje się twoja stolica. Brak kosztu wyokrętowania.</Text>
 		</Replace>

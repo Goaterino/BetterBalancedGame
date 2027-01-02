@@ -3707,5 +3707,11 @@
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="es_ES">
 			<Text>Celo del cruzado: +{1_Amount}</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="es_ES">
+			<Text>Bosque primario</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="es_ES">
+			<Text>Bosque secundario</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

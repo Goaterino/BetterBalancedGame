@@ -1301,6 +1301,13 @@
 			<File>ui/bbg_adjacentdistrict.lua</File>
 			<File>ui/replacements/adjacencybonussupport.lua</File>
 		</ImportFiles>
+		<!-- 02/01/27 Map search: original / replanted woods -->
+		<ImportFiles id="bbg_mapsearch">
+			<Properties>
+				<LoadOrder>300</LoadOrder>
+			</Properties>
+			<File>ui/replacements/MapSearchPanel_BBG.lua</File>
+		</ImportFiles>
 		<ImportFiles id="bbg_basetradeui">
 			<Properties>
 				<LoadOrder>301</LoadOrder>
@@ -1664,6 +1671,7 @@
 		<File>art/Generals/BBG Generals Art.dep</File>
 		<File>ui/bbg_adjacentdistrict.lua</File>
 		<File>ui/replacements/adjacencybonussupport.lua</File>
+		<File>ui/replacements/MapSearchPanel_BBG.lua</File>
 		<File>art/TeutonicKnight/ArtDefs/Unit_Bins.artdef</File>
 		<File>art/TeutonicKnight/ArtDefs/Units.artdef</File>
 		<File>art/TeutonicKnight/BBG Teutonic Knight Art.dep</File>

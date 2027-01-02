@@ -847,6 +847,12 @@
         <Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="ru_RU">
             <Text>Рвение крестоносца: +{1_Amount}</Text>
         </Replace>
+        <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="ru_RU">
+        	<Text>Девственный лес</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="ru_RU">
+        	<Text>Вторичный лес</Text>
+        </Replace>
         <Replace Tag="LOC_BBG_PANZER_CS_NOT_ADJACENT_PANZER_DESC" Language="ru_RU">
             <Text>+3 [ICON_Strength] боевой мощи, если не находится рядом с другим Тигром.</Text>
         </Replace>

@@ -1495,6 +1495,12 @@
     <Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="ja_JP">
     	<Text>十字軍の熱意：+{1_Amount}</Text>
     </Replace>
+    <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="ja_JP">
+    	<Text>原生林</Text>
+    </Replace>
+    <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="ja_JP">
+    	<Text>再生林</Text>
+    </Replace>
 		<!-- = Medic = -->
     <Replace Tag="LOC_UNIT_MEDIC_DESCRIPTION" Language="ja_JP">
       <Text>産業時代の支援ユニット。隣接するユニットの体力回復+10。周辺1タイル以内の近接、対騎兵、長距離戦闘ユニットの[ICON_MOVEMENT] 移動力+1。</Text>

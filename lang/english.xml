@@ -5228,5 +5228,11 @@
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="en_US">
 			<Text>Crusader Zeal: +{1_Amount}</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="en_US">
+			<Text>Original Woods</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="en_US">
+			<Text>Replanted Woods</Text>
+		</Replace>
 	</LocalizedText>
 </GameData>

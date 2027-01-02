@@ -2341,6 +2341,12 @@
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="de_DE">
 			<Text>Eifer des Kreuzritters: +{1_Amount}</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="de_DE">
+			<Text>Primärwald</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="de_DE">
+			<Text>Sekundärwald</Text>
+		</Replace>
 		<!-- = Rammbock-Fähigkeit - Schlachtfeldmedizin (Rammbock) = -->
 		<Replace Tag="LOC_BBG_RAM_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_NAME" Language="de_DE">
 			<Text>Schlachtfeldmedizin (Rammbock)</Text>

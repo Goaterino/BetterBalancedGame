@@ -4521,6 +4521,12 @@
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="it_IT">
 			<Text>Zelo crociato: +{1_Amount}</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="it_IT">
+			<Text>Bosco vergine</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="it_IT">
+			<Text>Bosco secondario</Text>
+		</Replace>
 		
 		
 	</LocalizedText>

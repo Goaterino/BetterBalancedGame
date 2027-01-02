@@ -2017,6 +2017,12 @@
 		<Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="pt_BR">
 			<Text>Zelo do Cruzado: +{1_Amount}</Text>
 		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="pt_BR">
+			<Text>Floresta primária</Text>
+		</Replace>
+		<Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="pt_BR">
+			<Text>Floresta secundária</Text>
+		</Replace>
 		<Replace Tag="LOC_UNIT_MEDIC_DESCRIPTION" Language="pt_BR">
 			<Text>Unidade de apoio da era industrial. Aumenta a cura das unidades adjacentes em 20. [ICON_MOVEMENT] PM +1 para unidades corpo a corpo, anti-cavalaria e ataque à distância que começam o turno adjacentes ao médico.</Text>
 		</Replace>

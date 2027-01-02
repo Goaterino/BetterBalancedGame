@@ -2173,6 +2173,12 @@
         <Replace Tag="LOC_BBG_TEUTONIC_KNIGHT_CRUSADE_PREVIEW" Language="zh_Hans_CN">
         	<Text>十字军热忱：+{1_Amount}</Text>
         </Replace>
+        <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_ORIGINAL" Language="zh_Hans_CN">
+        	<Text>原始林</Text>
+        </Replace>
+        <Replace Tag="LOC_BBG_MAP_SEARCH_WOODS_REPLANTED" Language="zh_Hans_CN">
+        	<Text>人造林</Text>
+        </Replace>
         <Replace Tag="LOC_BBG_SIEGE_TOWER_MOVEMENT_AOE_MELEE_ANTICAV_RANGE_ABILITY_NAME" Language="zh_Hans_CN">
             <Text>战场医疗（攻城塔）</Text>
         </Replace>
