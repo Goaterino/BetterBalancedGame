@@ -2619,7 +2619,7 @@
 		</Row>
 		<!-- == Stone Circles == -->
 		<Replace Tag="LOC_BELIEF_STONE_CIRCLES_DESCRIPTION" Language="en_US">
-			<Text>+1 [ICON_PRODUCTION] Production and +1 [ICON_FAITH] Faith from Quarries.</Text>
+			<Text>+1 [ICON_PRODUCTION] Production and +1 [ICON_FAITH] Faith from improved Quarry resources.</Text>
 		</Replace>
 
 		
