@@ -1834,7 +1834,7 @@
             <Text>世界屋脊</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_CIVILIZATION_SUK_DHARMA_KINGS_DESCRIPTION_XP2" Language="zh_Hans_CN">
-            <Text>可以在山脉单元格上工作。山脉单元格根据2单元格内的区域获得额外产出：[NEWLINE] [ICON_Bullet] 每有一个市中心提供+2 [ICON_FOOD] 食物。[NEWLINE] [ICON_Bullet] 每有一个工业区提供+1 [ICON_PRODUCTION] 生产力。[NEWLINE] [ICON_Bullet] 每有一个港口或商业中心提供+1 [ICON_GOLD] 金币。[NEWLINE] [ICON_Bullet] 每有一个学院提供+1 [ICON_SCIENCE] 科技值。[NEWLINE] [ICON_Bullet] 每有一个剧院广场提供+1 [ICON_CULTURE] 文化值。[NEWLINE] [ICON_Bullet] 每有一个圣地提供+1 [ICON_FAITH] 信仰值。[NEWLINE][NEWLINE]可以使用 [ICON_FAITH] 信仰值购买与山脉相邻的区域建筑（市政广场除外）。[NEWLINE]拥有 [ICON_GOVERNOR] 总督的城市，该总督每拥有一级晋升，城市 [ICON_FAITH] 信仰值+5%。[NEWLINE][NEWLINE]出生地关联：T3山脉（平原、草原和冻土）。</Text>
+            <Text>可以在山脉单元格上工作。山脉单元格根据2单元格内的区域获得额外产出：[NEWLINE] [ICON_Bullet] 每有一个市中心提供+2 [ICON_FOOD] 食物。[NEWLINE] [ICON_Bullet] 每有一个工业区提供+1 [ICON_PRODUCTION] 生产力。[NEWLINE] [ICON_Bullet] 每有一个港口或商业中心提供+1 [ICON_GOLD] 金币。[NEWLINE] [ICON_Bullet] 每有一个学院提供+1 [ICON_SCIENCE] 科技值。[NEWLINE] [ICON_Bullet] 每有一个剧院广场提供+1 [ICON_CULTURE] 文化值。[NEWLINE] [ICON_Bullet] 每有一个圣地提供+1 [ICON_FAITH] 信仰值。[NEWLINE][NEWLINE]可以使用 [ICON_FAITH] 信仰值购买与山脉相邻的区域建筑（市政广场除外）。[NEWLINE]拥有 [ICON_GOVERNOR] 总督的城市，该总督每拥有一级晋升，城市 [ICON_FAITH] 信仰值+5%。[NEWLINE][NEWLINE]出生地关联：T3平原山脉与草原山脉。</Text>
         </Replace>
         <Replace Tag="LOC_TRAIT_LEADER_SUK_CAPTURE_OF_CHANGAN_NAME" Language="zh_Hans_CN">
             <Text>长安之克</Text>
