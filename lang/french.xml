@@ -1834,16 +1834,16 @@
 			<Text>Landnámabók</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_BOOK_OF_SETTLEMENTS_DESCRIPTION" Language="fr_FR">
-			<Text>Au [COLOR:212,115,212,255]Mysticisme[ENDCOLOR], les cases à l'Attrait époustouflant fournissent [ICON_PRODUCTION] Production +1.</Text>
+			<Text>Au [COLOR:212,115,212,255]Mysticisme[ENDCOLOR], les cases non aménagées à l'Attrait époustouflant fournissent [ICON_PRODUCTION] Production +1. À l'[COLOR:212,115,212,255]Humanisme[ENDCOLOR], les cases aménagées en bénéficient aussi.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_BOOK_OF_SETTLEMENTS_XP2_DESCRIPTION" Language="fr_FR">
-			<Text>Au [COLOR:212,115,212,255]Mysticisme[ENDCOLOR], les cases à l'Attrait époustouflant fournissent [ICON_PRODUCTION] Production +1.</Text>
+			<Text>Au [COLOR:212,115,212,255]Mysticisme[ENDCOLOR], les cases non aménagées à l'Attrait époustouflant fournissent [ICON_PRODUCTION] Production +1. À l'[COLOR:212,115,212,255]Humanisme[ENDCOLOR], les cases aménagées en bénéficient aussi.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_CAPSULE_BODY" Language="fr_FR">
 			<Text>Partez à la découverte de nouvelles terres avec l'Islande. Guidé par Ingólfur, son premier colon, vous ferez des plus beaux paysages des villes prospères.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_DETAILED_BODY" Language="fr_FR">
-			<Text>L'Islande est la civilisation des paysages préservés. Installez-vous près des bois et construisez tôt des Réserves : leurs Bosquets et Sanctuaires augmentent l'Attrait de toute la ville, et les cases à l'Attrait époustouflant fournissent de la [ICON_PRODUCTION] Production grâce à Ingólfur. Les Torfbæir vous libèrent de la dépendance à l'eau douce et s'améliorent avec l'Attrait de leur case. Plus tard, plantez des bois pour augmenter encore l'Attrait. En début de partie, espacez vos Huscarls : ils se battent mieux lorsqu'ils ne sont pas côte à côte.</Text>
+			<Text>L'Islande est la civilisation des paysages préservés. Installez-vous près des bois et construisez tôt des Réserves : leurs Bosquets et Sanctuaires augmentent l'Attrait de toute la ville, et les cases non aménagées à l'Attrait époustouflant fournissent de la [ICON_PRODUCTION] Production grâce à Ingólfur. À l'Humanisme, les cases aménagées en fournissent aussi. Les Torfbæir vous libèrent de la dépendance à l'eau douce et s'améliorent avec l'Attrait de leur case. Plus tard, plantez des bois pour augmenter encore l'Attrait. En début de partie, espacez vos Huscarls : ils se battent mieux lorsqu'ils ne sont pas côte à côte.</Text>
 		</Replace>
 		<!-- = Unique district = -->
 		<Replace Tag="LOC_DISTRICT_SUK_TORFBAEIR_NAME" Language="fr_FR">

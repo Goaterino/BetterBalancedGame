@@ -1675,16 +1675,16 @@
 		</Replace>
 		<!-- = Leader = -->
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_BOOK_OF_SETTLEMENTS_DESCRIPTION" Language="en_US">
-			<Text>At [COLOR:212,115,212,255]Mysticism[ENDCOLOR], tiles with Breathtaking Appeal provide +1 [ICON_PRODUCTION] Production.</Text>
+			<Text>At [COLOR:212,115,212,255]Mysticism[ENDCOLOR], unimproved tiles with Breathtaking Appeal provide +1 [ICON_PRODUCTION] Production. At [COLOR:212,115,212,255]Humanism[ENDCOLOR], improved tiles provide it too.</Text>
 		</Replace>
 		<Replace Tag="LOC_TRAIT_LEADER_SUK_BOOK_OF_SETTLEMENTS_XP2_DESCRIPTION" Language="en_US">
-			<Text>At [COLOR:212,115,212,255]Mysticism[ENDCOLOR], tiles with Breathtaking Appeal provide +1 [ICON_PRODUCTION] Production.</Text>
+			<Text>At [COLOR:212,115,212,255]Mysticism[ENDCOLOR], unimproved tiles with Breathtaking Appeal provide +1 [ICON_PRODUCTION] Production. At [COLOR:212,115,212,255]Humanism[ENDCOLOR], improved tiles provide it too.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_CAPSULE_BODY" Language="en_US">
 			<Text>Embrace new lands with Iceland. Led by Ingólfur, their first settler, you can turn the most beautiful landscapes into thriving cities.</Text>
 		</Replace>
 		<Replace Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_SUK_INGOLFUR_CHAPTER_DETAILED_BODY" Language="en_US">
-			<Text>Iceland is the civ of preserved landscapes. Settle near woods and build Preserves early: their Groves and Sanctuaries raise the Appeal of the whole city, and Breathtaking tiles provide [ICON_PRODUCTION] Production under Ingólfur. Torfbæir relieve the reliance on fresh water and get better with the Appeal of their tile. Later, plant woods to raise Appeal further. Early on, spread your Huscarls out: they fight better when they are not next to each other.</Text>
+			<Text>Iceland is the civ of preserved landscapes. Settle near woods and build Preserves early: their Groves and Sanctuaries raise the Appeal of the whole city, and unimproved Breathtaking tiles provide [ICON_PRODUCTION] Production under Ingólfur. At Humanism, improved tiles do too. Torfbæir relieve the reliance on fresh water and get better with the Appeal of their tile. Later, plant woods to raise Appeal further. Early on, spread your Huscarls out: they fight better when they are not next to each other.</Text>
 		</Replace>
 		<!-- = Unique district = -->
 		<Replace Tag="LOC_DISTRICT_SUK_TORFBAEIR_DESCRIPTION" Language="en_US">

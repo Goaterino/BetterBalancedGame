@@ -42,22 +42,61 @@ INSERT INTO CivilizationTraits (CivilizationType, TraitType)
 -- ==========================================================
 -- =                 INGOLFUR : LANDNAMABOK                 =
 -- ==========================================================
--- Breathtaking tiles : +1 production at mysticism
+-- Breathtaking tiles : +1 production on unimproved tiles at mysticism, on all tiles at humanism
+-- 01/01/27 Was on all tiles at mysticism. A single modifier, not cumulative : breathtaking AND (mysticism OR humanism) AND (unimproved OR humanism) AND (not city center OR humanism)
+-- The city center counts as an improved tile
+-- Mysticism is not a prerequisite of humanism
 INSERT INTO Requirements (RequirementId, RequirementType)
     SELECT 'BBG_ICELAND_PLOT_BREATHTAKING_REQUIREMENT', 'REQUIREMENT_PLOT_IS_APPEAL_BETWEEN'
     FROM Traits WHERE TraitType='TRAIT_LEADER_BBG_LANDNAMABOK';
 INSERT INTO RequirementArguments (RequirementId, Name, Value)
     SELECT RequirementId, 'MinimumAppeal', 4 FROM Requirements WHERE RequirementId='BBG_ICELAND_PLOT_BREATHTAKING_REQUIREMENT';
 INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
-    SELECT 'BBG_ICELAND_PLOT_BREATHTAKING_MYSTICISM_REQSET', 'REQUIREMENTSET_TEST_ALL'
+    SELECT 'BBG_ICELAND_MYSTICISM_OR_HUMANISM_REQSET', 'REQUIREMENTSET_TEST_ANY'
     FROM Traits WHERE TraitType='TRAIT_LEADER_BBG_LANDNAMABOK';
 INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
     SELECT s.RequirementSetId, r.RequirementId FROM RequirementSets s JOIN Requirements r
-    WHERE s.RequirementSetId='BBG_ICELAND_PLOT_BREATHTAKING_MYSTICISM_REQSET'
-    AND r.RequirementId IN ('BBG_ICELAND_PLOT_BREATHTAKING_REQUIREMENT', 'BBG_UTILS_PLAYER_HAS_CIVIC_MYSTICISM_REQUIREMENT');
+    WHERE s.RequirementSetId='BBG_ICELAND_MYSTICISM_OR_HUMANISM_REQSET'
+    AND r.RequirementId IN ('BBG_UTILS_PLAYER_HAS_CIVIC_MYSTICISM_REQUIREMENT', 'BBG_UTILS_PLAYER_HAS_CIVIC_HUMANISM_REQUIREMENT');
+INSERT INTO Requirements (RequirementId, RequirementType)
+    SELECT 'BBG_ICELAND_MYSTICISM_OR_HUMANISM_REQUIREMENT', 'REQUIREMENT_REQUIREMENTSET_IS_MET'
+    FROM RequirementSets WHERE RequirementSetId='BBG_ICELAND_MYSTICISM_OR_HUMANISM_REQSET';
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT RequirementId, 'RequirementSetId', 'BBG_ICELAND_MYSTICISM_OR_HUMANISM_REQSET' FROM Requirements WHERE RequirementId='BBG_ICELAND_MYSTICISM_OR_HUMANISM_REQUIREMENT';
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT 'BBG_ICELAND_UNIMPROVED_OR_HUMANISM_REQSET', 'REQUIREMENTSET_TEST_ANY'
+    FROM Traits WHERE TraitType='TRAIT_LEADER_BBG_LANDNAMABOK';
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT s.RequirementSetId, r.RequirementId FROM RequirementSets s JOIN Requirements r
+    WHERE s.RequirementSetId='BBG_ICELAND_UNIMPROVED_OR_HUMANISM_REQSET'
+    AND r.RequirementId IN ('REQUIRES_PLOT_HAS_NO_IMPROVEMENT', 'BBG_UTILS_PLAYER_HAS_CIVIC_HUMANISM_REQUIREMENT');
+INSERT INTO Requirements (RequirementId, RequirementType)
+    SELECT 'BBG_ICELAND_UNIMPROVED_OR_HUMANISM_REQUIREMENT', 'REQUIREMENT_REQUIREMENTSET_IS_MET'
+    FROM RequirementSets WHERE RequirementSetId='BBG_ICELAND_UNIMPROVED_OR_HUMANISM_REQSET';
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT RequirementId, 'RequirementSetId', 'BBG_ICELAND_UNIMPROVED_OR_HUMANISM_REQSET' FROM Requirements WHERE RequirementId='BBG_ICELAND_UNIMPROVED_OR_HUMANISM_REQUIREMENT';
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT 'BBG_ICELAND_NOT_CITY_CENTER_OR_HUMANISM_REQSET', 'REQUIREMENTSET_TEST_ANY'
+    FROM Traits WHERE TraitType='TRAIT_LEADER_BBG_LANDNAMABOK';
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT s.RequirementSetId, r.RequirementId FROM RequirementSets s JOIN Requirements r
+    WHERE s.RequirementSetId='BBG_ICELAND_NOT_CITY_CENTER_OR_HUMANISM_REQSET'
+    AND r.RequirementId IN ('BBG_REQUIRES_DISTRICT_IS_NOT_CITY_CENTER', 'BBG_UTILS_PLAYER_HAS_CIVIC_HUMANISM_REQUIREMENT');
+INSERT INTO Requirements (RequirementId, RequirementType)
+    SELECT 'BBG_ICELAND_NOT_CITY_CENTER_OR_HUMANISM_REQUIREMENT', 'REQUIREMENT_REQUIREMENTSET_IS_MET'
+    FROM RequirementSets WHERE RequirementSetId='BBG_ICELAND_NOT_CITY_CENTER_OR_HUMANISM_REQSET';
+INSERT INTO RequirementArguments (RequirementId, Name, Value)
+    SELECT RequirementId, 'RequirementSetId', 'BBG_ICELAND_NOT_CITY_CENTER_OR_HUMANISM_REQSET' FROM Requirements WHERE RequirementId='BBG_ICELAND_NOT_CITY_CENTER_OR_HUMANISM_REQUIREMENT';
+INSERT INTO RequirementSets (RequirementSetId, RequirementSetType)
+    SELECT 'BBG_ICELAND_BREATHTAKING_PRODUCTION_REQSET', 'REQUIREMENTSET_TEST_ALL'
+    FROM Traits WHERE TraitType='TRAIT_LEADER_BBG_LANDNAMABOK';
+INSERT INTO RequirementSetRequirements (RequirementSetId, RequirementId)
+    SELECT s.RequirementSetId, r.RequirementId FROM RequirementSets s JOIN Requirements r
+    WHERE s.RequirementSetId='BBG_ICELAND_BREATHTAKING_PRODUCTION_REQSET'
+    AND r.RequirementId IN ('BBG_ICELAND_PLOT_BREATHTAKING_REQUIREMENT', 'BBG_ICELAND_MYSTICISM_OR_HUMANISM_REQUIREMENT', 'BBG_ICELAND_UNIMPROVED_OR_HUMANISM_REQUIREMENT', 'BBG_ICELAND_NOT_CITY_CENTER_OR_HUMANISM_REQUIREMENT');
 INSERT INTO Modifiers (ModifierId, ModifierType, SubjectRequirementSetId)
     SELECT 'BBG_ICELAND_BREATHTAKING_PRODUCTION', 'MODIFIER_PLAYER_ADJUST_PLOT_YIELD', RequirementSetId
-    FROM RequirementSets WHERE RequirementSetId='BBG_ICELAND_PLOT_BREATHTAKING_MYSTICISM_REQSET';
+    FROM RequirementSets WHERE RequirementSetId='BBG_ICELAND_BREATHTAKING_PRODUCTION_REQSET';
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
     SELECT ModifierId, 'YieldType', 'YIELD_PRODUCTION' FROM Modifiers WHERE ModifierId='BBG_ICELAND_BREATHTAKING_PRODUCTION';
 INSERT INTO ModifierArguments (ModifierId, Name, Value)
